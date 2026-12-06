@@ -107,5 +107,6 @@ Stack: @copilotkit/angular 0.6.0, @copilotkit/runtime 1.91.0, @copilotkit/voice 
 - Tool Call Rendering: the handler fetches `/api/weather`, a placeholder the page doesn't provide.
 - MCP Apps, Open Generative UI: `runtimeUrl: "/api/copilotkit"` assumes a same-origin runtime the Angular setup doesn't have.
 - "Next steps" links drop `/agent-spec` (e.g. `/angular/prebuilt-components`).
+- Sub-Agents: links to `/angular/agent-spec/shared-state/streaming`, which 404s (dead link, drift check 2026-12-07).
 
 ## Build-only

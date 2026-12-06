@@ -16,25 +16,25 @@
    "/angular/agent-spec/shared-state/streaming"
   ],
   "/angular/agent-spec/prebuilt-components": [],
-  "/angular/agent-spec/custom-look-and-feel/css": [],
-  "/angular/agent-spec/custom-look-and-feel/slots": [],
-  "/angular/agent-spec/custom-look-and-feel/headless-ui": [],
   "/angular/agent-spec/multimodal-attachments": [],
   "/angular/agent-spec/voice": [
    "/angular/agent-spec/voice"
   ],
+  "/angular/agent-spec/custom-look-and-feel/css": [],
+  "/angular/agent-spec/custom-look-and-feel/slots": [],
+  "/angular/agent-spec/custom-look-and-feel/headless-ui": [],
   "/angular/agent-spec/prebuilt-components/copilot-threads-drawer": [],
   "/angular/agent-spec/headless-threads": [],
   "/angular/agent-spec/generative-ui/tool-based": [],
   "/angular/agent-spec/generative-ui/tool-rendering": [],
-  "/angular/agent-spec/generative-ui/mcp-apps": [],
-  "/angular/agent-spec/generative-ui/open-generative-ui": [],
   "/angular/agent-spec/shared-state": [],
   "/angular/agent-spec/shared-state/agent-readonly": [],
+  "/angular/agent-spec/generative-ui/a2ui": [],
+  "/angular/agent-spec/generative-ui/mcp-apps": [],
+  "/angular/agent-spec/generative-ui/open-generative-ui": [],
   "/angular/agent-spec/human-in-the-loop": [],
   "/angular/agent-spec/human-in-the-loop/useInterrupt": [],
   "/angular/agent-spec/human-in-the-loop/headless": [],
-  "/angular/agent-spec/generative-ui/a2ui": [],
   "/angular/agent-spec/langgraph": [
    "/angular/agent-spec/frontend-tools",
    "/angular/agent-spec/quickstart"
@@ -43,8 +43,8 @@
    "/angular/agent-spec/frontend-tools",
    "/angular/agent-spec/quickstart"
   ],
+  "/angular/agent-spec/build-with-agents": [],
   "/angular/agent-spec/community-frameworks": [],
-  "/angular/agent-spec/telemetry": [],
-  "/angular/agent-spec/build-with-agents": []
+  "/angular/agent-spec/telemetry": []
  }
 }
