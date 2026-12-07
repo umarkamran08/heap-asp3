@@ -88,7 +88,7 @@ export const PAGES = definePages([
     waitAfterPromptMs: 3000,
   },
   {
-    id: 'clf-headless-ui', findingFlow: 'v2' /* owner rollout 2026-12-07, AUTORECORDER §2c */,
+    id: 'clf-headless-ui',
     name: 'Headless UI',
     videoName: 'ClfHeadlessUi',
     docPath: 'custom-look-and-feel/headless-ui',
@@ -212,7 +212,7 @@ export const PAGES = definePages([
     waitAfterPromptMs: 3000,
   },
   {
-    id: 'a2ui', findingFlow: 'v2' /* owner rollout 2026-12-07, AUTORECORDER §2c */,
+    id: 'a2ui',
     name: 'A2UI',
     videoName: 'A2ui',
     docPath: 'generative-ui/a2ui',
@@ -229,7 +229,7 @@ export const PAGES = definePages([
     waitAfterPromptMs: 3000,
   },
   {
-    id: 'mcp-apps', findingFlow: 'v2' /* owner rollout 2026-12-07, AUTORECORDER §2c */,
+    id: 'mcp-apps',
     name: 'MCP Apps',
     videoName: 'McpApps',
     docPath: 'generative-ui/mcp-apps',
@@ -279,7 +279,7 @@ export const PAGES = definePages([
     prompt: 'What is my name and timezone, and which record is selected?',
   },
   {
-    id: 'human-in-the-loop', findingFlow: 'v2' /* owner rollout 2026-12-07, AUTORECORDER §2c */,
+    id: 'human-in-the-loop',
     name: 'HITL Overview',
     videoName: 'HitlOverview',
     docPath: 'human-in-the-loop',

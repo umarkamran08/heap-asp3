@@ -4,43 +4,19 @@
  "segments": [
   {
    "at": "doc",
-   "text": "Ok so this is the Headless UI page for Agent Spec with Angular, and, umm, I'm reporting a problem on this page."
+   "text": "Ok so this is the Headless UI page for Agent Spec with Angular, and I'm reporting a problem on this page."
   },
   {
    "at": "evidence",
-   "text": "So this is the problem, umm, this run agent line from the page, it doesn't compile with the packages you get today, the build just stops."
+   "text": "So this is the problem, umm, this run agent line from the page doesn't compile with the packages you get today."
   },
   {
    "at": "ide",
-   "text": "This is my project, and the headless chat component here is, umm, the exact code from the doc."
-  },
-  {
-   "at": "versions",
-   "text": "And these are the versions it installed today."
+   "text": "This is my project, I've implemented the exact code from the doc."
   },
   {
    "at": "demo",
-   "text": "Ok, moving on to the demo."
-  },
-  {
-   "at": "action",
-   "text": "So the headless chat should load and send messages, umm, I'm putting the page's run agent line back in, exactly as the doc has it."
-  },
-  {
-   "at": "sent",
-   "text": "Ok, now it's rebuilding."
-  },
-  {
-   "at": "waiting",
-   "text": "Hmm, still compiling, give it a second."
-  },
-  {
-   "at": "result",
-   "text": "And yeah, the Angular dev server fails to compile, there's a type error right on that run agent line."
-  },
-  {
-   "at": "server-error",
-   "text": "And the dev server terminal shows the same thing, umm, a type error saying the agent type is missing some properties."
+   "text": "Moving on to the demo. The headless chat should load and send messages, but the Angular dev server fails to compile, with a type error on run agent."
   },
   {
    "at": "notepad",
@@ -48,7 +24,7 @@
   },
   {
    "at": "+",
-   "text": "Alright, that's the issue, umm, the page's own line breaks the build, so kindly sort it out."
+   "text": "Alright, that's the issue, kindly sort it out."
   }
  ]
 }
