@@ -17,6 +17,7 @@ import { runStandardAction, sendPrompt, waitForAgentResponseCompletion } from '.
 import { sleep } from '../core/overlays/cursor';
 import { mark } from '../core/timeline';
 import { voiceGate } from '../core/voice';
+import { beforeNotepad } from '../core/finding-flow';
 import { registerDocEvidence } from '../core/doc-evidence';
 import { loadFindings } from '../core/findings';
 import { closeNotepad, openNotepad, typeInNotepad } from '../core/overlays/notepad';
@@ -40,6 +41,7 @@ const TYPING = { charDelayMs: 34, jitter: 0.65, thinkChance: 0.05 };
 /** The Notepad note at the end of a ❌/⚠️ take, with its timeline marks. */
 async function writeFindingNote(page: Page, note: string | undefined, fileName: string): Promise<void> {
   if (!note) return;
+  await beforeNotepad(page); // v2 finding flow only (AUTORECORDER §2c): a server's error terminal before the note
   await voiceGate('notepad'); // the result line ends before Notepad opens
   mark('notepad');
   await openNotepad(page, fileName);

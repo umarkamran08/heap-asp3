@@ -154,7 +154,7 @@ export const PAGES = definePages([
     waitAfterPromptMs: 3000,
   },
   {
-    id: 'frontend-tools',
+    id: 'frontend-tools', findingFlow: 'v2' /* owner pilot 2026-12-07, AUTORECORDER §2c */,
     name: 'Frontend Tools',
     videoName: 'FrontendTools',
     docPath: 'frontend-tools',

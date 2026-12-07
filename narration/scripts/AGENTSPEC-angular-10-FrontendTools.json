@@ -8,11 +8,15 @@
   },
   {
    "at": "evidence",
-   "text": "The page says the agent can call code in the browser, umm, like this change background tool."
+   "text": "The page says the agent can call code in the browser, umm, like this change background tool, and the background should change."
   },
   {
    "at": "ide",
-   "text": "Here's my project, the tool code is straight from the page."
+   "text": "Ok so here's my project, and the tool code you see here is, umm, copied straight from the page."
+  },
+  {
+   "at": "versions",
+   "text": "And these are the versions I'm running."
   },
   {
    "at": "demo",
@@ -20,11 +24,15 @@
   },
   {
    "at": "action",
-   "text": "I'm asking it for a sunset gradient background."
+   "text": "I'm asking it for a sunset gradient background, so, umm, it should call that tool and the page behind the chat should change color."
   },
   {
    "at": "sent",
    "text": "Ok, it's thinking."
+  },
+  {
+   "at": "waiting",
+   "text": "Hmm, taking a bit."
   },
   {
    "at": "result",
