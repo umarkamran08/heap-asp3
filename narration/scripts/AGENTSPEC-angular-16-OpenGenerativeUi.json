@@ -31,6 +31,10 @@
    "text": "I'm asking it to build three filter buttons right in the chat, so, umm, a little sandboxed UI should stream in."
   },
   {
+   "at": "+",
+   "text": "Just some plain buttons, umm, that should be an easy one for it to stream in."
+  },
+  {
    "at": "sent",
    "text": "Ok, it's thinking."
   },

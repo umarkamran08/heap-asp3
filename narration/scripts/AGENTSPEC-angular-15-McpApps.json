@@ -47,6 +47,10 @@
    "text": "Yeah, nothing from the MCP server at all."
   },
   {
+   "at": "+",
+   "text": "I checked a few times, umm, and the agent never gets the MCP tools, so it can't open the app."
+  },
+  {
    "at": "notepad",
    "text": "So basically, the page says the MCP app shows in the chat. Instead the agent only replies in text. The Agent Spec adapter only passes the messages, so the MCP tools never reach the agent, and the page doesn't even name an MCP server."
   },

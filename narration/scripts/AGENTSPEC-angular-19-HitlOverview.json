@@ -31,6 +31,10 @@
    "text": "I'm asking it to get my approval before it deletes the staging database, so, umm, an approval card should show in the chat."
   },
   {
+   "at": "+",
+   "text": "And then I'd approve it, umm, and the run should carry on with my decision."
+  },
+  {
    "at": "sent",
    "text": "Ok, it's thinking."
   },

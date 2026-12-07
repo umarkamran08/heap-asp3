@@ -27,6 +27,10 @@
    "text": "I'm attaching a chart image and asking for its title and the top quarter, so, umm, the agent should actually read the chart."
   },
   {
+   "at": "+",
+   "text": "The chart's a simple bar chart, umm, revenue by quarter, so it really shouldn't be hard for it to read."
+  },
+  {
    "at": "sent",
    "text": "Hm, it's working on it."
   },
