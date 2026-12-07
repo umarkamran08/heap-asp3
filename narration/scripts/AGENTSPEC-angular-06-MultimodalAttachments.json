@@ -8,11 +8,15 @@
   },
   {
    "at": "evidence",
-   "text": "So this line just says the backend has to support each file type, but it never tells you Agent Spec supports none."
+   "text": "So this line just says the backend has to support each file type you allow, but, uh, it never tells you Agent Spec supports none of them."
   },
   {
    "at": "ide",
-   "text": "Here's the app, the attachments config is copied right off the page."
+   "text": "Here's the app, and the attachments config you see here is, umm, copied right off the page."
+  },
+  {
+   "at": "versions",
+   "text": "And these are the versions it installed today."
   },
   {
    "at": "demo",
@@ -20,15 +24,23 @@
   },
   {
    "at": "action",
-   "text": "I'm attaching a chart and asking for its title and the top quarter."
+   "text": "I'm attaching a chart image and asking for its title and the top quarter, so, umm, the agent should actually read the chart."
   },
   {
    "at": "sent",
    "text": "Hm, it's working on it."
   },
   {
+   "at": "waiting",
+   "text": "Taking a little while."
+  },
+  {
    "at": "result",
-   "text": "And, uh, the image never reaches the agent, so it can't actually read the chart."
+   "text": "And, uh, the image never reaches the agent, it says it can't see any chart."
+  },
+  {
+   "at": "server-error",
+   "text": "And the backend log says it's skipping the image part, umm, it only takes text."
   },
   {
    "at": "notepad",

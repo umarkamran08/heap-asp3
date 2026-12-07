@@ -4,19 +4,23 @@
  "segments": [
   {
    "at": "doc",
-   "text": "So this one's the Open Generative UI page, Agent Spec on Angular, and it's not working right."
+   "text": "So this one's the Open Generative UI page, Agent Spec on Angular, and, umm, it's not working right."
   },
   {
    "at": "evidence",
-   "text": "Umm, the page only shows the frontend config, the runtime side is never shown."
+   "text": "Umm, the page only shows the frontend config here, the runtime side that turns this on is never shown anywhere on the page."
   },
   {
    "at": "ide",
-   "text": "So here's my project, code's from the page."
+   "text": "So here's my project, and the frontend config you see is, umm, copied from the page."
   },
   {
    "at": "added",
-   "text": "This runtime server isn't on the page, I had to add it."
+   "text": "This runtime server isn't on the page, uh, I had to add it myself."
+  },
+  {
+   "at": "versions",
+   "text": "And these are the versions it installed today."
   },
   {
    "at": "demo",
@@ -24,15 +28,19 @@
   },
   {
    "at": "action",
-   "text": "I'm asking it to build three filter buttons right in the chat."
+   "text": "I'm asking it to build three filter buttons right in the chat, so, umm, a little sandboxed UI should stream in."
   },
   {
    "at": "sent",
-   "text": "Ok, it's thinking, taking a bit."
+   "text": "Ok, it's thinking."
+  },
+  {
+   "at": "waiting",
+   "text": "Taking a bit, this one's slow."
   },
   {
    "at": "result",
-   "text": "No UI, just text."
+   "text": "And, uh, no UI at all, just a text answer."
   },
   {
    "at": "notepad",

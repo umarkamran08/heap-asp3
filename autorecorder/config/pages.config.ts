@@ -88,7 +88,7 @@ export const PAGES = definePages([
     waitAfterPromptMs: 3000,
   },
   {
-    id: 'clf-headless-ui',
+    id: 'clf-headless-ui', findingFlow: 'v2' /* owner rollout 2026-12-07, AUTORECORDER §2c */,
     name: 'Headless UI',
     videoName: 'ClfHeadlessUi',
     docPath: 'custom-look-and-feel/headless-ui',
@@ -100,7 +100,7 @@ export const PAGES = definePages([
     waitAfterPromptMs: 3000,
   },
   {
-    id: 'multimodal-attachments',
+    id: 'multimodal-attachments', findingFlow: 'v2' /* owner rollout 2026-12-07, AUTORECORDER §2c */,
     name: 'Multimodal Attachments',
     videoName: 'MultimodalAttachments',
     docPath: 'multimodal-attachments',
@@ -182,7 +182,7 @@ export const PAGES = definePages([
     prompt: 'Say hello in one short sentence',
   },
   {
-    id: 'gen-ui-tool-based',
+    id: 'gen-ui-tool-based', findingFlow: 'v2' /* owner rollout 2026-12-07, AUTORECORDER §2c */,
     name: 'Components as Tools',
     videoName: 'GenUiToolBased',
     docPath: 'generative-ui/tool-based',
@@ -197,7 +197,7 @@ export const PAGES = definePages([
     waitAfterPromptMs: 3000,
   },
   {
-    id: 'gen-ui-tool-rendering',
+    id: 'gen-ui-tool-rendering', findingFlow: 'v2' /* owner rollout 2026-12-07, AUTORECORDER §2c */,
     name: 'Tool Call Rendering',
     videoName: 'GenUiToolRendering',
     docPath: 'generative-ui/tool-rendering',
@@ -212,7 +212,7 @@ export const PAGES = definePages([
     waitAfterPromptMs: 3000,
   },
   {
-    id: 'a2ui',
+    id: 'a2ui', findingFlow: 'v2' /* owner rollout 2026-12-07, AUTORECORDER §2c */,
     name: 'A2UI',
     videoName: 'A2ui',
     docPath: 'generative-ui/a2ui',
@@ -229,7 +229,7 @@ export const PAGES = definePages([
     waitAfterPromptMs: 3000,
   },
   {
-    id: 'mcp-apps',
+    id: 'mcp-apps', findingFlow: 'v2' /* owner rollout 2026-12-07, AUTORECORDER §2c */,
     name: 'MCP Apps',
     videoName: 'McpApps',
     docPath: 'generative-ui/mcp-apps',
@@ -242,7 +242,7 @@ export const PAGES = definePages([
     waitAfterPromptMs: 3000,
   },
   {
-    id: 'open-generative-ui',
+    id: 'open-generative-ui', findingFlow: 'v2' /* owner rollout 2026-12-07, AUTORECORDER §2c */,
     name: 'Open Generative UI',
     videoName: 'OpenGenerativeUi',
     docPath: 'generative-ui/open-generative-ui',
@@ -255,7 +255,7 @@ export const PAGES = definePages([
     waitAfterPromptMs: 3000,
   },
   {
-    id: 'shared-state',
+    id: 'shared-state', findingFlow: 'v2' /* owner rollout 2026-12-07, AUTORECORDER §2c */,
     name: 'Shared State',
     videoName: 'SharedState',
     docPath: 'shared-state',
@@ -267,7 +267,7 @@ export const PAGES = definePages([
     prompt: 'What is the priority set to right now?',
   },
   {
-    id: 'agent-readonly',
+    id: 'agent-readonly', findingFlow: 'v2' /* owner rollout 2026-12-07, AUTORECORDER §2c */,
     name: 'Agent Read-Only Context',
     videoName: 'AgentReadonly',
     docPath: 'shared-state/agent-readonly',
@@ -279,7 +279,7 @@ export const PAGES = definePages([
     prompt: 'What is my name and timezone, and which record is selected?',
   },
   {
-    id: 'human-in-the-loop',
+    id: 'human-in-the-loop', findingFlow: 'v2' /* owner rollout 2026-12-07, AUTORECORDER §2c */,
     name: 'HITL Overview',
     videoName: 'HitlOverview',
     docPath: 'human-in-the-loop',
@@ -327,7 +327,7 @@ export const PAGES = definePages([
     expectUi: expectUiFor('interrupt'),
   },
   {
-    id: 'webmcp',
+    id: 'webmcp', findingFlow: 'v2' /* owner rollout 2026-12-07, AUTORECORDER §2c */,
     name: 'WebMCP',
     videoName: 'WebMcp',
     docPath: 'webmcp',

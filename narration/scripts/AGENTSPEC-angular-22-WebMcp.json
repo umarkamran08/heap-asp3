@@ -4,15 +4,19 @@
  "segments": [
   {
    "at": "doc",
-   "text": "Ok, this is the WebMCP page for Agent Spec on Angular, and I've got a problem to show on it."
+   "text": "Ok, this is the WebMCP page for Agent Spec on Angular, and, umm, I've got a problem to show on it."
   },
   {
    "at": "evidence",
-   "text": "Right here it says the same handler runs for your agent and for browser agents."
+   "text": "Right here it says the same search orders handler runs for your CopilotKit agent and for browser agents, so, umm, the agent should be able to call it."
   },
   {
    "at": "ide",
-   "text": "This is my project, the order search component is from the doc."
+   "text": "This is my project, and the order search component is, umm, straight from the doc."
+  },
+  {
+   "at": "versions",
+   "text": "And these are the versions it installed today."
   },
   {
    "at": "demo",
@@ -20,15 +24,23 @@
   },
   {
    "at": "action",
-   "text": "I'm asking the agent to search my shipped orders."
+   "text": "I'm asking the agent to search my shipped orders, so, umm, it should call the search orders tool from the page."
   },
   {
    "at": "sent",
    "text": "Ok, it's working on it."
   },
   {
+   "at": "waiting",
+   "text": "Still going."
+  },
+  {
    "at": "result",
    "text": "So it says it can't access my orders, the search orders tool never gets called."
+  },
+  {
+   "at": "server-error",
+   "text": "And the terminal shows the take failed, umm, search orders was never called."
   },
   {
    "at": "notepad",

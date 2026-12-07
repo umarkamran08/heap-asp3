@@ -1,0 +1,9 @@
+{
+ "text": "And, uh, the image never reaches the agent, it says it can't see any chart.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 5.991,
+ "file": "59a4309eec275794d39716b2250f123d.mp3",
+ "clip": "AGENTSPEC-angular-06-MultimodalAttachments",
+ "at": "result"
+}

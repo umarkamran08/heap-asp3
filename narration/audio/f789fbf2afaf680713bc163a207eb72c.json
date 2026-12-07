@@ -1,0 +1,9 @@
+{
+ "text": "So the page says nothing changes in your agent, the frontend just registers the component, and the card shows when the agent calls the tool.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 9.799,
+ "file": "f789fbf2afaf680713bc163a207eb72c.mp3",
+ "clip": "AGENTSPEC-angular-12-GenUiToolBased",
+ "at": "evidence"
+}

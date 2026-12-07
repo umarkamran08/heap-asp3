@@ -1,0 +1,9 @@
+{
+ "text": "The page says ask for the weather in Paris, and a weather card shows up in the chat, with a loading state first and then the result.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 9.242,
+ "file": "04217fa56d53160699136d40187ff1cc.mp3",
+ "clip": "AGENTSPEC-angular-13-GenUiToolRendering",
+ "at": "evidence"
+}

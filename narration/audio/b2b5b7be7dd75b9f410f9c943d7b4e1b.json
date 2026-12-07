@@ -1,0 +1,9 @@
+{
+ "text": "I'm asking the agent to search my shipped orders, so, umm, it should call the search orders tool from the page.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 8.313,
+ "file": "b2b5b7be7dd75b9f410f9c943d7b4e1b.mp3",
+ "clip": "AGENTSPEC-angular-22-WebMcp",
+ "at": "action"
+}

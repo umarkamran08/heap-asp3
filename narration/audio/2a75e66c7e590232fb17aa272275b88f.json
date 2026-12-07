@@ -1,0 +1,9 @@
+{
+ "text": "I'm asking for an app from the MCP server, so, umm, it should show that app right inside the chat.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 7.291,
+ "file": "2a75e66c7e590232fb17aa272275b88f.mp3",
+ "clip": "AGENTSPEC-angular-15-McpApps",
+ "at": "action"
+}

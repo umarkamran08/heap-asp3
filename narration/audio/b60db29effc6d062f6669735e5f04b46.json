@@ -1,0 +1,9 @@
+{
+ "text": "So this is the problem, the page says MCP tool requests go through the selected agent and the app shows in the chat, but, uh, for Agent Spec they never get there.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 10.681,
+ "file": "b60db29effc6d062f6669735e5f04b46.mp3",
+ "clip": "AGENTSPEC-angular-15-McpApps",
+ "at": "evidence"
+}

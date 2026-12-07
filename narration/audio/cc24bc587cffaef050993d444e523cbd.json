@@ -1,0 +1,9 @@
+{
+ "text": "Right here it says the same search orders handler runs for your CopilotKit agent and for browser agents, so, umm, the agent should be able to call it.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 9.845,
+ "file": "cc24bc587cffaef050993d444e523cbd.mp3",
+ "clip": "AGENTSPEC-angular-22-WebMcp",
+ "at": "evidence"
+}

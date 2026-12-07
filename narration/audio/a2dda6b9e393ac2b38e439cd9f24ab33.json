@@ -1,0 +1,9 @@
+{
+ "text": "I switch to London time, and then, umm, I'm asking for my name and timezone, it should know them from the context.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 8.731,
+ "file": "a2dda6b9e393ac2b38e439cd9f24ab33.mp3",
+ "clip": "AGENTSPEC-angular-18-AgentReadonly",
+ "at": "action"
+}

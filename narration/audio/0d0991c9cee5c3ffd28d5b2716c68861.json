@@ -1,0 +1,9 @@
+{
+ "text": "And the backend log says it's skipping the image part, umm, it only takes text.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 5.619,
+ "file": "0d0991c9cee5c3ffd28d5b2716c68861.mp3",
+ "clip": "AGENTSPEC-angular-06-MultimodalAttachments",
+ "at": "server-error"
+}

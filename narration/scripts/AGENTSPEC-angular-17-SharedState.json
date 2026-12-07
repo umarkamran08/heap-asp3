@@ -4,19 +4,39 @@
  "segments": [
   {
    "at": "doc",
-   "text": "Ok so this is the Shared State page for Agent Spec with Angular, and I'm reporting a problem on this page."
+   "text": "Ok so this is the Shared State page for Agent Spec with Angular, and, umm, I'm reporting a problem on this page."
   },
   {
    "at": "evidence",
-   "text": "So this is the problem, the page says after clicking mark high priority, the agent answers high."
+   "text": "So this is the problem, the page says after you click mark high priority, the agent reads that state and answers high."
   },
   {
    "at": "ide",
-   "text": "This is my project, I've implemented the exact code from the doc."
+   "text": "This is my project, and the workspace component here is, umm, the exact code from the doc."
+  },
+  {
+   "at": "versions",
+   "text": "And these are the versions it installed today."
   },
   {
    "at": "demo",
-   "text": "Moving on to the demo. After clicking mark high priority, the panel shows high, but the agent doesn't know the priority at all."
+   "text": "Ok, moving on to the demo."
+  },
+  {
+   "at": "action",
+   "text": "So I click mark high priority, the panel shows high, and now, umm, I'm asking the agent what the priority is set to right now."
+  },
+  {
+   "at": "sent",
+   "text": "Ok, let's see."
+  },
+  {
+   "at": "waiting",
+   "text": "Give it a moment."
+  },
+  {
+   "at": "result",
+   "text": "And the agent doesn't know the priority at all, even though the panel says high."
   },
   {
    "at": "notepad",

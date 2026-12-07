@@ -1,0 +1,9 @@
+{
+ "text": "And no app shows up, the agent just answers in text.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 3.855,
+ "file": "7174523a5c1b32f809b1ccb21db26508.mp3",
+ "clip": "AGENTSPEC-angular-15-McpApps",
+ "at": "result"
+}

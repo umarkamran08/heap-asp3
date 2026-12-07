@@ -4,11 +4,15 @@
  "segments": [
   {
    "at": "doc",
-   "text": "So this one's the A2UI page for Agent Spec with Angular, and, uh, there's an issue I want to show."
+   "text": "So this one's the A2UI page for Agent Spec with Angular, and, uh, there's an issue I want to show, this is the setup it gives you."
   },
   {
    "at": "ide",
-   "text": "Here's the app, the code's straight from the doc."
+   "text": "Here's the app, and the provider and catalog code you see here is, umm, straight from the doc."
+  },
+  {
+   "at": "versions",
+   "text": "And these are the versions it installed today."
   },
   {
    "at": "demo",
@@ -16,11 +20,15 @@
   },
   {
    "at": "action",
-   "text": "I'm asking for a flight card from one of the catalog components."
+   "text": "I'm asking for a flight card from one of the catalog components, so, umm, it should render as A2UI right in the chat."
   },
   {
    "at": "sent",
    "text": "Alright, give it a sec."
+  },
+  {
+   "at": "waiting",
+   "text": "Still thinking."
   },
   {
    "at": "result",

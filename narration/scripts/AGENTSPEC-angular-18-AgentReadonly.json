@@ -4,19 +4,39 @@
  "segments": [
   {
    "at": "doc",
-   "text": "Ok so this is the Agent Read-Only Context page for Agent Spec with Angular, and I'm reporting a problem on this page."
+   "text": "Ok so this is the Agent Read-Only Context page for Agent Spec with Angular, and, umm, I'm reporting a problem on this page."
   },
   {
    "at": "evidence",
-   "text": "So this is the problem, the page says the agent gets values like the user's name and timezone, but uh, Agent Spec never receives them."
+   "text": "So this is the problem, the page says the agent gets values like the user's name and timezone on every run, but, uh, Agent Spec never receives them."
   },
   {
    "at": "ide",
-   "text": "This is my project, I've implemented the exact code from the doc."
+   "text": "This is my project, and the context code you see here is, umm, the exact code from the doc."
+  },
+  {
+   "at": "versions",
+   "text": "And these are the versions it installed today."
   },
   {
    "at": "demo",
-   "text": "Moving on to the demo. I asked for my name and timezone, it should know them from the context, but the agent says it doesn't know."
+   "text": "Ok, moving on to the demo."
+  },
+  {
+   "at": "action",
+   "text": "I switch to London time, and then, umm, I'm asking for my name and timezone, it should know them from the context."
+  },
+  {
+   "at": "sent",
+   "text": "Ok, let's see."
+  },
+  {
+   "at": "waiting",
+   "text": "Give it a moment."
+  },
+  {
+   "at": "result",
+   "text": "And the agent says it doesn't know my name or my timezone."
   },
   {
    "at": "notepad",

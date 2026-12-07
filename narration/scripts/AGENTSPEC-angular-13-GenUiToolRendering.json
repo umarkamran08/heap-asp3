@@ -4,15 +4,19 @@
  "segments": [
   {
    "at": "doc",
-   "text": "So this one's the Tool Call Rendering page, Agent Spec on Angular, and it's not working right."
+   "text": "So this one's the Tool Call Rendering page, Agent Spec on Angular, and, umm, it's not working right."
   },
   {
    "at": "evidence",
-   "text": "The page says ask for the weather in Paris, and a weather card shows up."
+   "text": "The page says ask for the weather in Paris, and a weather card shows up in the chat, with a loading state first and then the result."
   },
   {
    "at": "ide",
-   "text": "So here's my project, the weather card and the tool are from the page."
+   "text": "So here's my project, and the weather card and the tool, umm, those are copied straight from the page."
+  },
+  {
+   "at": "versions",
+   "text": "And these are the versions it installed today."
   },
   {
    "at": "demo",
@@ -20,11 +24,15 @@
   },
   {
    "at": "action",
-   "text": "I'm asking for the weather in Paris."
+   "text": "I'm asking for the weather in Paris, so, umm, it should call the weather tool and the weather card should render right in the chat."
   },
   {
    "at": "sent",
    "text": "Ok, let's give it a moment."
+  },
+  {
+   "at": "waiting",
+   "text": "Hmm, taking a bit."
   },
   {
    "at": "result",

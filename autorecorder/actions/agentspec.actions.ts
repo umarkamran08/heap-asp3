@@ -16,8 +16,8 @@ import { type ActionContext, type PageActionHandler } from '../core/types';
 import { runStandardAction, sendPrompt, waitForAgentResponseCompletion } from '../core/actions';
 import { sleep } from '../core/overlays/cursor';
 import { mark } from '../core/timeline';
-import { voiceGate } from '../core/voice';
-import { beforeNotepad } from '../core/finding-flow';
+import { voiceGate, voiceHoldMs } from '../core/voice';
+import { beforeNotepad, isFlowV2 } from '../core/finding-flow';
 import { registerDocEvidence } from '../core/doc-evidence';
 import { loadFindings } from '../core/findings';
 import { closeNotepad, openNotepad, typeInNotepad } from '../core/overlays/notepad';
@@ -451,6 +451,8 @@ export const runHeadlessUiAction: PageActionHandler = async (page, config, root,
   try {
     if (!src.includes(cast)) ctx.warn('HARNESS cast not found in headless-chat.component.ts');
     writeFileSync(file, src.replace(cast, 'runAgent({ agent })'));
+    // v2 finding flow only (AUTORECORDER §2c): the page's line is back in, the rebuild is the wait.
+    if (isFlowV2()) { await voiceGate('sent'); mark('sent'); }
     for (let i = 0; i < 90 && !seen; i++) {
       await sleep(1000);
       seen = existsSync(log) && readFileSync(log, 'utf8').slice(from).includes('TS2739');
@@ -458,8 +460,10 @@ export const runHeadlessUiAction: PageActionHandler = async (page, config, root,
     await page.reload().catch(() => null);
     const overlay = await page.locator('vite-error-overlay').first()
       .waitFor({ state: 'attached', timeout: 20000 }).then(() => true).catch(() => false);
+    // v2: the compile error is on screen, so the `result` line attaches here.
+    if (isFlowV2()) { await voiceGate('result'); mark('result'); }
     mark('error', "TS2739: Type 'AbstractAgent' is missing the following properties from type 'AbstractAgent'");
-    await sleep(6000);
+    await sleep(isFlowV2() ? Math.max(1500, voiceHoldMs('result')) : 6000);
     if (!seen) ctx.warn('TS2739 never appeared in logs/angular-4370.log');
     if (!overlay) ctx.warn('No vite-error-overlay after the reload');
     await writeFinding(page, config.id, config);

@@ -4,15 +4,19 @@
  "segments": [
   {
    "at": "doc",
-   "text": "Alright, I'm on Components as Tools for Agent Spec with Angular, umm, reporting an issue here."
+   "text": "Alright, I'm on Components as Tools for Agent Spec with Angular, and, umm, I'm reporting an issue here."
   },
   {
    "at": "evidence",
-   "text": "So the page says nothing changes in your agent, the frontend just registers the component."
+   "text": "So the page says nothing changes in your agent, the frontend just registers the component, and the card shows when the agent calls the tool."
   },
   {
    "at": "ide",
-   "text": "This is the app, I copied the incident card code in from the doc."
+   "text": "This is the app, and the incident card code you see here is, umm, copied in straight from the doc."
+  },
+  {
+   "at": "versions",
+   "text": "And these are the versions it installed today."
   },
   {
    "at": "demo",
@@ -20,11 +24,15 @@
   },
   {
    "at": "action",
-   "text": "I'm asking it to show me an incident."
+   "text": "I'm asking it to show me incident INC forty seven eleven, so, umm, it should call the show incident tool and the card should pop up."
   },
   {
    "at": "sent",
    "text": "Hm, taking a sec."
+  },
+  {
+   "at": "waiting",
+   "text": "Still going."
   },
   {
    "at": "result",

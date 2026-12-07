@@ -1,0 +1,9 @@
+{
+ "text": "So I click mark high priority, the panel shows high, and now, umm, I'm asking the agent what the priority is set to right now.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 9.892,
+ "file": "24833b65eaa743d8be07903835793205.mp3",
+ "clip": "AGENTSPEC-angular-17-SharedState",
+ "at": "action"
+}
