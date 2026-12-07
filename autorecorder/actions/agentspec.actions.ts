@@ -550,6 +550,10 @@ export const runHitlPageAction: PageActionHandler = async (page, config, _root, 
     const r = await lastReply(page);
     if (resumed && !/approved/i.test(r)) { resumed = false; decisionLost = r.slice(0, 160); }
     await sleep(1500);
+  } else {
+    // Text-only reply: settle emits the clip's `result` mark (without it the result line was dropped).
+    await settle(page, msgCount, ctx);
+    await glideTo(page, page.locator('copilot-chat-assistant-message').last(), 2500);
   }
   await finish(page, config, ctx,
     !shown ? 'The approval card never appeared: requestApproval was not called.'
