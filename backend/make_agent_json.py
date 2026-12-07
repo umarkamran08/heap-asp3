@@ -10,7 +10,7 @@ from pyagentspec.serialization import AgentSpecSerializer
 
 llm = OpenAiCompatibleConfig(
     name="my_llm",
-    model_id="gpt-6-luna",  # CHANGED: harness model
+    model_id="gpt-6-luna",  # the docs' own model (Copilot Runtime page's BuiltInAgent; the Angular pages give no Agent Spec model), unchanged
     url="https://api.openai.com/v1",
 )
 agent = Agent(
