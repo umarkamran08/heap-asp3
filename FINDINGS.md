@@ -2,7 +2,7 @@
 
 Open doc defects on the Angular section of the Agent Spec docs. Built 2026-12-02 without a local probe (owner): statuses are anchored on the QA team's testing doc (Openspec (Angular) table); pages with no team row are set from the rendered doc and the published adapter source (`ag_ui_agentspec` 0.2.0), plus direct requests to the harness agent server. To be confirmed by the first CI run.
 
-Stack: @copilotkit/angular 0.6.0, @copilotkit/runtime 1.91.0, @copilotkit/voice 1.91.0, @angular/core 22 · ag-ui-agent-spec 0.2.0, pyagentspec 26.3.1, langgraph 1.2.25, wayflowcore 26.1.2, fastapi 0.165.0 (backend/uv.lock, Python 3.13) · Node 26.7.0, npm 12 · Windows 11 Pro · docs https://docs.copilotkit.ai/angular/agent-spec, snapshot 2026-12-02
+Stack: @copilotkit/angular 0.6.0, @copilotkit/runtime 1.91.0, @copilotkit/voice 1.91.0, @angular/core 22 · ag-ui-agent-spec 0.2.0, pyagentspec 26.3.1, langgraph 1.2.25, wayflowcore 26.1.2, fastapi 0.165.2 (backend/uv.lock, Python 3.13) · Node 26.7.0, npm 12 · Windows 11 Pro · docs https://docs.copilotkit.ai/angular/agent-spec, snapshot 2026-12-02
 
 **Adapter behaviour behind most entries below.** `AgentSpecAgent.run` hands the runtimes only `RunAgentInput.messages` (`runtimes/langgraph_runner.py`, `runtimes/wayflow_runner.py`); `tools`, `context` and `state` are never read, and `message_content.content_to_text` keeps only text parts. Checked on the harness server (`POST 8371/langgraph/` with a `requestApproval` tool, a context entry and `state.priority = "high"`): the agent answered "NO TOOL. I can't see the app state, so I don't know your name or the priority." Agent Spec tools must be declared in the Agent Spec config (`ClientTool` / `ServerTool`; LangGraph page: "Frontend tools (Agent Spec `ClientTool`) run in the browser"); no Angular page shows one.
 
@@ -15,6 +15,14 @@ Stack: @copilotkit/angular 0.6.0, @copilotkit/runtime 1.91.0, @copilotkit/voice 
 - **Error:** `ng serve` / `tsc -p tsconfig.app.json`: `TS2739: Type 'AbstractAgent' is missing the following properties from type 'AbstractAgent': _threadId, _maxEnforcedEntries, maxEnforcedEntries` (checked locally 2026-12-02).
 - **Cause:** `@copilotkit/angular` 0.6.0 pins `@ag-ui/client` 1.0.2 exactly, while `@copilotkit/core` 1.91.0 (what the quickstart's unversioned install gives today) uses 1.0.5, so two `AbstractAgent` types meet on this line.
 - **Confirmed by harness:** a HARNESS cast (`agent: agent as any`) on that line lets the rest of the app compile.
+
+### [Multimodal Attachments](https://docs.copilotkit.ai/angular/agent-spec/multimodal-attachments)
+
+**#12 The Agent Spec backend drops every image / document part, and the page never says so.**
+- **Doc:** "Multimodal input sends image or document content parts with the user's message." and "The selected model and backend must support each content type you allow."
+- **Result:** the chart image is attached and sent, the agent answers that it can't see any chart. Backend log: `[AG-UI Agent Spec] Skipping non-text 'image' content part in message …: the Agent Spec runtimes accept text content only.`
+- **Cause:** `ag_ui_agentspec/message_content.py` `content_to_text()` keeps only `text` parts; both runners call it on every user message (`runtimes/langgraph_runner.py:48`, `runtimes/wayflow_runner.py:30,53,70`). `ag-ui-agent-spec` 0.2.0 is PyPI latest. No Agent Spec backend can take attachments, and the page (under `/angular/agent-spec/`) only gives the generic "backend must support" line.
+- **Runs:** failed 2026-12-06 (r47692859515) and the 2026-12-07 probe (2/2); the 2026-12-02 and 2026-12-07 (r47790892136) passes were reply guesses: the backend log shows the image dropped in that take too.
 
 ### [HITL Overview](https://docs.copilotkit.ai/angular/agent-spec/human-in-the-loop)
 
@@ -95,7 +103,6 @@ Stack: @copilotkit/angular 0.6.0, @copilotkit/runtime 1.91.0, @copilotkit/voice 
 ## Minor notes
 
 - #1 Quickstart: the "Connect the selected agent backend" step is a callout only; the linked Copilot Runtime guide shows a Next.js route and sends Express / Node users back to the quickstart. No Node runtime server and no Agent Spec agent on the page (harness: `frontend/server.ts`, `ADDED:`, with an `HttpAgent` to the LangGraph page's `backend/app.py`). `HttpAgent` comes from `@ag-ui/client`, which the install step never adds.
-- #12 Multimodal Attachments: no Agent Spec note; `content_to_text` drops image / file parts ("Skipping non-text … content part"), so the agent answers without seeing the attachment. Kept ✅ on the team's result; to be confirmed by CI.
 - #13 Agent Spec LangGraph / WayFlow: `backend/app.py` reads `agent.json`, which neither page gives (harness: `backend/make_agent_json.py`, `ADDED:`); the UI step is the Next.js starter (`pnpm dev`, `http://localhost:3000`) on an Angular page.
 - #14 Voice: the backend setup link leads to the React voice page; `transcriptionService` moves to the Angular runtime as is.
 - #15 Headless Threads: `selectedThreadId` is never defined (add a signal); the list needs CopilotKit Intelligence.

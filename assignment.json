@@ -292,7 +292,7 @@
    "child": true,
    "docPath": "multimodal-attachments",
    "reachable": "sidebar",
-   "status": "✅",
+   "status": "❌",
    "findings": [
     12
    ],
@@ -305,16 +305,33 @@
    "added": "2026-12-02",
    "probed": false,
    "notes": [
-    "Note: the page has no Agent Spec note; the adapter passes only text parts to the model, so the agent may not see the image."
+    "Issue: the Agent Spec backend drops image and document parts (`content_to_text` keeps text only), so the agent never sees the attachment; the page never says so."
    ],
    "links": [
     {
      "text": null,
      "clip": "AGENTSPEC-angular-06-MultimodalAttachments",
      "loom": "https://www.loom.com/share/34de954b5332405c899c213f78327451",
-     "filmed": "2026-12-03"
+     "filmed": "2026-12-03",
+     "narration": "narration/scripts/AGENTSPEC-angular-06-MultimodalAttachments.json"
     }
-   ]
+   ],
+   "finding": {
+    "level": 1,
+    "evidence": [
+     {
+      "text": "The selected model and backend must support each content type you allow.",
+      "caption": "Agent Spec backend drops attachments (FINDINGS.md #12)"
+     }
+    ],
+    "note": [
+     "page says attachments send image or document parts with the message",
+     "attached the chart and asked about it, agent says it cant see any chart",
+     "backend log says skipping non-text image content part, agent spec runtimes accept text content only",
+     "content_to_text in ag_ui_agentspec keeps only text parts so no agent spec backend gets the image",
+     "page only says backend must support each content type, never that agent spec supports none"
+    ]
+   }
   },
   {
    "id": "voice",

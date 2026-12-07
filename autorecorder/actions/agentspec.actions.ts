@@ -335,14 +335,25 @@ export const runPrebuiltAction: PageActionHandler = async (page, config, _root, 
   else await glideTo(page, page.locator('copilot-popup copilot-chat-assistant-message').last(), 2000);
 };
 
-/** Multimodal attachments: attach the chart image, ask about it, the reply reads it. */
+/**
+ * Multimodal attachments: attach the chart image, ask about it, the reply reads it.
+ * The model can guess "Q4" without the image, so the backend log decides too: the Agent Spec
+ * adapter logs every content part it drops (FINDINGS.md #12).
+ */
 export const runAttachmentsAction: PageActionHandler = async (page, config, root, ctx) => {
+  const backendLog = join(root, 'logs', 'backend-8371.log');
+  const logFrom = existsSync(backendLog) ? readFileSync(backendLog, 'utf-8').length : 0;
   await attachImage(page, root);
   const msgCount = await sendPrompt(page, config.prompt, { timeoutMs: 15000 });
   await settle(page, msgCount, ctx);
   const reply = await lastReply(page);
-  if (!/quarterly|revenue|q4|300/i.test(reply)) ctx.fail(`The agent did not read the attached chart: "${reply.slice(0, 160)}"`);
   await glideTo(page, page.locator('copilot-chat-assistant-message').last(), 2500);
+  const logNew = existsSync(backendLog) ? readFileSync(backendLog, 'utf-8').slice(logFrom) : '';
+  const dropped = logNew.split('\n').find((l) => /Skipping non-text '(image|document)' content part/.test(l));
+  const readIt = /quarterly|revenue|q4|300/i.test(reply);
+  await finish(page, config, ctx,
+    dropped ? `The backend dropped the attached image: ${dropped.trim().slice(0, 200)}`
+    : !readIt ? `The agent did not read the attached chart: "${reply.slice(0, 160)}"` : undefined);
 };
 
 /**

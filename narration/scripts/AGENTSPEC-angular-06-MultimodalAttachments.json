@@ -1,0 +1,42 @@
+{
+ "clip": "AGENTSPEC-angular-06-MultimodalAttachments",
+ "page": "multimodal-attachments",
+ "segments": [
+  {
+   "at": "doc",
+   "text": "Alright, this is the Multimodal Attachments page, Agent Spec on Angular, and, umm, there's a problem with it."
+  },
+  {
+   "at": "evidence",
+   "text": "So this line just says the backend has to support each file type, but it never tells you Agent Spec supports none."
+  },
+  {
+   "at": "ide",
+   "text": "Here's the app, the attachments config is copied right off the page."
+  },
+  {
+   "at": "demo",
+   "text": "Ok, let's try it."
+  },
+  {
+   "at": "action",
+   "text": "I'm attaching a chart and asking for its title and the top quarter."
+  },
+  {
+   "at": "sent",
+   "text": "Hm, it's working on it."
+  },
+  {
+   "at": "result",
+   "text": "And, uh, the image never reaches the agent, so it can't actually read the chart."
+  },
+  {
+   "at": "notepad",
+   "text": "So basically, the page says attachments go along with the message. But the Agent Spec adapter keeps only the text parts and drops the image, and the page never mentions that."
+  },
+  {
+   "at": "+",
+   "text": "So yeah, worth a look when you get a chance."
+  }
+ ]
+}

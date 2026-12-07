@@ -1,0 +1,9 @@
+{
+ "text": "So this line just says the backend has to support each file type, but it never tells you Agent Spec supports none.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 7.291,
+ "file": "367fee080620ff06a6fb20013e2ca896.mp3",
+ "clip": "AGENTSPEC-angular-06-MultimodalAttachments",
+ "at": "evidence"
+}

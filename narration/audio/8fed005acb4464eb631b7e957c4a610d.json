@@ -1,0 +1,9 @@
+{
+ "text": "So basically, the page says attachments go along with the message. But the Agent Spec adapter keeps only the text parts and drops the image, and the page never mentions that.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 13.235,
+ "file": "8fed005acb4464eb631b7e957c4a610d.mp3",
+ "clip": "AGENTSPEC-angular-06-MultimodalAttachments",
+ "at": "notepad"
+}
