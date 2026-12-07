@@ -17,7 +17,7 @@ import { runStandardAction, sendPrompt, waitForAgentResponseCompletion } from '.
 import { sleep } from '../core/overlays/cursor';
 import { mark } from '../core/timeline';
 import { voiceGate, voiceHoldMs } from '../core/voice';
-import { beforeNotepad, isFlowV2 } from '../core/finding-flow';
+import { beforeNotepad, isFlowV2, showBuildError } from '../core/finding-flow';
 import { registerDocEvidence } from '../core/doc-evidence';
 import { loadFindings } from '../core/findings';
 import { closeNotepad, openNotepad, typeInNotepad } from '../core/overlays/notepad';
@@ -460,10 +460,9 @@ export const runHeadlessUiAction: PageActionHandler = async (page, config, root,
     await page.reload().catch(() => null);
     const overlay = await page.locator('vite-error-overlay').first()
       .waitFor({ state: 'attached', timeout: 20000 }).then(() => true).catch(() => false);
-    // v2: the compile error is on screen, so the `result` line attaches here.
-    if (isFlowV2()) { await voiceGate('result'); mark('result'); }
-    mark('error', "TS2739: Type 'AbstractAgent' is missing the following properties from type 'AbstractAgent'");
-    await sleep(isFlowV2() ? Math.max(1500, voiceHoldMs('result')) : 6000);
+    // The compile error is on screen: v2 shape `build` voices it under `build-error` (AUTORECORDER §2c);
+    // the old flow marks `error` and holds 6 s, as before.
+    await showBuildError(page, "TS2739: Type 'AbstractAgent' is missing the following properties from type 'AbstractAgent'", 6000);
     if (!seen) ctx.warn('TS2739 never appeared in logs/angular-4370.log');
     if (!overlay) ctx.warn('No vite-error-overlay after the reload');
     await writeFinding(page, config.id, config);

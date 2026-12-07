@@ -4,27 +4,23 @@
  "segments": [
   {
    "at": "doc",
-   "text": "Alright, this is the Pausing the Agent for Input page, Agent Spec on Angular, and umm, there's a problem here."
+   "text": "Alright, this is the Pausing the Agent for Input page, for Agent Spec on Angular, and umm, there's a problem on this one I want to show you."
   },
   {
    "at": "evidence",
-   "text": "So the page talks about the backend agent pausing, but it never shows an Agent Spec agent that pauses."
+   "text": "So the page says, when the backend agent pauses for input, you get the pending decision here. But, uh, the page only gives you the frontend panel. There's no Agent Spec agent that pauses, anywhere on the page."
   },
   {
    "at": "evidence#2",
-   "text": "And it relies on AG-UI interrupts, which Agent Spec agents don't send at all."
-  },
-  {
-   "at": "+",
-   "text": "So the page only gives the frontend panel, and there's nothing that would ever pause, uh, so it can't work as written."
+   "text": "And then it says it works with standard AG-UI interrupts. Thing is, umm, Agent Spec agents don't send AG-UI interrupts at all, so there's nothing that could ever pause the run."
   },
   {
    "at": "notepad",
-   "text": "Basically, you'd have to write the whole pausing agent yourself, and with Agent Spec it can't even send an interrupt, so the panel never shows."
+   "text": "So basically, you'd have to write the whole pausing agent yourself, and with Agent Spec it can't even send an interrupt, so the panel never shows up."
   },
   {
    "at": "+",
-   "text": "Anyway, that needs looking at, thanks."
+   "text": "Anyway, that's what I found on this page, please take a look, thanks."
   }
  ]
 }

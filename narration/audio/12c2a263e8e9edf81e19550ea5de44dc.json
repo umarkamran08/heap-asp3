@@ -1,0 +1,9 @@
+{
+ "text": "And then it says it works with standard AG-UI interrupts. Thing is, umm, Agent Spec agents don't send AG-UI interrupts at all, so there's nothing that could ever pause the run.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 12.26,
+ "file": "12c2a263e8e9edf81e19550ea5de44dc.mp3",
+ "clip": "AGENTSPEC-angular-20-UseInterrupt",
+ "at": "evidence#2"
+}

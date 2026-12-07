@@ -1,0 +1,9 @@
+{
+ "text": "So the page says, when the backend agent pauses for input, you get the pending decision here. But, uh, the page only gives you the frontend panel. There's no Agent Spec agent that pauses, anywhere on the page.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 14.35,
+ "file": "865a845ac4f20f21e5b62f77dd33968a.mp3",
+ "clip": "AGENTSPEC-angular-20-UseInterrupt",
+ "at": "evidence"
+}

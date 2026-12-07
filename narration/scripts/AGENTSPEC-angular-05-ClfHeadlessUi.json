@@ -4,19 +4,31 @@
  "segments": [
   {
    "at": "doc",
-   "text": "Ok so this is the Headless UI page for Agent Spec with Angular, and I'm reporting a problem on this page."
+   "text": "Ok so this is the Headless UI page for Agent Spec with Angular, and umm, there's a problem on it I want to show you."
   },
   {
    "at": "evidence",
-   "text": "So this is the problem, umm, this run agent line from the page doesn't compile with the packages you get today."
+   "text": "So this run agent line, straight from the page, is what breaks. With the packages you get today, it doesn't compile."
   },
   {
    "at": "ide",
-   "text": "This is my project, I've implemented the exact code from the doc."
+   "text": "Here's my Angular project, the headless chat component is the doc's code copied in, apart from one cast I had to add so the other pages build."
+  },
+  {
+   "at": "versions",
+   "text": "And these are the versions it installed today."
   },
   {
    "at": "demo",
-   "text": "Moving on to the demo. The headless chat should load and send messages, but the Angular dev server fails to compile, with a type error on run agent."
+   "text": "Ok, let's open the demo. The headless chat loads fine for now, because the cast is still in there."
+  },
+  {
+   "at": "sent",
+   "text": "Now I'm putting the page's exact line back in, and uh, the dev server rebuilds."
+  },
+  {
+   "at": "build-error",
+   "text": "And there it is, a type error, abstract agent is missing a bunch of properties, so the app won't compile at all."
   },
   {
    "at": "notepad",

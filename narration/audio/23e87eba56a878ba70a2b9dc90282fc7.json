@@ -1,0 +1,9 @@
+{
+ "text": "So basically, you'd have to write the whole pausing agent yourself, and with Agent Spec it can't even send an interrupt, so the panel never shows up.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 9.242,
+ "file": "23e87eba56a878ba70a2b9dc90282fc7.mp3",
+ "clip": "AGENTSPEC-angular-20-UseInterrupt",
+ "at": "notepad"
+}

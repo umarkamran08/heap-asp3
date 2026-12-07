@@ -88,7 +88,7 @@ export const PAGES = definePages([
     waitAfterPromptMs: 3000,
   },
   {
-    id: 'clf-headless-ui',
+    id: 'clf-headless-ui', findingFlow: 'v2', shape: 'build' /* v2 compile/build-error shape, AUTORECORDER §2c */,
     name: 'Headless UI',
     videoName: 'ClfHeadlessUi',
     docPath: 'custom-look-and-feel/headless-ui',
@@ -291,7 +291,7 @@ export const PAGES = definePages([
     prompt: 'Use the requestApproval tool to ask me before deleting the staging database. Then quote exactly the JSON result the tool returned.',
   },
   {
-    id: 'use-interrupt',
+    id: 'use-interrupt', findingFlow: 'v2' /* v2 doc-only shape, AUTORECORDER §2c */,
     name: 'Pausing the Agent for Input',
     videoName: 'UseInterrupt',
     // AUTORECORDER §2b shape A: only a frontend panel; no Agent Spec agent that pauses is given (Agent Spec has no interrupts). Doc + evidence + Notepad, no IDE, no demo.
