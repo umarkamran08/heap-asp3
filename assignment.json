@@ -1068,7 +1068,8 @@
      "loom": "https://www.loom.com/share/41a55aa66a64419bbd102436d319b234",
      "filmed": "2026-12-06"
     }
-   ]
+   ],
+   "excluded": "owner 2026-12-08: not filmed or reported (removed from the team doc)"
   },
   {
    "id": "wayflow",
@@ -1100,7 +1101,8 @@
      "loom": "https://www.loom.com/share/f2b49ddac6774b5a80e1d9164a93e015",
      "filmed": "2026-12-06"
     }
-   ]
+   ],
+   "excluded": "owner 2026-12-08: not filmed or reported (removed from the team doc)"
   },
   {
    "id": "multi-agent-subagents",
