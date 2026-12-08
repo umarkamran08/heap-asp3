@@ -4,19 +4,11 @@
  "segments": [
   {
    "at": "doc",
-   "text": "So this one's the A2UI page for Agent Spec with Angular, and, uh, there's an issue I want to show, this is the setup it gives you."
+   "text": "So this one's the A2UI page for Agent Spec with Angular, and, uh, there's an issue I want to show."
   },
   {
    "at": "ide",
-   "text": "Here's the app, and the provider and catalog code you see here is, umm, straight from the doc."
-  },
-  {
-   "at": "+",
-   "text": "There's the catalog it registers, and the components it should be able to pick from, umm, all from the page."
-  },
-  {
-   "at": "versions",
-   "text": "And these are the versions it installed today."
+   "text": "Here's the app, the code's straight from the doc."
   },
   {
    "at": "demo",
@@ -24,15 +16,11 @@
   },
   {
    "at": "action",
-   "text": "I'm asking for a flight card from one of the catalog components, so, umm, it should render as A2UI right in the chat."
+   "text": "I'm asking for a flight card from one of the catalog components."
   },
   {
    "at": "sent",
    "text": "Alright, give it a sec."
-  },
-  {
-   "at": "waiting",
-   "text": "Still thinking."
   },
   {
    "at": "result",
@@ -41,10 +29,6 @@
   {
    "at": "+",
    "text": "So yeah, that needs looking at."
-  },
-  {
-   "at": "+",
-   "text": "I tried it a few times, uh, and it's the same plain text every time, no surface at all."
   }
  ]
 }
