@@ -229,7 +229,7 @@ export const PAGES = definePages([
     waitAfterPromptMs: 3000,
   },
   {
-    id: 'mcp-apps', findingFlow: 'v2' /* owner run 2 2026-12-08, AUTORECORDER §2c */,
+    id: 'mcp-apps',
     name: 'MCP Apps',
     videoName: 'McpApps',
     docPath: 'generative-ui/mcp-apps',
