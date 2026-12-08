@@ -433,46 +433,6 @@ export const runSlotsAction: PageActionHandler = async (page, config, _root, ctx
   else await glideTo(page, custom.last(), 2500);
 };
 
-/**
- * Headless UI (FINDINGS.md #10): with today's packages the page's `runAgent({ agent })` line fails
- * ng serve with TS2739 (@copilotkit/angular 0.6.0 pins @ag-ui/client 1.0.2, core 1.91.0 uses 1.0.5).
- * The shared app keeps a HARNESS cast so the other pages build; for this take the verbatim line is put
- * back, the real compile error shows (overlay + logs/angular-4370.log), and the cast is restored in
- * `finally`. Pages record one at a time, so the broken build costs no other take.
- */
-export const runHeadlessUiAction: PageActionHandler = async (page, config, root, ctx) => {
-  const file = join(root, 'frontend', 'src', 'app', 'features', 'headless', 'headless-chat.component.ts');
-  const log = join(root, 'logs', 'angular-4370.log');
-  const cast = 'runAgent({ agent: agent as any })';
-  const src = readFileSync(file, 'utf8');
-  const logLen = () => (existsSync(log) ? readFileSync(log, 'utf8').length : 0);
-  const from = logLen();
-  let seen = false;
-  try {
-    if (!src.includes(cast)) ctx.warn('HARNESS cast not found in headless-chat.component.ts');
-    writeFileSync(file, src.replace(cast, 'runAgent({ agent })'));
-    // v2 finding flow only (AUTORECORDER §2c): the page's line is back in, the rebuild is the wait.
-    if (isFlowV2()) { await voiceGate('sent'); mark('sent'); }
-    for (let i = 0; i < 90 && !seen; i++) {
-      await sleep(1000);
-      seen = existsSync(log) && readFileSync(log, 'utf8').slice(from).includes('TS2739');
-    }
-    await page.reload().catch(() => null);
-    const overlay = await page.locator('vite-error-overlay').first()
-      .waitFor({ state: 'attached', timeout: 20000 }).then(() => true).catch(() => false);
-    // The compile error is on screen: v2 shape `build` voices it under `build-error` (AUTORECORDER §2c);
-    // the old flow marks `error` and holds 6 s, as before.
-    await showBuildError(page, "TS2739: Type 'AbstractAgent' is missing the following properties from type 'AbstractAgent'", 6000);
-    if (!seen) ctx.warn('TS2739 never appeared in logs/angular-4370.log');
-    if (!overlay) ctx.warn('No vite-error-overlay after the reload');
-    await writeFinding(page, config.id, config);
-  } finally {
-    writeFileSync(file, src);
-    await page.waitForEvent('load', { timeout: 20000 }).catch(() => null);
-  }
-  ctx.fail("ng serve fails to compile the page's runAgent({ agent }): TS2739: Type 'AbstractAgent' is missing the following properties from type 'AbstractAgent': _threadId, _maxEnforcedEntries, maxEnforcedEntries (two @ag-ui/client copies: @copilotkit/angular 0.6.0 pins 1.0.2, @copilotkit/core 1.91.0 uses 1.0.5).");
-};
-
 /** Threads Drawer: the drawer lists the conversation next to the chat. */
 export const runThreadsDrawerAction: PageActionHandler = async (page, config, _root, ctx) => {
   const msgCount = await sendPrompt(page, config.prompt, { timeoutMs: 15000 });

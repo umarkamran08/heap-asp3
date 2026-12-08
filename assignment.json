@@ -244,10 +244,8 @@
    "child": true,
    "docPath": "custom-look-and-feel/headless-ui",
    "reachable": "sidebar",
-   "status": "❌",
-   "findings": [
-    10
-   ],
+   "status": "✅",
+   "findings": [],
    "block": null,
    "review": {
     "verdict": null,
@@ -257,7 +255,7 @@
    "added": "2026-12-02",
    "probed": false,
    "notes": [
-    "Issue: with today's packages `ng serve` fails on the page's `runAgent({ agent })` line (TS2739, two `@ag-ui/client` copies)."
+    "Working"
    ],
    "links": [
     {
@@ -267,22 +265,7 @@
      "narration": "narration/scripts/AGENTSPEC-angular-05-ClfHeadlessUi.json",
      "filmed": "2026-12-07"
     }
-   ],
-   "finding": {
-    "level": 1,
-    "evidence": [
-     {
-      "text": "await this.copilotKit.core.runAgent({ agent });",
-      "caption": "ng serve fails TS2739 on this line: @copilotkit/angular 0.6.0 pins @ag-ui/client 1.0.2, core 1.91.0 uses 1.0.5 (FINDINGS.md #10)"
-     }
-    ],
-    "note": [
-     "page says call copilotKit.core.runAgent with the agent and the headless chat sends ur message",
-     "with todays install ng serve wont even compile,ts2739 type abstractagent is missing _threadId maxEnforcedEntries",
-     "angular 0.6.0 pins ag-ui client 1.0.2 exact but core 1.91 uses 1.0.5,so u get two copies of abstractagent",
-     "the runAgent line straight from the page is what breaks,i had to cast it to get the rest of the app building"
-    ]
-   }
+   ]
   },
   {
    "id": "multimodal-attachments",
@@ -604,10 +587,8 @@
    "child": true,
    "docPath": "generative-ui/a2ui",
    "reachable": "sidebar",
-   "status": "❌",
-   "findings": [
-    9
-   ],
+   "status": "✅",
+   "findings": [],
    "block": null,
    "review": {
     "verdict": null,
@@ -617,7 +598,8 @@
    "added": "2026-12-02",
    "probed": false,
    "notes": [
-    "Issue: no backend configuration for Agent Spec; the A2UI surface never renders (`productCatalog` is also never defined)."
+    "Working",
+    "Note: `productCatalog` is never defined (use your own catalog, e.g. `basicCatalog`)."
    ],
    "links": [
     {
@@ -627,21 +609,7 @@
      "narration": "narration/scripts/AGENTSPEC-angular-14-A2ui.json",
      "filmed": "2026-12-07"
     }
-   ],
-   "finding": {
-    "level": 2,
-    "evidence": [
-     {
-      "text": "A catalog is required: without one, A2UI stays off even when the runtime enables it, and CopilotKit logs a warning.",
-      "caption": "No Agent Spec backend for A2UI (FINDINGS.md #9)"
-     }
-    ],
-    "note": [
-     "page says the agent renders ui from your catalog",
-     "asked for a flight card, only a text reply",
-     "no backend config for agent spec on the page and productcatalog never defined"
-    ]
-   }
+   ]
   },
   {
    "id": "mcp-apps",

@@ -61,8 +61,7 @@ export class HeadlessChatComponent {
     this.draft.set('');
     // headless : run agent start
     // verbatim (doc): await this.copilotKit.core.runAgent({ agent });
-    // HARNESS: cast so ng serve compiles the shared app; verbatim line fails TS2739 (two @ag-ui/client copies), FINDINGS.md #10
-    await this.copilotKit.core.runAgent({ agent: agent as any });
+    await this.copilotKit.core.runAgent({ agent });
     // headless : run agent end
   }
 }
