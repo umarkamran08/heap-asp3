@@ -587,8 +587,10 @@
    "child": true,
    "docPath": "generative-ui/a2ui",
    "reachable": "sidebar",
-   "status": "✅",
-   "findings": [],
+   "status": "❌",
+   "findings": [
+    9
+   ],
    "block": null,
    "review": {
     "verdict": null,
@@ -598,8 +600,7 @@
    "added": "2026-12-02",
    "probed": false,
    "notes": [
-    "Working",
-    "Note: `productCatalog` is never defined (use your own catalog, e.g. `basicCatalog`)."
+    "Issue: no backend configuration for Agent Spec; the A2UI surface never renders (`productCatalog` is also never defined)."
    ],
    "links": [
     {
@@ -609,7 +610,21 @@
      "narration": "narration/scripts/AGENTSPEC-angular-14-A2ui.json",
      "filmed": "2026-12-07"
     }
-   ]
+   ],
+   "finding": {
+    "level": 2,
+    "evidence": [
+     {
+      "text": "A catalog is required: without one, A2UI stays off even when the runtime enables it, and CopilotKit logs a warning.",
+      "caption": "No Agent Spec backend for A2UI (FINDINGS.md #9)"
+     }
+    ],
+    "note": [
+     "page says the agent renders ui from your catalog",
+     "asked for a flight card, only a text reply",
+     "no backend config for agent spec on the page and productcatalog never defined"
+    ]
+   }
   },
   {
    "id": "mcp-apps",

@@ -86,10 +86,15 @@ Stack: @copilotkit/angular 0.6.0, @copilotkit/runtime 1.91.0, @copilotkit/voice 
 - **Doc:** `provideCopilotKit({ runtimeUrl: "/api/copilotkit", defaultWebMCPTools: true })` in `src/app/app.config.ts`.
 - **Result:** with `@copilotkit/angular` 0.6.0 (npm latest) the snippet fails to compile: TS2353 "'defaultWebMCPTools' does not exist in type 'CopilotKitConfig'" (`frontend/doc-verbatim/webmcp/app.config.ts`); the provider also never passes it to `CopilotKitCore`, so the setting has no effect on Angular. Not in the clip (the clip shows #21).
 
+### [A2UI](https://docs.copilotkit.ai/angular/agent-spec/generative-ui/a2ui)
+
+**#9 No backend configuration for Agent Spec (already reported by the team).**
+- **Doc:** `a2ui: { catalog: productCatalog, … }`; "A catalog is required: without one, A2UI stays off even when the runtime enables it, and CopilotKit logs a warning."
+- **Result (expected):** no A2UI surface renders. `productCatalog` is never defined (harness: `basicCatalog`), and the runtime's A2UI middleware works through the `render_a2ui` tool and the catalog schema in `context`, both of which the Agent Spec adapter drops.
+
 ## Minor notes
 
 - #1 Quickstart: the "Connect the selected agent backend" step is a callout only; the linked Copilot Runtime guide shows a Next.js route and sends Express / Node users back to the quickstart. No Node runtime server and no Agent Spec agent on the page (harness: `frontend/server.ts`, `ADDED:`, with an `HttpAgent` to the LangGraph page's `backend/app.py`). `HttpAgent` comes from `@ag-ui/client`, which the install step never adds.
-- A2UI: `productCatalog` is never defined (harness: `basicCatalog`).
 - #13 Agent Spec LangGraph / WayFlow: `backend/app.py` reads `agent.json`, which neither page gives (harness: `backend/make_agent_json.py`, `ADDED:`); the UI step is the Next.js starter (`pnpm dev`, `http://localhost:3000`) on an Angular page.
 - #14 Voice: the backend setup link leads to the React voice page; `transcriptionService` moves to the Angular runtime as is.
 - #15 Headless Threads: `selectedThreadId` is never defined (add a signal); the list needs CopilotKit Intelligence.
@@ -107,7 +112,7 @@ Stack: @copilotkit/angular 0.6.0, @copilotkit/runtime 1.91.0, @copilotkit/voice 
 
 ## Resolved on @copilotkit/angular 0.7.0
 
-Kept for history (owner, 2026-12-08). Both pages work on 0.7.0 and are ✅.
+Kept for history (owner, 2026-12-08). Headless UI works on 0.7.0 and is ✅.
 
 #### [Headless UI](https://docs.copilotkit.ai/angular/agent-spec/custom-look-and-feel/headless-ui)
 
@@ -117,10 +122,3 @@ Kept for history (owner, 2026-12-08). Both pages work on 0.7.0 and are ✅.
 - **Cause:** `@copilotkit/angular` 0.6.0 pins `@ag-ui/client` 1.0.2 exactly, while `@copilotkit/core` 1.91.0 (what the quickstart's unversioned install gives today) uses 1.0.5, so two `AbstractAgent` types meet on this line.
 - **Confirmed by harness:** a HARNESS cast (`agent: agent as any`) on that line lets the rest of the app compile.
 - **Resolved:** compiles verbatim on 0.7.0 (CI run 47994827909); HARNESS cast removed.
-
-#### [A2UI](https://docs.copilotkit.ai/angular/agent-spec/generative-ui/a2ui)
-
-**#9 No backend configuration for Agent Spec (already reported by the team).**
-- **Doc:** `a2ui: { catalog: productCatalog, … }`; "A catalog is required: without one, A2UI stays off even when the runtime enables it, and CopilotKit logs a warning."
-- **Result (expected):** no A2UI surface renders. `productCatalog` is never defined (harness: `basicCatalog`), and the runtime's A2UI middleware works through the `render_a2ui` tool and the catalog schema in `context`, both of which the Agent Spec adapter drops.
-- **Resolved:** the flight card renders on 0.7.0 (CI run 48035561694). Minor: `productCatalog` is never defined.
