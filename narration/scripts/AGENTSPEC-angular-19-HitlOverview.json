@@ -8,15 +8,19 @@
   },
   {
    "at": "evidence",
-   "text": "So it says the decision goes back to the agent, but, uh, it never shows an Agent Spec client tool."
+   "text": "So it says the decision goes back to the agent and the run continues, but, uh, it never shows an Agent Spec client tool for that."
   },
   {
    "at": "ide",
-   "text": "Here's my project, the Angular code is copied straight from the page."
+   "text": "Here's my project, and the Angular approval code is, umm, copied straight from the page."
   },
   {
    "at": "added",
    "text": "And this runtime server, umm, the page doesn't give it, so I had to add it myself."
+  },
+  {
+   "at": "versions",
+   "text": "And these are the versions it installed today."
   },
   {
    "at": "demo",
@@ -24,15 +28,23 @@
   },
   {
    "at": "action",
-   "text": "I'm asking it to get my approval before it deletes the staging database."
+   "text": "I'm asking it to get my approval before it deletes the staging database, so, umm, an approval card should show in the chat."
+  },
+  {
+   "at": "+",
+   "text": "And then I'd approve it, umm, and the run should carry on with my decision."
   },
   {
    "at": "sent",
    "text": "Ok, it's thinking."
   },
   {
+   "at": "waiting",
+   "text": "Hmm, taking a bit."
+  },
+  {
    "at": "result",
-   "text": "And, yeah, no approval card shows up, the agent just says in text it can't use the tool."
+   "text": "And, yeah, no approval card shows up, the agent just replies in text."
   },
   {
    "at": "notepad",

@@ -212,7 +212,7 @@ export const PAGES = definePages([
     waitAfterPromptMs: 3000,
   },
   {
-    id: 'a2ui',
+    id: 'a2ui', findingFlow: 'v2' /* owner run 2 2026-12-08, AUTORECORDER §2c */,
     name: 'A2UI',
     videoName: 'A2ui',
     docPath: 'generative-ui/a2ui',
@@ -229,7 +229,7 @@ export const PAGES = definePages([
     waitAfterPromptMs: 3000,
   },
   {
-    id: 'mcp-apps',
+    id: 'mcp-apps', findingFlow: 'v2' /* owner run 2 2026-12-08, AUTORECORDER §2c */,
     name: 'MCP Apps',
     videoName: 'McpApps',
     docPath: 'generative-ui/mcp-apps',
@@ -279,7 +279,7 @@ export const PAGES = definePages([
     prompt: 'What is my name and timezone, and which record is selected?',
   },
   {
-    id: 'human-in-the-loop',
+    id: 'human-in-the-loop', findingFlow: 'v2' /* owner run 2 2026-12-08, AUTORECORDER §2c */,
     name: 'HITL Overview',
     videoName: 'HitlOverview',
     docPath: 'human-in-the-loop',
@@ -309,7 +309,7 @@ export const PAGES = definePages([
     expectUi: expectUiFor('interrupt'),
   },
   {
-    id: 'headless-interrupts',
+    id: 'headless-interrupts', findingFlow: 'v2' /* v2 doc-only shape, AUTORECORDER §2c */,
     name: 'Headless Interrupts',
     videoName: 'HeadlessInterrupts',
     // AUTORECORDER §2b shape A: only a frontend store; no interrupt backend, the ticketing agent is defined nowhere. Doc + evidence + Notepad, no IDE, no demo.

@@ -4,27 +4,23 @@
  "segments": [
   {
    "at": "doc",
-   "text": "Ok so I'm on the Headless Interrupts page for Agent Spec with Angular, reporting an issue on it."
+   "text": "Ok so this is the Headless Interrupts page, for Agent Spec on Angular, and umm, there's a problem on this one I want to show you."
   },
   {
    "at": "evidence",
-   "text": "The page needs a backend that sends an interrupt, and, umm, it never gives one for Agent Spec."
+   "text": "So the page says, when the backend agent emits an AG-UI interrupt, the store already holds the pending decision. But, uh, it only gives you the frontend component. There's no Agent Spec backend that emits an interrupt."
   },
   {
    "at": "evidence#2",
-   "text": "And this ticketing agent it reads from, it's not defined anywhere on the page."
-  },
-  {
-   "at": "+",
-   "text": "So all you get is the frontend part, there's no agent behind it, so approve and reject could never show up."
+   "text": "And this ticketing agent the store reads from, umm, it's never defined or registered anywhere on the page."
   },
   {
    "at": "notepad",
-   "text": "So, the page says the store holds the pending decision. But there's no Agent Spec backend that sends an interrupt, the ticketing agent is missing, and Agent Spec has no interrupts anyway."
+   "text": "So basically, there's no agent behind it, and Agent Spec has no interrupts anyway, so approve and reject could never show up."
   },
   {
    "at": "+",
-   "text": "So yeah, please take a look at this one."
+   "text": "Anyway, that's what I found on this page, please take a look, thanks."
   }
  ]
 }

@@ -4,23 +4,51 @@
  "segments": [
   {
    "at": "doc",
-   "text": "Ok so this is the MCP Apps page for Agent Spec with Angular, and I'm reporting a problem on this page."
+   "text": "Ok so this is the MCP Apps page for Agent Spec with Angular, and, umm, I'm reporting a problem on this page."
   },
   {
    "at": "evidence",
-   "text": "So this is the problem, the page says MCP tool requests go through the selected agent, but uh, for Agent Spec they never get there."
+   "text": "So this is the problem, the page says MCP tool requests go through the selected agent and the app shows in the chat, but, uh, for Agent Spec they never get there."
   },
   {
    "at": "ide",
-   "text": "This is my project, I've implemented the exact code from the doc."
+   "text": "This is my project, and the MCP apps setup here is, umm, the exact code from the doc."
   },
   {
    "at": "added",
-   "text": "This part, the runtime server, umm, wasn't on the page, I had to add it myself."
+   "text": "This part, the runtime server with an MCP server in it, umm, wasn't on the page, I had to add it myself."
+  },
+  {
+   "at": "versions",
+   "text": "And these are the versions it installed today."
   },
   {
    "at": "demo",
-   "text": "Moving on to the demo. I asked for an app from the MCP server, it should show the app in the chat, but the agent just answers in text."
+   "text": "Ok, moving on to the demo."
+  },
+  {
+   "at": "action",
+   "text": "I'm asking for an app from the MCP server, so, umm, it should show that app right inside the chat."
+  },
+  {
+   "at": "sent",
+   "text": "Ok, it's working on it."
+  },
+  {
+   "at": "waiting",
+   "text": "Hmm, taking a bit."
+  },
+  {
+   "at": "result",
+   "text": "And no app shows up, the agent just answers in text."
+  },
+  {
+   "at": "+",
+   "text": "Yeah, nothing from the MCP server at all."
+  },
+  {
+   "at": "+",
+   "text": "I checked a few times, umm, and the agent never gets the MCP tools, so it can't open the app."
   },
   {
    "at": "notepad",

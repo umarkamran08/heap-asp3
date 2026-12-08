@@ -1,0 +1,9 @@
+{
+ "text": "So the page says, when the backend agent emits an AG-UI interrupt, the store already holds the pending decision. But, uh, it only gives you the frontend component. There's no Agent Spec backend that emits an interrupt.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 14.629,
+ "file": "f205fb8ad34def1dcc99e917ad7ac5ff.mp3",
+ "clip": "AGENTSPEC-angular-21-HeadlessInterrupts",
+ "at": "evidence"
+}
