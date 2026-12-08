@@ -1,0 +1,9 @@
+{
+ "text": "I'm asking for a flight card from one of the catalog components, so, umm, it should render as A2UI right in the chat, as a real card.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 9.195,
+ "file": "9970267174506336f8d45c156a176cfa.mp3",
+ "clip": "AGENTSPEC-angular-14-A2ui",
+ "at": "action"
+}

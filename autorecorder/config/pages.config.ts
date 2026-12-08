@@ -212,7 +212,7 @@ export const PAGES = definePages([
     waitAfterPromptMs: 3000,
   },
   {
-    id: 'a2ui',
+    id: 'a2ui', findingFlow: 'v2' /* owner run 3 2026-12-08, AUTORECORDER §2c */,
     name: 'A2UI',
     videoName: 'A2ui',
     docPath: 'generative-ui/a2ui',
@@ -229,7 +229,7 @@ export const PAGES = definePages([
     waitAfterPromptMs: 3000,
   },
   {
-    id: 'mcp-apps',
+    id: 'mcp-apps', findingFlow: 'v2' /* owner run 3 2026-12-08, AUTORECORDER §2c */,
     name: 'MCP Apps',
     videoName: 'McpApps',
     docPath: 'generative-ui/mcp-apps',
