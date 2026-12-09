@@ -1009,7 +1009,7 @@
     "level": 1,
     "evidence": [
      {
-      "text": "The same handler runs for your agent and for browser agents.",
+      "text": "Your agent calls the tool as before. Any browser agent that supports WebMCP can now call it too, with the same handler.",
       "caption": "Agent Spec never gets searchOrders (FINDINGS.md #21)"
      }
     ],

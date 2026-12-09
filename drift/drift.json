@@ -1,7 +1,7 @@
 {
-  "checkedAt": "2026-12-06T19:38:51.073Z",
+  "checkedAt": "2026-12-09T07:33:01.183Z",
   "root": "angular/agent-spec",
-  "state": "clean",
+  "state": "drift",
   "unknown": [],
   "pages": [
     {
@@ -113,7 +113,7 @@
       "docPath": "langgraph",
       "url": "https://docs.copilotkit.ai/angular/agent-spec/langgraph",
       "tracked": true,
-      "active": true,
+      "active": false,
       "state": "same"
     },
     {
@@ -169,7 +169,7 @@
       "docPath": "wayflow",
       "url": "https://docs.copilotkit.ai/angular/agent-spec/wayflow",
       "tracked": true,
-      "active": true,
+      "active": false,
       "state": "same"
     },
     {
@@ -177,7 +177,14 @@
       "url": "https://docs.copilotkit.ai/angular/agent-spec/webmcp",
       "tracked": true,
       "active": true,
-      "state": "same"
+      "state": "changed",
+      "kinds": [
+        "code",
+        "structure"
+      ],
+      "severity": "HIGH",
+      "added": 113,
+      "removed": 127
     }
   ],
   "sidebar": {
@@ -193,5 +200,16 @@
       "how": "linked from /angular/agent-spec/multi-agent/subagents"
     }
   ],
-  "held": []
+  "held": [
+    {
+      "docPath": "webmcp",
+      "ids": [],
+      "reasons": [
+        "HIGH code, structure (+113 / -127)"
+      ],
+      "labels": [
+        "WebMCP"
+      ]
+    }
+  ]
 }

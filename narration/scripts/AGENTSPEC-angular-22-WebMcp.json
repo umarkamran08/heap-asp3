@@ -8,7 +8,7 @@
   },
   {
    "at": "evidence",
-   "text": "Right here it says the same search orders handler runs for your CopilotKit agent and for browser agents, so, umm, the agent should be able to call it."
+   "text": "Right here it says my agent calls the tool as before, and browser agents use the same handler, so, umm, the agent should be able to call search orders."
   },
   {
    "at": "ide",

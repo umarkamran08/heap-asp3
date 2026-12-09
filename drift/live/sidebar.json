@@ -107,21 +107,6 @@
    "group": "Interactivity > Shared state"
   },
   {
-   "url": "/angular/agent-spec/generative-ui/a2ui",
-   "name": "A2UI",
-   "group": "Generative UI > Declarative"
-  },
-  {
-   "url": "/angular/agent-spec/generative-ui/mcp-apps",
-   "name": "MCP Apps",
-   "group": "Generative UI > Open-ended"
-  },
-  {
-   "url": "/angular/agent-spec/generative-ui/open-generative-ui",
-   "name": "Open Generative UI",
-   "group": "Generative UI > Open-ended"
-  },
-  {
    "url": "/angular/agent-spec/human-in-the-loop",
    "name": "HITL Overview",
    "group": "Interactivity > Human-in-the-loop"
@@ -135,6 +120,21 @@
    "url": "/angular/agent-spec/human-in-the-loop/headless",
    "name": "Headless Interrupts",
    "group": "Interactivity > Human-in-the-loop"
+  },
+  {
+   "url": "/angular/agent-spec/generative-ui/mcp-apps",
+   "name": "MCP Apps",
+   "group": "Generative UI > Open-ended"
+  },
+  {
+   "url": "/angular/agent-spec/generative-ui/open-generative-ui",
+   "name": "Open Generative UI",
+   "group": "Generative UI > Open-ended"
+  },
+  {
+   "url": "/angular/agent-spec/generative-ui/a2ui",
+   "name": "A2UI",
+   "group": "Generative UI > Declarative"
   },
   {
    "url": "/angular/agent-spec/langgraph",

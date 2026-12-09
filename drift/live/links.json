@@ -29,12 +29,12 @@
   "/angular/agent-spec/generative-ui/tool-rendering": [],
   "/angular/agent-spec/shared-state": [],
   "/angular/agent-spec/shared-state/agent-readonly": [],
-  "/angular/agent-spec/generative-ui/a2ui": [],
-  "/angular/agent-spec/generative-ui/mcp-apps": [],
-  "/angular/agent-spec/generative-ui/open-generative-ui": [],
   "/angular/agent-spec/human-in-the-loop": [],
   "/angular/agent-spec/human-in-the-loop/useInterrupt": [],
   "/angular/agent-spec/human-in-the-loop/headless": [],
+  "/angular/agent-spec/generative-ui/mcp-apps": [],
+  "/angular/agent-spec/generative-ui/open-generative-ui": [],
+  "/angular/agent-spec/generative-ui/a2ui": [],
   "/angular/agent-spec/langgraph": [
    "/angular/agent-spec/frontend-tools",
    "/angular/agent-spec/quickstart"

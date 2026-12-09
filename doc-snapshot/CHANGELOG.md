@@ -2,6 +2,10 @@
 
 What each `drift.mjs --sync` took into the snapshot (newest first).
 
+## 2026-12-09 (webmcp)
+
+- webmcp: HIGH code, structure (+113 / -127)
+
 ## 2026-12-04 (webmcp, generative-ui/a2ui, multi-agent/subagents)
 
 - webmcp: HIGH code, structure (+119 / -28)

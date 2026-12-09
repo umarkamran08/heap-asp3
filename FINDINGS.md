@@ -79,7 +79,7 @@ Stack: @copilotkit/angular 0.6.0, @copilotkit/runtime 1.91.0, @copilotkit/voice 
 ### [WebMCP](https://docs.copilotkit.ai/angular/agent-spec/webmcp)
 
 **#21 The CopilotKit agent never calls `searchOrders`.**
-- **Doc:** "With CopilotKit, a frontend tool you define can also be a WebMCP tool. Your own agent can call it. […] The same handler runs for your agent and for browser agents." (reworded 2026-12-04, same claim)
+- **Doc:** "That line is the full integration. Your agent calls the tool as before. Any browser agent that supports WebMCP can now call it too, with the same handler." (page rewritten 2026-12-09, same claim; the Angular snippet now sets `webmcp: true`)
 - **Result:** asked the CopilotKit agent for shipped orders, `searchOrders` is never called; the agent says it can't access the order history. The adapter drops the run's `tools`. The browser-agent path (`document.modelContext`) is not available in the CI browser and is not judged here. Team had ✅; confirmed by CI 2026-12-02.
 
 **#22 "Expose every tool": `defaultWebMCPTools` is not an option of the Angular `provideCopilotKit` (added to the page 2026-12-04).**
@@ -101,7 +101,7 @@ Stack: @copilotkit/angular 0.6.0, @copilotkit/runtime 1.91.0, @copilotkit/voice 
 - #16 Threads Drawer: needs CopilotKit Intelligence (threads license).
 - #17 Prebuilt Components: the page's `AppComponent` mounts `copilot-popup` and `copilot-sidebar` together; `agentId="support"` is used without saying it must be registered in the runtime.
 - #18 WebMCP: `searchOrders` is never defined (TS2304).
-- #23 WebMCP "Keep one tool private": the snippet is React (`DeleteOrder.tsx`, `useFrontendTool` from `@copilotkit/react-core/v2`) on the Angular page; the next line says the option is the same for Angular `registerFrontendTool` (`deleteOrder` is never defined either). Kept verbatim in `frontend/doc-verbatim/webmcp/DeleteOrder.tsx`.
+- #23 WebMCP "Expose every tool" (`webmcp: false`): the snippet is a bare React `useFrontendTool({...})` call on the Angular page (since 2026-12-09 with no file name, no imports); `deleteOrder` is never defined. Kept verbatim in `frontend/doc-verbatim/webmcp/DeleteOrder.tsx`.
 - Frontend Tools: no imports; `BackgroundToolArgs` and `resolveGradient` are never defined. Components as Tools: no imports and no host component.
 - Tool Call Rendering: the handler fetches `/api/weather`, a placeholder the page doesn't provide.
 - MCP Apps, Open Generative UI: `runtimeUrl: "/api/copilotkit"` assumes a same-origin runtime the Angular setup doesn't have.
