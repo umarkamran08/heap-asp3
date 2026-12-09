@@ -19,6 +19,10 @@
    "text": "And this runtime server, umm, the page doesn't give it anywhere, so I had to add it myself just to get the agent connected to the chat."
   },
   {
+   "at": "+",
+   "text": "And, umm, these other tabs are the agent app and the backend it runs on."
+  },
+  {
    "at": "versions",
    "text": "And these are the versions it installed today."
   },
