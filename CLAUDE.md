@@ -19,7 +19,7 @@ Docs QA harness for CopilotKit + Agent Spec (angular): https://docs.copilotkit.a
 
 ## This repo
 
-- GitHub: `MMMustafakamran/heap-asp3` (branch `main`).
+- GitHub: `umarkamran08/heap-asp3` (branch `main`).
 - Ports (never 3000 / 8000):
   - **4370**: frontend (ng serve)
   - **8370**: Copilot Runtime (frontend/server.ts)
