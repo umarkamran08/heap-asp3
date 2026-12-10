@@ -1,50 +1,40 @@
 {
  "clip": "AGENTSPEC-angular-18-AgentReadonly",
  "page": "agent-readonly",
+ "mix": "b",
+ "speed": 0.9,
  "segments": [
   {
    "at": "doc",
-   "text": "Ok so this is the Agent Read-Only Context page for Agent Spec with Angular, and, umm, I'm reporting a problem on this page."
+   "text": "This is the Agent Read-Only Context page, Agent Spec on Angular, and I wanted to report an issue."
   },
   {
    "at": "evidence",
-   "text": "So this is the problem, the page says the agent gets values like the user's name and timezone on every run, but, uh, Agent Spec never receives them."
+   "text": "This snippet shares the user's name and timezone with the agent."
   },
   {
    "at": "ide",
-   "text": "This is my project, and the context code you see here is, umm, the exact code from the doc."
+   "text": "So this is my project, and I have the page's code in here,"
   },
   {
    "at": "versions",
-   "text": "And these are the versions it installed today."
+   "text": "and these are the CopilotKit versions I'm on."
   },
   {
    "at": "demo",
-   "text": "Ok, moving on to the demo."
+   "text": "So moving to the demo,"
   },
   {
    "at": "action",
-   "text": "I switch to London time, and then, umm, I'm asking for my name and timezone, it should know them from the context."
-  },
-  {
-   "at": "sent",
-   "text": "Ok, let's see."
-  },
-  {
-   "at": "waiting",
-   "text": "Give it a moment."
+   "text": "if I switch to London time, and ask for my name, my timezone and the selected record, it should know them."
   },
   {
    "at": "result",
-   "text": "And the agent says it doesn't know my name or my timezone."
-  },
-  {
-   "at": "notepad",
-   "text": "So basically, the page says the context goes to the agent on every run. With Agent Spec the adapter drops the context, so the agent never sees it, and the page gives no Agent Spec setup."
+   "text": "But, uh, it says it doesn't know my name or my timezone."
   },
   {
    "at": "+",
-   "text": "So yeah, please take a look and fix this."
+   "text": "The context never gets to the Agent Spec agent. So please check this. Thank you."
   }
  ]
 }

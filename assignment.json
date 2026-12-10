@@ -303,8 +303,8 @@
     "level": 1,
     "evidence": [
      {
-      "text": "The selected model and backend must support each content type you allow.",
-      "caption": "Agent Spec backend drops attachments (FINDINGS.md #12)"
+      "text": "<copilot-chat [attachments]=\"attachments\" />",
+      "caption": "Agent Spec drops the attachments"
      }
     ],
     "note": [
@@ -519,8 +519,8 @@
     "level": 1,
     "evidence": [
      {
-      "text": "There is no handler, and nothing changes in your agent.",
-      "caption": "Agent Spec never gets show_incident (FINDINGS.md #19)"
+      "text": "name: \"show_incident\",",
+      "caption": "The Agent Spec agent never gets this tool"
      }
     ],
     "note": [
@@ -567,8 +567,8 @@
     "level": 1,
     "evidence": [
      {
-      "text": "Ask the agent for the weather in Paris. The weather card shows",
-      "caption": "Agent Spec never gets getWeather (FINDINGS.md #20)"
+      "text": "description: \"Get the current weather for a city\",",
+      "caption": "The Agent Spec agent never gets this tool"
      }
     ],
     "note": [
@@ -662,8 +662,8 @@
     "level": 1,
     "evidence": [
      {
-      "text": "MCP resource and tool requests travel through the selected AG-UI agent.",
-      "caption": "Agent Spec drops the run's tools (FINDINGS.md #3)"
+      "text": "provideMCPApps(),",
+      "caption": "The MCP tools never reach the Agent Spec agent"
      }
     ],
     "note": [
@@ -710,8 +710,8 @@
     "level": 1,
     "evidence": [
      {
-      "text": "An openGenerativeUI object opts the frontend into the built-in sandboxed renderer.",
-      "caption": "Only the frontend half is shown (FINDINGS.md #4)"
+      "text": "sandboxFunctions: [setDashboardFilter],",
+      "caption": "Only the frontend half is on the page"
      }
     ],
     "note": [
@@ -758,8 +758,8 @@
     "level": 1,
     "evidence": [
      {
-      "text": "Click Mark high priority, then ask the agent for the current priority. It answers \"high\".",
-      "caption": "Agent Spec never gets the state (FINDINGS.md #5)"
+      "text": "agent.setState({ ...current, priority });",
+      "caption": "The Agent Spec agent never gets this state"
      }
     ],
     "note": [
@@ -806,8 +806,8 @@
     "level": 1,
     "evidence": [
      {
-      "text": "Use connectAgentContext for values such as the signed-in user's name, selected record, timezone, or current screen.",
-      "caption": "Context never reaches Agent Spec (FINDINGS.md #6)"
+      "text": "connectAgentContext(() => ({",
+      "caption": "The Agent Spec agent never gets this context"
      }
     ],
     "note": [
@@ -854,8 +854,8 @@
     "level": 1,
     "evidence": [
      {
-      "text": "There is no handler. CopilotKit supplies one that waits for respond, returns the decision to the agent, and continues the run.",
-      "caption": "No Agent Spec ClientTool for requestApproval (FINDINGS.md #2)"
+      "text": "name: \"requestApproval\",",
+      "caption": "The Agent Spec agent never gets this tool"
      }
     ],
     "note": [
@@ -1001,8 +1001,8 @@
     "level": 1,
     "evidence": [
      {
-      "text": "Your agent calls the tool as before. Any browser agent that supports WebMCP can now call it too, with the same handler.",
-      "caption": "Agent Spec never gets searchOrders (FINDINGS.md #21)"
+      "text": "webmcp: true,",
+      "caption": "The Agent Spec agent never gets this tool"
      }
     ],
     "note": [

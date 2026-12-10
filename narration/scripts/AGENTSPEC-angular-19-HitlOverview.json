@@ -1,62 +1,40 @@
 {
  "clip": "AGENTSPEC-angular-19-HitlOverview",
  "page": "human-in-the-loop",
+ "mix": "b",
+ "speed": 0.9,
  "segments": [
   {
    "at": "doc",
-   "text": "Alright, this is the HITL Overview page for Agent Spec on Angular, and, umm, I've got a problem to report here."
+   "text": "I'm on the Human in the Loop overview, Agent Spec on Angular, and I'm reporting an issue."
   },
   {
    "at": "evidence",
-   "text": "So it says the decision goes back to the agent and the run continues, but, uh, it never shows an Agent Spec client tool for that."
+   "text": "So this snippet is a tool that asks the user before the agent does something."
   },
   {
    "at": "ide",
-   "text": "Here's my project, and the Angular approval code is, umm, copied straight from the page."
-  },
-  {
-   "at": "added",
-   "text": "And this runtime server, umm, the page doesn't give it anywhere, so I had to add it myself just to get the agent connected to the chat."
-  },
-  {
-   "at": "+",
-   "text": "And, umm, these other tabs are the agent app and the backend it runs on."
+   "text": "This is my project, so this file has the code from the page,"
   },
   {
    "at": "versions",
-   "text": "And these are the versions it installed today."
+   "text": "and these are the CopilotKit versions I'm on."
   },
   {
    "at": "demo",
-   "text": "Right, let's give it a go."
+   "text": "So moving to the demo,"
   },
   {
    "at": "action",
-   "text": "I'm asking it to get my approval before it deletes the staging database, so, umm, an approval card should show in the chat."
-  },
-  {
-   "at": "+",
-   "text": "And then I'd approve it, umm, and the run should carry on with my decision."
-  },
-  {
-   "at": "sent",
-   "text": "Ok, it's thinking."
-  },
-  {
-   "at": "waiting",
-   "text": "Hmm, taking a bit."
+   "text": "if I tell it to ask me before deleting the staging database, and then quote the result, an approval card should come up."
   },
   {
    "at": "result",
-   "text": "And, yeah, no approval card shows up, the agent just replies in text."
-  },
-  {
-   "at": "notepad",
-   "text": "So basically, the page promises an approval card, but none shows. Browser tools never reach the Agent Spec agent, it needs a client tool in the agent config, and, uh, the page never shows one."
+   "text": "But, uh, as you can see there's no card, it just replies in text."
   },
   {
    "at": "+",
-   "text": "So yeah, that one needs a proper look."
+   "text": "The page never shows the client tool that Agent Spec needs for this. So please add it. Thank you."
   }
  ]
 }

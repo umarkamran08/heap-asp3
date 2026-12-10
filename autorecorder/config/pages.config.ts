@@ -21,7 +21,7 @@ const RUNTIME = { filePath: 'frontend/server.ts', startLine: 1, endLine: 40 };
 const ANGULAR_TAB = { 'shell-docs.tab.frontend_framework': 'angular' };
 /** The Agent Spec agent every guide page runs on (the LangGraph page's backend/app.py, mounted by main.py). */
 const AGENT = { filePath: 'backend/main.py', startLine: 1, endLine: 23 };
-const LANGGRAPH_APP = { filePath: 'backend/page_langgraph/app.py', startLine: 5, endLine: 16 };
+const LANGGRAPH_APP = { filePath: 'backend/page_langgraph/app.py', startLine: 1, endLine: 12 };
 /** ADDED: agent.json, which the LangGraph / WayFlow pages read but never give. */
 const MAKE_AGENT_JSON = { filePath: 'backend/make_agent_json.py', startLine: 1, endLine: 24 };
 
@@ -100,7 +100,7 @@ export const PAGES = definePages([
     waitAfterPromptMs: 3000,
   },
   {
-    id: 'multimodal-attachments', findingFlow: 'v2' /* owner rollout 2026-12-07, AUTORECORDER §2c */,
+    id: 'multimodal-attachments', look: 'b', findingFlow: 'v2' /* owner rollout 2026-12-07, AUTORECORDER §2c */,
     name: 'Multimodal Attachments',
     videoName: 'MultimodalAttachments',
     docPath: 'multimodal-attachments',
@@ -163,7 +163,7 @@ export const PAGES = definePages([
     startLine: 53,
     endLine: 71,
     extraTabs: [
-      { filePath: 'backend/page_langgraph/app.py', startLine: 5, endLine: 16 },
+      { filePath: 'backend/page_langgraph/app.py', startLine: 1, endLine: 12 },
     ],
     prompt: 'Change the background to a sunset gradient please.',
     waitAfterPromptMs: 3000,
@@ -182,7 +182,7 @@ export const PAGES = definePages([
     prompt: 'Say hello in one short sentence',
   },
   {
-    id: 'gen-ui-tool-based', findingFlow: 'v2' /* owner rollout 2026-12-07, AUTORECORDER §2c */,
+    id: 'gen-ui-tool-based', look: 'b', findingFlow: 'v2' /* owner rollout 2026-12-07, AUTORECORDER §2c */,
     name: 'Components as Tools',
     videoName: 'GenUiToolBased',
     docPath: 'generative-ui/tool-based',
@@ -190,14 +190,11 @@ export const PAGES = definePages([
     ideFile: 'frontend/src/app/features/gen-ui-tool-based/incident-card.component.ts',
     startLine: 1,
     endLine: 30,
-    extraTabs: [
-      { filePath: 'frontend/src/app/features/gen-ui-tool-based/tool-based-chat.component.ts', startLine: 1, endLine: 32 },
-    ],
     prompt: 'Show me incident INC-4711 please, it is a sev1.',
     waitAfterPromptMs: 3000,
   },
   {
-    id: 'gen-ui-tool-rendering', findingFlow: 'v2' /* owner rollout 2026-12-07, AUTORECORDER §2c */,
+    id: 'gen-ui-tool-rendering', look: 'b', findingFlow: 'v2' /* owner rollout 2026-12-07, AUTORECORDER §2c */,
     name: 'Tool Call Rendering',
     videoName: 'GenUiToolRendering',
     docPath: 'generative-ui/tool-rendering',
@@ -205,9 +202,6 @@ export const PAGES = definePages([
     ideFile: 'frontend/src/app/features/gen-ui-tool-rendering/tool-rendering-chat.component.ts',
     startLine: 1,
     endLine: 38,
-    extraTabs: [
-      { filePath: 'frontend/src/app/features/gen-ui-tool-rendering/weather-card.component.ts', startLine: 1, endLine: 28 },
-    ],
     prompt: 'What is the weather in Paris right now?',
     waitAfterPromptMs: 3000,
   },
@@ -229,7 +223,7 @@ export const PAGES = definePages([
     waitAfterPromptMs: 3000,
   },
   {
-    id: 'mcp-apps', findingFlow: 'v2' /* owner run 3 2026-12-08, AUTORECORDER §2c */,
+    id: 'mcp-apps', look: 'b', findingFlow: 'v2' /* owner run 3 2026-12-08, AUTORECORDER §2c */,
     name: 'MCP Apps',
     videoName: 'McpApps',
     docPath: 'generative-ui/mcp-apps',
@@ -237,12 +231,11 @@ export const PAGES = definePages([
     ideFile: 'frontend/src/app/features/mcp-apps/app.config.ts',
     startLine: 1,
     endLine: 14,
-    extraTabs: [RUNTIME],
     prompt: 'Open an interactive app from your MCP server for me.',
     waitAfterPromptMs: 3000,
   },
   {
-    id: 'open-generative-ui', findingFlow: 'v2' /* owner rollout 2026-12-07, AUTORECORDER §2c */,
+    id: 'open-generative-ui', look: 'b', findingFlow: 'v2' /* owner rollout 2026-12-07, AUTORECORDER §2c */,
     name: 'Open Generative UI',
     videoName: 'OpenGenerativeUi',
     docPath: 'generative-ui/open-generative-ui',
@@ -250,12 +243,11 @@ export const PAGES = definePages([
     ideFile: 'frontend/src/app/features/open-generative-ui/app.config.ts',
     startLine: 1,
     endLine: 35,
-    extraTabs: [RUNTIME],
     prompt: 'Generate a small interactive UI right here in the chat: three buttons All, Open and Closed. Clicking one should set the dashboard filter.',
     waitAfterPromptMs: 3000,
   },
   {
-    id: 'shared-state', findingFlow: 'v2' /* owner rollout 2026-12-07, AUTORECORDER §2c */,
+    id: 'shared-state', look: 'b', findingFlow: 'v2' /* owner rollout 2026-12-07, AUTORECORDER §2c */,
     name: 'Shared State',
     videoName: 'SharedState',
     docPath: 'shared-state',
@@ -263,11 +255,10 @@ export const PAGES = definePages([
     ideFile: 'frontend/src/app/features/shared-state/workspace.component.ts',
     startLine: 1,
     endLine: 48,
-    extraTabs: [{ filePath: 'frontend/src/app/features/shared-state/shared-state-chat.component.ts', startLine: 1, endLine: 29 }, AGENT, LANGGRAPH_APP],
     prompt: 'What is the priority set to right now?',
   },
   {
-    id: 'agent-readonly', findingFlow: 'v2' /* owner rollout 2026-12-07, AUTORECORDER §2c */,
+    id: 'agent-readonly', look: 'b', findingFlow: 'v2' /* owner rollout 2026-12-07, AUTORECORDER §2c */,
     name: 'Agent Read-Only Context',
     videoName: 'AgentReadonly',
     docPath: 'shared-state/agent-readonly',
@@ -275,11 +266,10 @@ export const PAGES = definePages([
     ideFile: 'frontend/src/app/features/shared-state/account-context.component.ts',
     startLine: 1,
     endLine: 34,
-    extraTabs: [{ filePath: 'frontend/src/app/features/shared-state/selection-context.component.ts', startLine: 1, endLine: 24 }, LANGGRAPH_APP],
     prompt: 'What is my name and timezone, and which record is selected?',
   },
   {
-    id: 'human-in-the-loop', findingFlow: 'v2' /* owner run 2 2026-12-08, AUTORECORDER §2c */,
+    id: 'human-in-the-loop', look: 'b', findingFlow: 'v2' /* owner run 2 2026-12-08, AUTORECORDER §2c */,
     name: 'HITL Overview',
     videoName: 'HitlOverview',
     docPath: 'human-in-the-loop',
@@ -287,7 +277,6 @@ export const PAGES = definePages([
     ideFile: 'frontend/src/app/features/hitl/approval-card.component.ts',
     startLine: 1,
     endLine: 43,
-    extraTabs: [{ filePath: 'frontend/src/app/features/hitl/approval-tools.service.ts', startLine: 1, endLine: 32 }, RUNTIME, LANGGRAPH_APP],
     prompt: 'Use the requestApproval tool to ask me before deleting the staging database. Then quote exactly the JSON result the tool returned.',
   },
   {
@@ -327,7 +316,7 @@ export const PAGES = definePages([
     expectUi: expectUiFor('interrupt'),
   },
   {
-    id: 'webmcp', findingFlow: 'v2' /* owner rollout 2026-12-07, AUTORECORDER §2c */,
+    id: 'webmcp', look: 'b', findingFlow: 'v2' /* owner rollout 2026-12-07, AUTORECORDER §2c */,
     name: 'WebMCP',
     videoName: 'WebMcp',
     docPath: 'webmcp',

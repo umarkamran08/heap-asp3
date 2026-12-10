@@ -1,50 +1,40 @@
 {
  "clip": "AGENTSPEC-angular-17-SharedState",
  "page": "shared-state",
+ "mix": "b",
+ "speed": 0.9,
  "segments": [
   {
    "at": "doc",
-   "text": "Ok so this is the Shared State page for Agent Spec with Angular, and, umm, I'm reporting a problem on this page."
+   "text": "I'm on the Shared State page, Agent Spec on Angular, and I'm reporting an issue."
   },
   {
    "at": "evidence",
-   "text": "So this is the problem, the page says after you click mark high priority, the agent reads that state and answers high."
+   "text": "So this line saves the priority in the shared state, and the agent is supposed to read it."
   },
   {
    "at": "ide",
-   "text": "This is my project, and the workspace component here is, umm, the exact code from the doc, setState call and all."
+   "text": "This is my project, so this file has the code from the page,"
   },
   {
    "at": "versions",
-   "text": "And these are the versions it installed today."
+   "text": "and these are the CopilotKit versions I'm on."
   },
   {
    "at": "demo",
-   "text": "Ok, moving on to the demo."
+   "text": "So moving to the demo,"
   },
   {
    "at": "action",
-   "text": "So I click mark high priority, the panel shows high, and now, umm, I'm asking the agent what the priority is set to right now."
-  },
-  {
-   "at": "sent",
-   "text": "Ok, let's see."
-  },
-  {
-   "at": "waiting",
-   "text": "Give it a moment."
+   "text": "if I mark this as high priority, and ask what the priority is set to, it should say high."
   },
   {
    "at": "result",
-   "text": "And the agent doesn't know the priority at all, even though the panel says high."
-  },
-  {
-   "at": "notepad",
-   "text": "So basically, the page says the agent reads the state the app writes. It doesn't. The Agent Spec adapter only sends the messages, the state is dropped, and the page has nothing for Agent Spec here."
+   "text": "Uh, the panel says high, but as you can see the agent doesn't know it."
   },
   {
    "at": "+",
-   "text": "That's it for this one, kindly look into this issue."
+   "text": "The state never reaches the Agent Spec agent. So please look into this one. Thank you."
   }
  ]
 }

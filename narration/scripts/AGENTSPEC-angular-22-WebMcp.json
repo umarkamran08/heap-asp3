@@ -1,54 +1,40 @@
 {
  "clip": "AGENTSPEC-angular-22-WebMcp",
  "page": "webmcp",
+ "mix": "b",
+ "speed": 0.9,
  "segments": [
   {
    "at": "doc",
-   "text": "Ok, this is the WebMCP page for Agent Spec on Angular, and, umm, I've got a problem to show on it."
+   "text": "This is the WebMCP page, Agent Spec on Angular, and I'm reporting an issue."
   },
   {
    "at": "evidence",
-   "text": "Right here it says my agent calls the tool as before, and browser agents use the same handler, so, umm, the agent should be able to call search orders."
+   "text": "So with this line, browser agents can call the tool, and your own agent still calls it like before."
   },
   {
    "at": "ide",
-   "text": "This is my project, and the order search component is, umm, straight from the doc."
+   "text": "This is my project, with the code from the page in it,"
   },
   {
    "at": "versions",
-   "text": "And these are the versions it installed today."
+   "text": "and these are the CopilotKit versions I'm on."
   },
   {
    "at": "demo",
-   "text": "Alright, let's try it."
+   "text": "So moving to the demo,"
   },
   {
    "at": "action",
-   "text": "I'm asking the agent to search my shipped orders, so, umm, it should call the search orders tool from the page."
-  },
-  {
-   "at": "sent",
-   "text": "Ok, it's working on it."
-  },
-  {
-   "at": "waiting",
-   "text": "Still going."
+   "text": "if I ask it to search my orders that have shipped, it should use that tool."
   },
   {
    "at": "result",
-   "text": "So it says it can't access my orders, the search orders tool never gets called."
-  },
-  {
-   "at": "server-error",
-   "text": "And the terminal shows the take failed, umm, search orders was never called."
-  },
-  {
-   "at": "notepad",
-   "text": "So the page says the CopilotKit agent can use the same handler. It never calls it, because the Agent Spec adapter drops the app's tools. And, umm, search orders itself is never defined on the page."
+   "text": "Uh, it says it can't see my orders, so it never called the tool."
   },
   {
    "at": "+",
-   "text": "That's it for this page, it needs a fix."
+   "text": "The Agent Spec agent doesn't get the tool at all. So please look into this one. Thank you."
   }
  ]
 }

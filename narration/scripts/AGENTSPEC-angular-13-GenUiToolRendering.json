@@ -1,50 +1,40 @@
 {
  "clip": "AGENTSPEC-angular-13-GenUiToolRendering",
  "page": "gen-ui-tool-rendering",
+ "mix": "b",
+ "speed": 0.9,
  "segments": [
   {
    "at": "doc",
-   "text": "So this one's the Tool Call Rendering page, Agent Spec on Angular, and, umm, it's not working right."
+   "text": "I'm reporting an issue on the Tool Call Rendering page, this is Agent Spec on Angular."
   },
   {
    "at": "evidence",
-   "text": "The page says ask for the weather in Paris, and a weather card shows up in the chat, with a loading state first and then the result."
+   "text": "So this snippet is the weather tool, and it has a card to show the result."
   },
   {
    "at": "ide",
-   "text": "So here's my project, and the weather card and the tool, umm, those are copied straight from the page."
+   "text": "This is my project, so this file has the code from the page,"
   },
   {
    "at": "versions",
-   "text": "And these are the versions it installed today."
+   "text": "and these are the CopilotKit versions I'm on."
   },
   {
    "at": "demo",
-   "text": "Ok, let's run it."
+   "text": "So moving to the demo,"
   },
   {
    "at": "action",
-   "text": "I'm asking for the weather in Paris, so, umm, it should call the weather tool and the weather card should render right in the chat."
-  },
-  {
-   "at": "sent",
-   "text": "Ok, let's give it a moment."
-  },
-  {
-   "at": "waiting",
-   "text": "Hmm, taking a bit."
+   "text": "if I ask what the weather is in Paris right now, it should show the weather card."
   },
   {
    "at": "result",
-   "text": "And, umm, there's no weather card, not even the loading one, just a text answer."
-  },
-  {
-   "at": "notepad",
-   "text": "So the page promises a weather card, and none shows. The weather tool is only registered in the browser, and the Agent Spec adapter drops it, uh, with no client tool on the page either."
+   "text": "Uh, it answers, but as you can see there's no weather card."
   },
   {
    "at": "+",
-   "text": "Anyway, worth a look when you get a chance."
+   "text": "The tool never reaches the Agent Spec agent. So please take a look at this. Thank you."
   }
  ]
 }

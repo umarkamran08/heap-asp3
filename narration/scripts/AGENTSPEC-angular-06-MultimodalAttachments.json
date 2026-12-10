@@ -1,58 +1,44 @@
 {
  "clip": "AGENTSPEC-angular-06-MultimodalAttachments",
  "page": "multimodal-attachments",
+ "mix": "b",
+ "speed": 0.9,
  "segments": [
   {
    "at": "doc",
-   "text": "Alright, this is the Multimodal Attachments page, Agent Spec on Angular, and, umm, there's a problem with it."
+   "text": "I'm on the Multimodal Attachments page, Agent Spec on Angular, and I'm reporting an issue."
   },
   {
    "at": "evidence",
-   "text": "So this line just says the backend has to support each file type you allow, but, uh, it never tells you Agent Spec supports none of them."
+   "text": "So this snippet lets you attach images and files to the chat."
   },
   {
    "at": "ide",
-   "text": "Here's the app, and the attachments config you see here is, umm, copied right off the page."
+   "text": "This is my project, so this file has the code from the page,"
   },
   {
    "at": "versions",
-   "text": "And these are the versions it installed today."
+   "text": "and these are the CopilotKit versions I'm on."
   },
   {
    "at": "demo",
-   "text": "Ok, let's try it."
+   "text": "So moving to the demo,"
   },
   {
    "at": "action",
-   "text": "I'm attaching a chart image and asking for its title and the top quarter, so, umm, the agent should actually read the chart."
+   "text": "if I attach this chart and ask for its title, and which quarter has the highest value, it should read that from the image."
   },
   {
    "at": "+",
-   "text": "The chart's a simple bar chart, umm, revenue by quarter, so it really shouldn't be hard for it to read."
-  },
-  {
-   "at": "sent",
-   "text": "Hm, it's working on it."
-  },
-  {
-   "at": "waiting",
-   "text": "Taking a little while."
+   "text": "It's only a small bar chart, so that should be easy enough."
   },
   {
    "at": "result",
-   "text": "And, uh, the image never reaches the agent, so it either makes something up or says it can't see it."
-  },
-  {
-   "at": "server-error",
-   "text": "And the backend log says it's skipping the image part, umm, it only takes text."
-  },
-  {
-   "at": "notepad",
-   "text": "So basically, the page says attachments go along with the message. But the Agent Spec adapter keeps only the text parts and drops the image, and the page never mentions that."
+   "text": "Uh, it replies, but the image never reaches it, so it either makes something up or says it can't see it."
   },
   {
    "at": "+",
-   "text": "So yeah, worth a look when you get a chance."
+   "text": "Agent Spec only takes text, and the page doesn't say that. So please look into this one. Thank you."
   }
  ]
 }

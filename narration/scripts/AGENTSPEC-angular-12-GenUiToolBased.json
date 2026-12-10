@@ -1,50 +1,40 @@
 {
  "clip": "AGENTSPEC-angular-12-GenUiToolBased",
  "page": "gen-ui-tool-based",
+ "mix": "b",
+ "speed": 0.9,
  "segments": [
   {
    "at": "doc",
-   "text": "Alright, I'm on Components as Tools for Agent Spec with Angular, and, umm, I'm reporting an issue here."
+   "text": "This is the Components as Tools page, Agent Spec on Angular, and I wanted to report an issue."
   },
   {
    "at": "evidence",
-   "text": "So the page says nothing changes in your agent, the frontend just registers the component, and the card shows when the agent calls the tool."
+   "text": "This snippet gives the agent a tool to show an incident card."
   },
   {
    "at": "ide",
-   "text": "This is the app, and the incident card code you see here is, umm, copied in straight from the doc."
+   "text": "This is my project, with the code from the page in it,"
   },
   {
    "at": "versions",
-   "text": "And these are the versions it installed today."
+   "text": "and these are the CopilotKit versions I'm on."
   },
   {
    "at": "demo",
-   "text": "Ok, let's try it out."
+   "text": "So moving to the demo,"
   },
   {
    "at": "action",
-   "text": "I'm asking it to show me incident INC forty seven eleven, so, umm, it should call the show incident tool and the card should pop up."
-  },
-  {
-   "at": "sent",
-   "text": "Hm, taking a sec."
-  },
-  {
-   "at": "waiting",
-   "text": "Still going."
+   "text": "if I ask it to show me incident forty seven eleven, a sev one, the card should come up here."
   },
   {
    "at": "result",
-   "text": "Yeah, no incident card at all, it just replies with plain text."
-  },
-  {
-   "at": "notepad",
-   "text": "Basically, the page says the card shows when the agent calls the tool, with no agent change. But the Agent Spec adapter drops the app's tools, so the agent never sees it. You'd need a client tool in the agent config, and the page doesn't say that."
+   "text": "Uh, it replies, but as you can see there's no card, it's just text."
   },
   {
    "at": "+",
-   "text": "So yeah, that needs looking at."
+   "text": "The page says nothing changes in your agent, but the Agent Spec one never gets this tool. So please check this one. Thank you."
   }
  ]
 }
