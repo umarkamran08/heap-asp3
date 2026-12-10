@@ -21,7 +21,7 @@ const RUNTIME = { filePath: 'frontend/server.ts', startLine: 1, endLine: 40 };
 const ANGULAR_TAB = { 'shell-docs.tab.frontend_framework': 'angular' };
 /** The Agent Spec agent every guide page runs on (the LangGraph page's backend/app.py, mounted by main.py). */
 const AGENT = { filePath: 'backend/main.py', startLine: 1, endLine: 23 };
-const LANGGRAPH_APP = { filePath: 'backend/page_langgraph/app.py', startLine: 1, endLine: 16 };
+const LANGGRAPH_APP = { filePath: 'backend/page_langgraph/app.py', startLine: 5, endLine: 16 };
 /** ADDED: agent.json, which the LangGraph / WayFlow pages read but never give. */
 const MAKE_AGENT_JSON = { filePath: 'backend/make_agent_json.py', startLine: 1, endLine: 24 };
 
@@ -163,7 +163,7 @@ export const PAGES = definePages([
     startLine: 53,
     endLine: 71,
     extraTabs: [
-      { filePath: 'backend/main.py', startLine: 1, endLine: 24 },
+      { filePath: 'backend/page_langgraph/app.py', startLine: 5, endLine: 16 },
     ],
     prompt: 'Change the background to a sunset gradient please.',
     waitAfterPromptMs: 3000,
