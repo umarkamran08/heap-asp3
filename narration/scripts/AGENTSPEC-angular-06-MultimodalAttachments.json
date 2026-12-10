@@ -40,7 +40,7 @@
   },
   {
    "at": "result",
-   "text": "And, uh, the image never reaches the agent, it says it can't see any chart."
+   "text": "And, uh, the image never reaches the agent, so it either makes something up or says it can't see it."
   },
   {
    "at": "server-error",

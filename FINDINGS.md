@@ -12,7 +12,7 @@ Stack: @copilotkit/angular 0.7.0, @copilotkit/runtime 1.92.0, @copilotkit/voice 
 
 **#12 The Agent Spec backend drops every image / document part, and the page never says so.**
 - **Doc:** "Multimodal input sends image or document content parts with the user's message." and "The selected model and backend must support each content type you allow."
-- **Result:** the chart image is attached and sent, the agent answers that it can't see any chart. Backend log: `[AG-UI Agent Spec] Skipping non-text 'image' content part in message …: the Agent Spec runtimes accept text content only.`
+- **Result:** the chart image is attached and sent, the agent never gets it: it invents an answer about the chart (2026-12-10: 'New orders in manufacturing', Q3) or says it can't see any chart. Backend log: `[AG-UI Agent Spec] Skipping non-text 'image' content part in message …: the Agent Spec runtimes accept text content only.`
 - **Cause:** `ag_ui_agentspec/message_content.py` `content_to_text()` keeps only `text` parts; both runners call it on every user message (`runtimes/langgraph_runner.py:48`, `runtimes/wayflow_runner.py:30,53,70`). `ag-ui-agent-spec` 0.2.0 is PyPI latest. No Agent Spec backend can take attachments, and the page (under `/angular/agent-spec/`) only gives the generic "backend must support" line.
 - **Runs:** failed 2026-12-06 (r47692859515) and the 2026-12-07 probe (2/2); the 2026-12-02 and 2026-12-07 (r47790892136) passes were reply guesses: the backend log shows the image dropped in that take too.
 

@@ -309,7 +309,7 @@
     ],
     "note": [
      "page says attachments send image or document parts with the message",
-     "attached the chart and asked about it, agent says it cant see any chart",
+     "attached the chart and asked about it, agent never gets the image so it just makes up an answer or says it cant see it",
      "backend log says skipping non-text image content part, agent spec runtimes accept text content only",
      "content_to_text in ag_ui_agentspec keeps only text parts so no agent spec backend gets the image",
      "page only says backend must support each content type, never that agent spec supports none"
