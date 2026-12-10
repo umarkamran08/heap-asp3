@@ -1,0 +1,11 @@
+{
+ "text": "This is my project, so this file has the code from the page, and this one is the agent,",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 7.748,
+ "file": "0a839346bcde6915cd7cd75cc4808ee6.mp3",
+ "clip": "AGENTSPEC-angular-10-FrontendTools",
+ "at": "ide",
+ "speed": 0.9,
+ "speedVia": "fish"
+}

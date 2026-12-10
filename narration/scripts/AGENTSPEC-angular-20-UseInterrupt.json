@@ -1,26 +1,20 @@
 {
  "clip": "AGENTSPEC-angular-20-UseInterrupt",
  "page": "use-interrupt",
+ "mix": "b",
+ "speed": 0.9,
  "segments": [
   {
    "at": "doc",
-   "text": "Alright, this is the Pausing the Agent for Input page, for Agent Spec on Angular, and umm, there's a problem on this one I want to show you."
+   "text": "I'm on the Pausing the Agent for Input page, Agent Spec on Angular, and I'm reporting an issue."
   },
   {
    "at": "evidence",
-   "text": "So the page says, when the backend agent pauses for input, you get the pending decision here. But, uh, the page only gives you the frontend panel. There's no Agent Spec agent that pauses, anywhere on the page."
-  },
-  {
-   "at": "evidence#2",
-   "text": "And then it says it works with standard AG-UI interrupts. Thing is, umm, Agent Spec agents don't send AG-UI interrupts at all, so there's nothing that could ever pause the run."
-  },
-  {
-   "at": "notepad",
-   "text": "So basically, you'd have to write the whole pausing agent yourself, and with Agent Spec it can't even send an interrupt, so the panel never shows up."
+   "text": "The problem is this snippet, uh, it waits for the agent to pause, but there's no Agent Spec agent on the page that does."
   },
   {
    "at": "+",
-   "text": "Anyway, that's what I found on this page, please take a look, thanks."
+   "text": "So please add that agent, or say it isn't supported here. Thank you."
   }
  ]
 }

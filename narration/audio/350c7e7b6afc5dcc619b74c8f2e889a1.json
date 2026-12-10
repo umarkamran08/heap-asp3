@@ -1,0 +1,11 @@
+{
+ "text": "So this snippet lets the agent change the background.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 3.672,
+ "file": "350c7e7b6afc5dcc619b74c8f2e889a1.mp3",
+ "clip": "AGENTSPEC-angular-10-FrontendTools",
+ "at": "evidence",
+ "speed": 0.9,
+ "speedVia": "fish"
+}

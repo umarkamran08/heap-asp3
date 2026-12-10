@@ -448,8 +448,8 @@
     "level": 1,
     "evidence": [
      {
-      "text": "Frontend tools let an agent call code inside the user's browser.",
-      "caption": "Agent Spec never gets the frontend tool (FINDINGS.md #11)"
+      "text": "name: \"change_background\",",
+      "caption": "The Agent Spec agent never gets this tool"
      }
     ],
     "note": [
@@ -902,12 +902,8 @@
     "level": 1,
     "evidence": [
      {
-      "text": "When the backend agent pauses for input, injectInterrupt gives you a typed controller for the pending decision.",
-      "caption": "No Agent Spec backend that pauses (FINDINGS.md #7)"
-     },
-     {
-      "text": "It supports standard AG-UI interrupts and the legacy on_interrupt custom event.",
-      "caption": "Agent Spec emits no interrupts (FINDINGS.md #7)"
+      "text": "injectInterrupt<ReviewRequest>(\"default\")",
+      "caption": "Waits for an interrupt; Agent Spec agents send none"
      }
     ],
     "note": [
@@ -954,12 +950,8 @@
     "level": 1,
     "evidence": [
      {
-      "text": "When the backend agent emits an AG-UI interrupt, the agent store already holds the pending decision.",
-      "caption": "No Agent Spec interrupt backend (FINDINGS.md #8)"
-     },
-     {
       "text": "injectAgentStore(\"ticketing\")",
-      "caption": "The ticketing agent is defined nowhere (FINDINGS.md #8)"
+      "caption": "The ticketing agent is defined nowhere"
      }
     ],
     "note": [
@@ -1095,7 +1087,7 @@
    "child": false,
    "docPath": "multi-agent/subagents",
    "reachable": "sidebar",
-   "status": "N/A",
+   "status": "❌",
    "findings": [],
    "block": null,
    "review": {

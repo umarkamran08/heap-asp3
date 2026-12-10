@@ -1,0 +1,11 @@
+{
+ "text": "if I ask it for a sunset gradient background,",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 3.775,
+ "file": "0999937c6a0da08160b0481c42402bef.mp3",
+ "clip": "AGENTSPEC-angular-10-FrontendTools",
+ "at": "action",
+ "speed": 0.9,
+ "speedVia": "fish"
+}

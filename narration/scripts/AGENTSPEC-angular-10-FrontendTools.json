@@ -1,50 +1,40 @@
 {
  "clip": "AGENTSPEC-angular-10-FrontendTools",
  "page": "frontend-tools",
+ "mix": "b",
+ "speed": 0.9,
  "segments": [
   {
    "at": "doc",
-   "text": "Ok so this is the Frontend Tools page, Agent Spec on Angular, and there's a problem with it."
+   "text": "I'm on the Frontend Tools page, Agent Spec on Angular, and I'm reporting an issue."
   },
   {
    "at": "evidence",
-   "text": "The page says the agent can call code in the browser, umm, like this change background tool, and the background should change."
+   "text": "So this snippet lets the agent change the background."
   },
   {
    "at": "ide",
-   "text": "Ok so here's my project, and the tool code you see here is, umm, copied straight from the page."
+   "text": "This is my project, so this file has the code from the page, and this one is the agent,"
   },
   {
    "at": "versions",
-   "text": "And these are the versions I'm running."
+   "text": "and these are the CopilotKit versions I'm on."
   },
   {
    "at": "demo",
-   "text": "Alright, let's run it."
+   "text": "So moving to the demo,"
   },
   {
    "at": "action",
-   "text": "I'm asking it for a sunset gradient background, so, umm, it should call that tool and the page behind the chat should change color."
-  },
-  {
-   "at": "sent",
-   "text": "Ok, it's thinking."
-  },
-  {
-   "at": "waiting",
-   "text": "Hmm, taking a bit."
+   "text": "if I ask it for a sunset gradient background,"
   },
   {
    "at": "result",
-   "text": "And, uh, the background stays the same, the tool never runs, it just answers in text."
-  },
-  {
-   "at": "notepad",
-   "text": "So the page says the agent calls the tool and the background changes. It doesn't. The Agent Spec adapter drops the tools the app registers, and the page never shows the Agent Spec client tool you'd need."
+   "text": "uh, it replies, but as you can see the background doesn't change."
   },
   {
    "at": "+",
-   "text": "That's the one, could you have a look?"
+   "text": "The tool never reaches the Agent Spec agent. So please look into this one. Thank you."
   }
  ]
 }

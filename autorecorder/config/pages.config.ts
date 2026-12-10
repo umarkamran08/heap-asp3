@@ -154,7 +154,7 @@ export const PAGES = definePages([
     waitAfterPromptMs: 3000,
   },
   {
-    id: 'frontend-tools', findingFlow: 'v2' /* owner pilot 2026-12-07, AUTORECORDER §2c */,
+    id: 'frontend-tools', look: 'b' as const, findingFlow: 'v2' /* owner pilot 2026-12-07, AUTORECORDER §2c */,
     name: 'Frontend Tools',
     videoName: 'FrontendTools',
     docPath: 'frontend-tools',
@@ -163,7 +163,7 @@ export const PAGES = definePages([
     startLine: 53,
     endLine: 71,
     extraTabs: [
-      { filePath: 'frontend/src/app/features/tools/frontend-tools-chat.component.ts', startLine: 1, endLine: 36 },
+      { filePath: 'backend/main.py', startLine: 1, endLine: 24 },
     ],
     prompt: 'Change the background to a sunset gradient please.',
     waitAfterPromptMs: 3000,
@@ -291,7 +291,7 @@ export const PAGES = definePages([
     prompt: 'Use the requestApproval tool to ask me before deleting the staging database. Then quote exactly the JSON result the tool returned.',
   },
   {
-    id: 'use-interrupt', findingFlow: 'v2' /* v2 doc-only shape, AUTORECORDER §2c */,
+    id: 'use-interrupt', look: 'b', findingFlow: 'v2' /* v2 doc-only shape, AUTORECORDER §2c */,
     name: 'Pausing the Agent for Input',
     videoName: 'UseInterrupt',
     // AUTORECORDER §2b shape A: only a frontend panel; no Agent Spec agent that pauses is given (Agent Spec has no interrupts). Doc + evidence + Notepad, no IDE, no demo.
@@ -309,7 +309,7 @@ export const PAGES = definePages([
     expectUi: expectUiFor('interrupt'),
   },
   {
-    id: 'headless-interrupts', findingFlow: 'v2' /* v2 doc-only shape, AUTORECORDER §2c */,
+    id: 'headless-interrupts', look: 'b', findingFlow: 'v2' /* v2 doc-only shape, AUTORECORDER §2c */,
     name: 'Headless Interrupts',
     videoName: 'HeadlessInterrupts',
     // AUTORECORDER §2b shape A: only a frontend store; no interrupt backend, the ticketing agent is defined nowhere. Doc + evidence + Notepad, no IDE, no demo.

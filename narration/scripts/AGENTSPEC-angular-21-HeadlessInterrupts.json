@@ -1,26 +1,20 @@
 {
  "clip": "AGENTSPEC-angular-21-HeadlessInterrupts",
  "page": "headless-interrupts",
+ "mix": "b",
+ "speed": 0.9,
  "segments": [
   {
    "at": "doc",
-   "text": "Ok so this is the Headless Interrupts page, for Agent Spec on Angular, and umm, there's a problem on this one I want to show you."
+   "text": "This is the Headless Interrupts page, Agent Spec on Angular, and there's an issue I wanted to report."
   },
   {
    "at": "evidence",
-   "text": "So the page says, when the backend agent emits an AG-UI interrupt, the store already holds the pending decision. But, uh, it only gives you the frontend component. There's no Agent Spec backend that emits an interrupt."
-  },
-  {
-   "at": "evidence#2",
-   "text": "And this ticketing agent the store reads from, umm, it's never defined or registered anywhere on the page."
-  },
-  {
-   "at": "notepad",
-   "text": "So basically, there's no agent behind it, and Agent Spec has no interrupts anyway, so approve and reject could never show up."
+   "text": "So this snippet reads from a ticketing agent, and, uh, that agent isn't anywhere on the page."
   },
   {
    "at": "+",
-   "text": "Anyway, that's what I found on this page, please take a look, thanks."
+   "text": "Please add the agent for this one. Thank you."
   }
  ]
 }

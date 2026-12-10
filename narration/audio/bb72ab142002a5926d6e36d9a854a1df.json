@@ -1,0 +1,11 @@
+{
+ "text": "The problem is this snippet, uh, it waits for the agent to pause, but there's no Agent Spec agent on the page that does.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 10.844,
+ "file": "bb72ab142002a5926d6e36d9a854a1df.mp3",
+ "clip": "AGENTSPEC-angular-20-UseInterrupt",
+ "at": "evidence",
+ "speed": 0.9,
+ "speedVia": "fish"
+}
