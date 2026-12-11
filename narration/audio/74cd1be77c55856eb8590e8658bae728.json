@@ -1,0 +1,11 @@
+{
+ "text": "This snippet shares the user's name and timezone with the agent.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 4.962,
+ "file": "74cd1be77c55856eb8590e8658bae728.mp3",
+ "clip": "AGENTSPEC-angular-18-AgentReadonly",
+ "at": "evidence",
+ "speed": 0.9,
+ "speedVia": "fish"
+}

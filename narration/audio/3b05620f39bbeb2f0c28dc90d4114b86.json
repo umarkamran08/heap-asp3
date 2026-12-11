@@ -1,0 +1,11 @@
+{
+ "text": "But, uh, as you can see it only answers in text, there's no app.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 5.581,
+ "file": "3b05620f39bbeb2f0c28dc90d4114b86.mp3",
+ "clip": "AGENTSPEC-angular-15-McpApps",
+ "at": "result",
+ "speed": 0.9,
+ "speedVia": "fish"
+}

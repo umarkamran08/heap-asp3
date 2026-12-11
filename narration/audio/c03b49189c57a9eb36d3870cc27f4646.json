@@ -1,0 +1,11 @@
+{
+ "text": "Uh, the panel says high, but as you can see the agent doesn't know it.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 5.375,
+ "file": "c03b49189c57a9eb36d3870cc27f4646.mp3",
+ "clip": "AGENTSPEC-angular-17-SharedState",
+ "at": "result",
+ "speed": 0.9,
+ "speedVia": "fish"
+}

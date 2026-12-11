@@ -1,0 +1,11 @@
+{
+ "text": "I'm reporting an issue on the Tool Call Rendering page, this is Agent Spec on Angular.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 6.562,
+ "file": "c2c1d7c1397563d180a94b099165f68b.mp3",
+ "clip": "AGENTSPEC-angular-13-GenUiToolRendering",
+ "at": "doc",
+ "speed": 0.9,
+ "speedVia": "fish"
+}

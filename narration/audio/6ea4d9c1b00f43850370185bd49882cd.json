@@ -1,0 +1,11 @@
+{
+ "text": "So this snippet is the frontend setup, for letting the agent build a UI in the chat.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 7.078,
+ "file": "6ea4d9c1b00f43850370185bd49882cd.mp3",
+ "clip": "AGENTSPEC-angular-16-OpenGenerativeUi",
+ "at": "evidence",
+ "speed": 0.9,
+ "speedVia": "fish"
+}

@@ -1,0 +1,11 @@
+{
+ "text": "if I tell it to ask me before deleting the staging database, and then quote the result, an approval card should come up.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 9.348,
+ "file": "ff9af817db26abe65c5d9517f2db2cf4.mp3",
+ "clip": "AGENTSPEC-angular-19-HitlOverview",
+ "at": "action",
+ "speed": 0.9,
+ "speedVia": "fish"
+}

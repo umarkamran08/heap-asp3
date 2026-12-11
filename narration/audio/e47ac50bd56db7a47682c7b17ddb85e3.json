@@ -1,0 +1,11 @@
+{
+ "text": "Uh, it says it can't see my orders, so it never called the tool.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 5.272,
+ "file": "e47ac50bd56db7a47682c7b17ddb85e3.mp3",
+ "clip": "AGENTSPEC-angular-22-WebMcp",
+ "at": "result",
+ "speed": 0.9,
+ "speedVia": "fish"
+}

@@ -1,0 +1,11 @@
+{
+ "text": "Uh, it replies, but as you can see there's no UI, only text.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 6.871,
+ "file": "10d1047216311875bfd386ec6546a7dd.mp3",
+ "clip": "AGENTSPEC-angular-16-OpenGenerativeUi",
+ "at": "result",
+ "speed": 0.9,
+ "speedVia": "fish"
+}

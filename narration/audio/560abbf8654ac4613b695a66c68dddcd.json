@@ -1,0 +1,11 @@
+{
+ "text": "if I ask it to show me incident forty seven eleven, a sev one, the card should come up here.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 8.316,
+ "file": "560abbf8654ac4613b695a66c68dddcd.mp3",
+ "clip": "AGENTSPEC-angular-12-GenUiToolBased",
+ "at": "action",
+ "speed": 0.9,
+ "speedVia": "fish"
+}

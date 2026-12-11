@@ -1,0 +1,11 @@
+{
+ "text": "So this line is supposed to show the apps from an MCP server in the chat.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 6.716,
+ "file": "bac8cb87b1e970207dda5033b275b927.mp3",
+ "clip": "AGENTSPEC-angular-15-McpApps",
+ "at": "evidence",
+ "speed": 0.9,
+ "speedVia": "fish"
+}

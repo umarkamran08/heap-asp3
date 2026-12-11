@@ -1,0 +1,11 @@
+{
+ "text": "Uh, it answers, but as you can see there's no weather card.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 6.252,
+ "file": "e3d0ae820747d7e298536f3983870241.mp3",
+ "clip": "AGENTSPEC-angular-13-GenUiToolRendering",
+ "at": "result",
+ "speed": 0.9,
+ "speedVia": "fish"
+}

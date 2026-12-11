@@ -1,0 +1,11 @@
+{
+ "text": "if I ask it to search my orders that have shipped, it should use that tool.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 6.252,
+ "file": "81d04c6d130c1a1a34d676ab3092485e.mp3",
+ "clip": "AGENTSPEC-angular-22-WebMcp",
+ "at": "action",
+ "speed": 0.9,
+ "speedVia": "fish"
+}
