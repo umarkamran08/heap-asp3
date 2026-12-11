@@ -1,0 +1,11 @@
+{
+ "text": "This passes in a product catalog. But, uh, the page never defines it, and there's nothing for the Agent Spec agent.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 10.586,
+ "file": "9f7bea3adcbda19520d8d38880a5e791.mp3",
+ "clip": "AGENTSPEC-angular-14-A2ui",
+ "at": "evidence#2",
+ "speed": 0.9,
+ "speedVia": "fish"
+}

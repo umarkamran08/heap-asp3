@@ -6,35 +6,19 @@
  "segments": [
   {
    "at": "doc",
-   "text": "This is the Open Generative UI page, Agent Spec on Angular, and I'm reporting an issue."
+   "text": "I'm on the Open Generative UI page, Agent Spec on Angular, and I wanted to report an issue."
   },
   {
    "at": "evidence",
-   "text": "So this snippet is the frontend setup, for letting the agent build a UI in the chat."
+   "text": "So the agent's supposed to build its own UI right in the chat."
   },
   {
-   "at": "ide",
-   "text": "This is my project, with the code from the page in it,"
-  },
-  {
-   "at": "versions",
-   "text": "and these are the CopilotKit versions I'm on."
-  },
-  {
-   "at": "demo",
-   "text": "So moving to the demo,"
-  },
-  {
-   "at": "action",
-   "text": "if I ask it for a small UI with three buttons, all, open and closed, to set the dashboard filter, it should build that right here in the chat."
-  },
-  {
-   "at": "result",
-   "text": "Uh, it replies, but as you can see there's no UI, only text."
+   "at": "evidence#2",
+   "text": "This sets it up on the frontend. But, uh, there's nothing here for the runtime or the Agent Spec agent."
   },
   {
    "at": "+",
-   "text": "The page never shows the runtime setting for this. So please add the missing part. Thank you."
+   "text": "So please add that part. Thank you."
   }
  ]
 }

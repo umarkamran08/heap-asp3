@@ -1,0 +1,11 @@
+{
+ "text": "So the agent's supposed to build its own UI right in the chat.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 5.478,
+ "file": "63669456ce6ad278f4be9eb1b84bd8ec.mp3",
+ "clip": "AGENTSPEC-angular-16-OpenGenerativeUi",
+ "at": "evidence",
+ "speed": 0.9,
+ "speedVia": "fish"
+}

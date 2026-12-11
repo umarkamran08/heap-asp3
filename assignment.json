@@ -615,8 +615,14 @@
     "level": 2,
     "evidence": [
      {
-      "text": "A catalog is required: without one, A2UI stays off even when the runtime enables it, and CopilotKit logs a warning.",
-      "caption": "No Agent Spec backend for A2UI (FINDINGS.md #9)"
+      "text": "A2UI renders the agent's UI in Angular chat from a catalog that you define",
+      "select": "A2UI renders the agent's UI in Angular chat from a catalog that you define"
+     },
+     {
+      "text": "catalog: productCatalog,",
+      "select": "catalog: productCatalog,",
+      "quickScroll": true,
+      "caption": "productCatalog never defined, no Agent Spec backend for A2UI (FINDINGS.md #9)"
      }
     ],
     "note": [
@@ -662,8 +668,13 @@
     "level": 1,
     "evidence": [
      {
-      "text": "provideMCPApps(),",
-      "caption": "The MCP tools never reach the Agent Spec agent"
+      "text": "Add provideMCPApps() from @copilotkit/angular/mcp-apps when an MCP server returns an interactive app resource.",
+      "select": "Add provideMCPApps() from @copilotkit/angular/mcp-apps when an MCP server returns an interactive app resource."
+     },
+     {
+      "text": "MCP resource and tool requests travel through the selected AG-UI agent.",
+      "select": "MCP resource and tool requests travel through the selected AG-UI agent.",
+      "caption": "No MCP server or runtime config on the page"
      }
     ],
     "note": [
@@ -710,7 +721,12 @@
     "level": 1,
     "evidence": [
      {
-      "text": "sandboxFunctions: [setDashboardFilter],",
+      "text": "Let the agent stream sandboxed HTML, CSS, and script into Angular chat",
+      "select": "Let the agent stream sandboxed HTML, CSS, and script into Angular chat"
+     },
+     {
+      "text": "openGenerativeUI: {",
+      "select": "openGenerativeUI: {",
       "caption": "Only the frontend half is on the page"
      }
     ],
@@ -902,13 +918,8 @@
     "level": 1,
     "evidence": [
      {
-      "text": "When the backend agent pauses for input",
-      "select": "When the backend agent pauses for input"
-     },
-     {
       "text": "injectInterrupt<ReviewRequest>(\"default\")",
-      "caption": "Waits for an interrupt; Agent Spec agents send none",
-      "select": "injectInterrupt<ReviewRequest>(\"default\")"
+      "caption": "Waits for an interrupt; Agent Spec agents send none"
      }
     ],
     "note": [
@@ -955,13 +966,8 @@
     "level": 1,
     "evidence": [
      {
-      "text": "When the backend agent emits an AG-UI interrupt, the agent store already holds the pending decision.",
-      "select": "When the backend agent emits an AG-UI interrupt, the agent store already holds the pending decision."
-     },
-     {
-      "text": "@if (interrupts.hasInterrupt()) {",
-      "caption": "The ticketing agent is defined nowhere",
-      "select": "@if (interrupts.hasInterrupt()) {"
+      "text": "injectAgentStore(\"ticketing\")",
+      "caption": "The ticketing agent is defined nowhere"
      }
     ],
     "note": [

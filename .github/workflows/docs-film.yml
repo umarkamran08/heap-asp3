@@ -33,7 +33,7 @@ jobs:
       fail-fast: false
       matrix:
         include:   # pages: <recorder page id>:<clip>
-          - {shard: 1, pages: "use-interrupt:AGENTSPEC-angular-20-UseInterrupt headless-interrupts:AGENTSPEC-angular-21-HeadlessInterrupts"}
+          - {shard: 1, pages: "mcp-apps:AGENTSPEC-angular-15-McpApps open-generative-ui:AGENTSPEC-angular-16-OpenGenerativeUi a2ui:AGENTSPEC-angular-14-A2ui"}
     env:
       PAGES: ${{ matrix.pages }}
     steps:
