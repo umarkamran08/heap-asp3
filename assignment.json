@@ -902,8 +902,13 @@
     "level": 1,
     "evidence": [
      {
+      "text": "When the backend agent pauses for input",
+      "select": "When the backend agent pauses for input"
+     },
+     {
       "text": "injectInterrupt<ReviewRequest>(\"default\")",
-      "caption": "Waits for an interrupt; Agent Spec agents send none"
+      "caption": "Waits for an interrupt; Agent Spec agents send none",
+      "select": "injectInterrupt<ReviewRequest>(\"default\")"
      }
     ],
     "note": [
@@ -950,8 +955,13 @@
     "level": 1,
     "evidence": [
      {
-      "text": "injectAgentStore(\"ticketing\")",
-      "caption": "The ticketing agent is defined nowhere"
+      "text": "When the backend agent emits an AG-UI interrupt, the agent store already holds the pending decision.",
+      "select": "When the backend agent emits an AG-UI interrupt, the agent store already holds the pending decision."
+     },
+     {
+      "text": "@if (interrupts.hasInterrupt()) {",
+      "caption": "The ticketing agent is defined nowhere",
+      "select": "@if (interrupts.hasInterrupt()) {"
      }
     ],
     "note": [
