@@ -294,8 +294,8 @@
     {
      "text": null,
      "clip": "AGENTSPEC-angular-06-MultimodalAttachments",
-     "loom": "https://www.loom.com/share/e1796e6675784017b72dbdc6f8cc8a7a",
-     "filmed": "2026-12-10",
+     "loom": "https://www.loom.com/share/b11a4cfa725c48f3bccf059905882e1c",
+     "filmed": "2026-12-11",
      "narration": "narration/scripts/AGENTSPEC-angular-06-MultimodalAttachments.json"
     }
    ],
@@ -439,8 +439,8 @@
     {
      "text": null,
      "clip": "AGENTSPEC-angular-10-FrontendTools",
-     "loom": "https://www.loom.com/share/45998dd8e55d4c1a94e17a0878c5b455",
-     "filmed": "2026-12-10",
+     "loom": "https://www.loom.com/share/4fb167543f7d4e869f7596c0f907bff1",
+     "filmed": "2026-12-11",
      "narration": "narration/scripts/AGENTSPEC-angular-10-FrontendTools.json"
     }
    ],
@@ -510,8 +510,8 @@
     {
      "text": null,
      "clip": "AGENTSPEC-angular-12-GenUiToolBased",
-     "loom": "https://www.loom.com/share/831d1457cb694fbeb895ddfe35cb661e",
-     "filmed": "2026-12-10",
+     "loom": "https://www.loom.com/share/77fe79a5bfcf408cbff43418787f2db1",
+     "filmed": "2026-12-11",
      "narration": "narration/scripts/AGENTSPEC-angular-12-GenUiToolBased.json"
     }
    ],
@@ -558,8 +558,8 @@
     {
      "text": null,
      "clip": "AGENTSPEC-angular-13-GenUiToolRendering",
-     "loom": "https://www.loom.com/share/6bc6577cde364a48bd1fbad7883afeee",
-     "filmed": "2026-12-10",
+     "loom": "https://www.loom.com/share/99133a133fcc463f944a065e6e44bde2",
+     "filmed": "2026-12-11",
      "narration": "narration/scripts/AGENTSPEC-angular-13-GenUiToolRendering.json"
     }
    ],
@@ -606,17 +606,23 @@
     {
      "text": null,
      "clip": "AGENTSPEC-angular-14-A2ui",
-     "loom": "https://www.loom.com/share/d60f86cedefa49bb87dafe2c73b73f04",
+     "loom": "https://www.loom.com/share/51e32ef20cc741c8a51d6808bcdb507d",
      "narration": "narration/scripts/AGENTSPEC-angular-14-A2ui.json",
-     "filmed": "2026-12-10"
+     "filmed": "2026-12-11"
     }
    ],
    "finding": {
     "level": 2,
     "evidence": [
      {
-      "text": "A catalog is required: without one, A2UI stays off even when the runtime enables it, and CopilotKit logs a warning.",
-      "caption": "No Agent Spec backend for A2UI (FINDINGS.md #9)"
+      "text": "A2UI renders the agent's UI in Angular chat from a catalog that you define",
+      "select": "A2UI renders the agent's UI in Angular chat from a catalog that you define"
+     },
+     {
+      "text": "catalog: productCatalog,",
+      "select": "catalog: productCatalog,",
+      "quickScroll": true,
+      "caption": "productCatalog never defined, no Agent Spec backend for A2UI (FINDINGS.md #9)"
      }
     ],
     "note": [
@@ -653,17 +659,22 @@
     {
      "text": null,
      "clip": "AGENTSPEC-angular-15-McpApps",
-     "loom": "https://www.loom.com/share/02778c55eb1143b6aa17d82c87ac336f",
+     "loom": "https://www.loom.com/share/3cf6f54ea1e14316b2fa33e6debfff6e",
      "narration": "narration/scripts/AGENTSPEC-angular-15-McpApps.json",
-     "filmed": "2026-12-10"
+     "filmed": "2026-12-11"
     }
    ],
    "finding": {
     "level": 1,
     "evidence": [
      {
-      "text": "provideMCPApps(),",
-      "caption": "The MCP tools never reach the Agent Spec agent"
+      "text": "Add provideMCPApps() from @copilotkit/angular/mcp-apps when an MCP server returns an interactive app resource.",
+      "select": "Add provideMCPApps() from @copilotkit/angular/mcp-apps when an MCP server returns an interactive app resource."
+     },
+     {
+      "text": "MCP resource and tool requests travel through the selected AG-UI agent.",
+      "select": "MCP resource and tool requests travel through the selected AG-UI agent.",
+      "caption": "No MCP server or runtime config on the page"
      }
     ],
     "note": [
@@ -701,16 +712,21 @@
     {
      "text": null,
      "clip": "AGENTSPEC-angular-16-OpenGenerativeUi",
-     "loom": "https://www.loom.com/share/54a2584eb72140f4a04173f9992c6d70",
+     "loom": "https://www.loom.com/share/44f9ed51677841c897707892060066fb",
      "narration": "narration/scripts/AGENTSPEC-angular-16-OpenGenerativeUi.json",
-     "filmed": "2026-12-10"
+     "filmed": "2026-12-11"
     }
    ],
    "finding": {
     "level": 1,
     "evidence": [
      {
-      "text": "sandboxFunctions: [setDashboardFilter],",
+      "text": "Let the agent stream sandboxed HTML, CSS, and script into Angular chat",
+      "select": "Let the agent stream sandboxed HTML, CSS, and script into Angular chat"
+     },
+     {
+      "text": "openGenerativeUI: {",
+      "select": "openGenerativeUI: {",
       "caption": "Only the frontend half is on the page"
      }
     ],
@@ -749,9 +765,9 @@
     {
      "text": null,
      "clip": "AGENTSPEC-angular-17-SharedState",
-     "loom": "https://www.loom.com/share/b0b158d218ff46fd97214df0f0b0810e",
+     "loom": "https://www.loom.com/share/198e1d44f07e43eaa2ab8f2e0330cfe7",
      "narration": "narration/scripts/AGENTSPEC-angular-17-SharedState.json",
-     "filmed": "2026-12-10"
+     "filmed": "2026-12-11"
     }
    ],
    "finding": {
@@ -797,9 +813,9 @@
     {
      "text": null,
      "clip": "AGENTSPEC-angular-18-AgentReadonly",
-     "loom": "https://www.loom.com/share/1a5bd548b9844335adb9cf0d6d405310",
+     "loom": "https://www.loom.com/share/7519a8edb5ea473a9098a9cd2d9aa701",
      "narration": "narration/scripts/AGENTSPEC-angular-18-AgentReadonly.json",
-     "filmed": "2026-12-10"
+     "filmed": "2026-12-11"
     }
    ],
    "finding": {
@@ -845,9 +861,9 @@
     {
      "text": null,
      "clip": "AGENTSPEC-angular-19-HitlOverview",
-     "loom": "https://www.loom.com/share/6cab4eb36f5b4a29805ec783b7bf7f54",
+     "loom": "https://www.loom.com/share/89210b2e98d64286938b50f514a51411",
      "narration": "narration/scripts/AGENTSPEC-angular-19-HitlOverview.json",
-     "filmed": "2026-12-10"
+     "filmed": "2026-12-11"
     }
    ],
    "finding": {
@@ -893,17 +909,22 @@
     {
      "text": null,
      "clip": "AGENTSPEC-angular-20-UseInterrupt",
-     "loom": "https://www.loom.com/share/aa9750a7a0584f4ebf0292f5c50e8c66",
+     "loom": "https://www.loom.com/share/1445cd4cd09f41fb8c31c9ce105daee5",
      "narration": "narration/scripts/AGENTSPEC-angular-20-UseInterrupt.json",
-     "filmed": "2026-12-10"
+     "filmed": "2026-12-11"
     }
    ],
    "finding": {
     "level": 1,
     "evidence": [
      {
+      "text": "When the backend agent pauses for input",
+      "select": "When the backend agent pauses for input"
+     },
+     {
       "text": "injectInterrupt<ReviewRequest>(\"default\")",
-      "caption": "Waits for an interrupt; Agent Spec agents send none"
+      "caption": "Waits for an interrupt; Agent Spec agents send none",
+      "select": "injectInterrupt<ReviewRequest>(\"default\")"
      }
     ],
     "note": [
@@ -941,17 +962,22 @@
     {
      "text": null,
      "clip": "AGENTSPEC-angular-21-HeadlessInterrupts",
-     "loom": "https://www.loom.com/share/95225ad03f97422b9a0061f66b56bfd0",
+     "loom": "https://www.loom.com/share/b9058b2d53bb4d92806e1910965dd1bb",
      "narration": "narration/scripts/AGENTSPEC-angular-21-HeadlessInterrupts.json",
-     "filmed": "2026-12-10"
+     "filmed": "2026-12-11"
     }
    ],
    "finding": {
     "level": 1,
     "evidence": [
      {
-      "text": "injectAgentStore(\"ticketing\")",
-      "caption": "The ticketing agent is defined nowhere"
+      "text": "When the backend agent emits an AG-UI interrupt, the agent store already holds the pending decision.",
+      "select": "When the backend agent emits an AG-UI interrupt, the agent store already holds the pending decision."
+     },
+     {
+      "text": "@if (interrupts.hasInterrupt()) {",
+      "caption": "The ticketing agent is defined nowhere",
+      "select": "@if (interrupts.hasInterrupt()) {"
      }
     ],
     "note": [
@@ -992,8 +1018,8 @@
     {
      "text": null,
      "clip": "AGENTSPEC-angular-22-WebMcp",
-     "loom": "https://www.loom.com/share/67da0213af904685abe6df75d38d580f",
-     "filmed": "2026-12-10",
+     "loom": "https://www.loom.com/share/91454ade252a41afa65d14794ea60451",
+     "filmed": "2026-12-11",
      "narration": "narration/scripts/AGENTSPEC-angular-22-WebMcp.json"
     }
    ],

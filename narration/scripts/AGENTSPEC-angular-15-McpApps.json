@@ -6,35 +6,19 @@
  "segments": [
   {
    "at": "doc",
-   "text": "I'm on the MCP Apps page, Agent Spec on Angular, and there's an issue I wanted to report."
+   "text": "This is the MCP Apps page, Agent Spec on Angular, and I'm reporting an issue."
   },
   {
    "at": "evidence",
-   "text": "So this line is supposed to show the apps from an MCP server in the chat."
+   "text": "So when an MCP server returns an interactive app, this should render it right in the chat."
   },
   {
-   "at": "ide",
-   "text": "So this is my project, and I have the page's code in here,"
-  },
-  {
-   "at": "versions",
-   "text": "and these are the CopilotKit versions I'm on."
-  },
-  {
-   "at": "demo",
-   "text": "So moving to the demo,"
-  },
-  {
-   "at": "action",
-   "text": "if I ask it to open an interactive app from the MCP server, it should show up in the chat."
-  },
-  {
-   "at": "result",
-   "text": "But, uh, as you can see it only answers in text, there's no app."
+   "at": "evidence#2",
+   "text": "It says those requests go through the agent. But, uh, the page never shows where you connect the MCP server, so there's no app to render."
   },
   {
    "at": "+",
-   "text": "The MCP tools never reach the Agent Spec agent, and the page doesn't name a server either. So please look into this. Thank you."
+   "text": "So please add that backend part. Thank you."
   }
  ]
 }

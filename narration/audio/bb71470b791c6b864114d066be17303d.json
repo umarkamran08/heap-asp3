@@ -1,0 +1,11 @@
+{
+ "text": "I'm on the A2UI page, Agent Spec on Angular, and I wanted to report an issue. The agent is supposed to answer with components from my own catalog.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 11.825,
+ "file": "bb71470b791c6b864114d066be17303d.mp3",
+ "clip": "AGENTSPEC-angular-14-A2ui",
+ "at": "doc",
+ "speed": 0.9,
+ "speedVia": "fish"
+}

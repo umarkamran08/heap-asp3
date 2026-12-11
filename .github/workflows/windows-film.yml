@@ -34,10 +34,7 @@ jobs:
       fail-fast: false
       matrix:
         include:   # pages: <page id>:<clip>
-          - {shard: 1, pages: "multimodal-attachments:AGENTSPEC-angular-06-MultimodalAttachments frontend-tools:AGENTSPEC-angular-10-FrontendTools gen-ui-tool-based:AGENTSPEC-angular-12-GenUiToolBased"}
-          - {shard: 2, pages: "gen-ui-tool-rendering:AGENTSPEC-angular-13-GenUiToolRendering mcp-apps:AGENTSPEC-angular-15-McpApps open-generative-ui:AGENTSPEC-angular-16-OpenGenerativeUi"}
-          - {shard: 3, pages: "shared-state:AGENTSPEC-angular-17-SharedState agent-readonly:AGENTSPEC-angular-18-AgentReadonly"}
-          - {shard: 4, pages: "human-in-the-loop:AGENTSPEC-angular-19-HitlOverview webmcp:AGENTSPEC-angular-22-WebMcp"}
+          - {shard: 1, pages: "a2ui:AGENTSPEC-angular-14-A2ui"}
     env:
       PAGES: ${{ matrix.pages }}
     steps:

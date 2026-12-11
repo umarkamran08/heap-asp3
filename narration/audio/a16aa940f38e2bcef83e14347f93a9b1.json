@@ -1,0 +1,11 @@
+{
+ "text": "This sets it up on the frontend. But, uh, there's nothing here for the runtime or the Agent Spec agent.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 9.245,
+ "file": "a16aa940f38e2bcef83e14347f93a9b1.mp3",
+ "clip": "AGENTSPEC-angular-16-OpenGenerativeUi",
+ "at": "evidence#2",
+ "speed": 0.9,
+ "speedVia": "fish"
+}

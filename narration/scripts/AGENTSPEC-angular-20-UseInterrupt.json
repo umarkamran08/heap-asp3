@@ -10,11 +10,15 @@
   },
   {
    "at": "evidence",
-   "text": "The problem is this snippet, uh, it waits for the agent to pause, but there's no Agent Spec agent on the page that does."
+   "text": "So when the agent pauses for input, inject interrupt's supposed to hand you a controller for the pending decision."
+  },
+  {
+   "at": "evidence#2",
+   "text": "This subscribes to that interrupt. But, uh, Agent Spec agents don't emit interrupts, so the panel would never render."
   },
   {
    "at": "+",
-   "text": "So please add that agent, or say it isn't supported here. Thank you."
+   "text": "So please say on the page that it isn't supported. Thank you."
   }
  ]
 }

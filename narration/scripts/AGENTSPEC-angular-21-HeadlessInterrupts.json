@@ -10,11 +10,15 @@
   },
   {
    "at": "evidence",
-   "text": "So this snippet reads from a ticketing agent, and, uh, that agent isn't anywhere on the page."
+   "text": "So when the agent emits an interrupt, the agent store should already hold the pending decision."
+  },
+  {
+   "at": "evidence#2",
+   "text": "And this renders the approval buttons when one's pending. But, umm, Agent Spec agents don't emit interrupts, so it's never true."
   },
   {
    "at": "+",
-   "text": "Please add the agent for this one. Thank you."
+   "text": "Could the page just say it's not supported on Agent Spec? Thank you."
   }
  ]
 }

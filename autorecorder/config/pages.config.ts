@@ -206,19 +206,15 @@ export const PAGES = definePages([
     waitAfterPromptMs: 3000,
   },
   {
-    id: 'a2ui', findingFlow: 'v2' /* owner run 3 2026-12-08, AUTORECORDER §2c */,
+    id: 'a2ui', look: 'b', findingFlow: 'v2' /* owner run 3 2026-12-08, AUTORECORDER §2c */,
     name: 'A2UI',
     videoName: 'A2ui',
+    shape: 'doc', // AUTORECORDER §2b shape A: doc + evidence only (owner 2026-12-11)
     docPath: 'generative-ui/a2ui',
     route: 'a2ui',
     ideFile: 'frontend/doc-verbatim/a2ui/app.config.ts',
     startLine: 1,
     endLine: 7,
-    extraTabs: [
-      { filePath: 'frontend/doc-verbatim/a2ui/a2ui-definitions.ts', startLine: 1, endLine: 16 },
-      { filePath: 'frontend/doc-verbatim/a2ui/a2ui-catalog.ts', startLine: 1, endLine: 11 },
-      { filePath: 'frontend/src/app/app.config.ts', startLine: 1, endLine: 50 },
-    ],
     prompt: 'Show me a flight from SFO to JFK on United for $320 using one of your catalog components.',
     waitAfterPromptMs: 3000,
   },
@@ -226,6 +222,7 @@ export const PAGES = definePages([
     id: 'mcp-apps', look: 'b', findingFlow: 'v2' /* owner run 3 2026-12-08, AUTORECORDER §2c */,
     name: 'MCP Apps',
     videoName: 'McpApps',
+    shape: 'doc', // AUTORECORDER §2b shape A: doc + evidence only (owner 2026-12-11)
     docPath: 'generative-ui/mcp-apps',
     route: 'mcp-apps',
     ideFile: 'frontend/src/app/features/mcp-apps/app.config.ts',
@@ -238,6 +235,7 @@ export const PAGES = definePages([
     id: 'open-generative-ui', look: 'b', findingFlow: 'v2' /* owner rollout 2026-12-07, AUTORECORDER §2c */,
     name: 'Open Generative UI',
     videoName: 'OpenGenerativeUi',
+    shape: 'doc', // AUTORECORDER §2b shape A: doc + evidence only (owner 2026-12-11)
     docPath: 'generative-ui/open-generative-ui',
     route: 'open-generative-ui',
     ideFile: 'frontend/src/app/features/open-generative-ui/app.config.ts',
