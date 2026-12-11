@@ -206,7 +206,7 @@ export const PAGES = definePages([
     waitAfterPromptMs: 3000,
   },
   {
-    id: 'a2ui', findingFlow: 'v2' /* owner run 3 2026-12-08, AUTORECORDER §2c */,
+    id: 'a2ui', look: 'b', findingFlow: 'v2' /* owner run 3 2026-12-08, AUTORECORDER §2c */,
     name: 'A2UI',
     videoName: 'A2ui',
     docPath: 'generative-ui/a2ui',
@@ -214,11 +214,6 @@ export const PAGES = definePages([
     ideFile: 'frontend/doc-verbatim/a2ui/app.config.ts',
     startLine: 1,
     endLine: 7,
-    extraTabs: [
-      { filePath: 'frontend/doc-verbatim/a2ui/a2ui-definitions.ts', startLine: 1, endLine: 16 },
-      { filePath: 'frontend/doc-verbatim/a2ui/a2ui-catalog.ts', startLine: 1, endLine: 11 },
-      { filePath: 'frontend/src/app/app.config.ts', startLine: 1, endLine: 50 },
-    ],
     prompt: 'Show me a flight from SFO to JFK on United for $320 using one of your catalog components.',
     waitAfterPromptMs: 3000,
   },

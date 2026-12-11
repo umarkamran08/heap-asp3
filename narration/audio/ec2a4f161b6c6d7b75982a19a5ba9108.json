@@ -1,0 +1,11 @@
+{
+ "text": "Uh, it replies, but as you can see there's no A2UI component, it's only text.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 8.419,
+ "file": "ec2a4f161b6c6d7b75982a19a5ba9108.mp3",
+ "clip": "AGENTSPEC-angular-14-A2ui",
+ "at": "result",
+ "speed": 0.9,
+ "speedVia": "fish"
+}
