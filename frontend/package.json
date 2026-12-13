@@ -56,6 +56,8 @@
     "vitest": "^5.1.2"
   },
   "overrides": {
-    "rxjs": "$rxjs"
-  }
+    "rxjs": "$rxjs",
+    "@tanstack/openai-base": "1.2.1"
+  },
+  "//harness": "HARNESS: overrides @tanstack/openai-base pinned to 1.2.1 because 1.3.0 (2026-12-11) needs @tanstack/ai ^1.14.0, which npm does not have; any fresh install fails (ETARGET). TanStack is a harness dependency here, not a doc step. Remove once @tanstack/ai 1.14.0 is published (owner 2026-12-14)."
 }
