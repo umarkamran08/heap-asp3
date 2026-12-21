@@ -10,11 +10,15 @@
   },
   {
    "at": "evidence",
-   "text": "So with this line, browser agents can call the tool, and your own agent still calls it like before."
+   "text": "So it says here that my own agent can still call this tool, like before."
+  },
+  {
+   "at": "evidence#2",
+   "text": "And this line only opens it up to browser agents. But, uh, the Agent Spec agent never had the tool to begin with, it just gets the chat messages, and that's not mentioned here."
   },
   {
    "at": "ide",
-   "text": "This is my project, with the code from the page in it,"
+   "text": "This is my project, with the search orders tool from the page in it,"
   },
   {
    "at": "versions",
@@ -30,11 +34,11 @@
   },
   {
    "at": "result",
-   "text": "Uh, it says it can't see my orders, so it never called the tool."
+   "text": "Uh, it says it can't see my orders, so it never got the tool to call."
   },
   {
    "at": "+",
-   "text": "The Agent Spec agent doesn't get the tool at all. So please look into this one. Thank you."
+   "text": "So please add how to do this with an Agent Spec agent. Thank you."
   }
  ]
 }

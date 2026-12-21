@@ -10,11 +10,15 @@
   },
   {
    "at": "evidence",
-   "text": "This snippet gives the agent a tool to show an incident card."
+   "text": "So this gives the agent a tool, and when it calls it, an incident card should show up in the chat."
+  },
+  {
+   "at": "evidence#2",
+   "text": "But here it says nothing changes in your agent, and, uh, for Agent Spec that's not right. The agent never gets this tool from the browser, it needs it in its own config, and the page doesn't show that."
   },
   {
    "at": "ide",
-   "text": "This is my project, with the code from the page in it,"
+   "text": "This is my project, with that same incident tool in it,"
   },
   {
    "at": "versions",
@@ -30,11 +34,11 @@
   },
   {
    "at": "result",
-   "text": "Uh, it replies, but as you can see there's no card, it's just text."
+   "text": "Uh, it replies, but there's no card, just text, because the agent doesn't have the tool."
   },
   {
    "at": "+",
-   "text": "The page says nothing changes in your agent, but the Agent Spec one never gets this tool. So please check this one. Thank you."
+   "text": "So please add the part that goes in the Agent Spec agent. Thank you."
   }
  ]
 }

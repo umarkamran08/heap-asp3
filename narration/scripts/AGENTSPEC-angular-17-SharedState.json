@@ -10,11 +10,15 @@
   },
   {
    "at": "evidence",
-   "text": "So this line saves the priority in the shared state, and the agent is supposed to read it."
+   "text": "So this line saves the priority in the shared state."
+  },
+  {
+   "at": "evidence#2",
+   "text": "And then the agent should read it and answer high. But, uh, the state never gets to an Agent Spec agent, only the chat messages do, and the page has no step for the agent at all."
   },
   {
    "at": "ide",
-   "text": "This is my project, so this file has the code from the page,"
+   "text": "This is my project, and this is that same line from the page,"
   },
   {
    "at": "versions",
@@ -30,11 +34,11 @@
   },
   {
    "at": "result",
-   "text": "Uh, the panel says high, but as you can see the agent doesn't know it."
+   "text": "Uh, the panel says high, but the agent doesn't know it, because it never got that state."
   },
   {
    "at": "+",
-   "text": "The state never reaches the Agent Spec agent. So please look into this one. Thank you."
+   "text": "So please add the agent step for Agent Spec. Thank you."
   }
  ]
 }

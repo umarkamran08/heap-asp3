@@ -10,11 +10,15 @@
   },
   {
    "at": "evidence",
-   "text": "So this snippet lets the agent change the background."
+   "text": "So the agent should be able to run code in my browser, like changing the background."
+  },
+  {
+   "at": "evidence#2",
+   "text": "And this is the tool for that, but it's only set up in the browser. The Agent Spec agent, uh, just gets the chat messages, so it never sees this tool, and the page doesn't show what to add for it."
   },
   {
    "at": "ide",
-   "text": "This is my project, so this file has the code from the page, and this one is the agent,"
+   "text": "This is my project, so this is that same tool, and this one is the agent,"
   },
   {
    "at": "versions",
@@ -30,11 +34,11 @@
   },
   {
    "at": "result",
-   "text": "uh, it replies, but as you can see the background doesn't change."
+   "text": "uh, it replies, but it doesn't have that tool, so the background stays the same."
   },
   {
    "at": "+",
-   "text": "The tool never reaches the Agent Spec agent. So please look into this one. Thank you."
+   "text": "So please add the Agent Spec side to this page. Thank you."
   }
  ]
 }

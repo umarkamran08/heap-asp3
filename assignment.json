@@ -303,8 +303,14 @@
     "level": 1,
     "evidence": [
      {
-      "text": "<copilot-chat [attachments]=\"attachments\" />",
-      "caption": "Agent Spec drops the attachments"
+      "text": "Multimodal input sends image or document content parts with the user's message.",
+      "select": "Multimodal input sends image or document content parts with the user's message.",
+      "caption": "The promise: the image goes to the agent with the message"
+     },
+     {
+      "text": "The selected model and backend must support each content type you allow.",
+      "select": "The selected model and backend must support each content type you allow.",
+      "caption": "The Agent Spec backend keeps text only; the page never says so"
      }
     ],
     "note": [
@@ -448,8 +454,14 @@
     "level": 1,
     "evidence": [
      {
+      "text": "Frontend tools let an agent call code inside the user's browser.",
+      "select": "Frontend tools let an agent call code inside the user's browser.",
+      "caption": "The promise"
+     },
+     {
       "text": "name: \"change_background\",",
-      "caption": "The Agent Spec agent never gets this tool"
+      "select": "name: \"change_background\",",
+      "caption": "Registered in the browser only; the Agent Spec agent never gets this tool"
      }
     ],
     "note": [
@@ -520,7 +532,13 @@
     "evidence": [
      {
       "text": "name: \"show_incident\",",
-      "caption": "The Agent Spec agent never gets this tool"
+      "select": "name: \"show_incident\",",
+      "caption": "The tool the agent should call to show the card"
+     },
+     {
+      "text": "There is no handler, and nothing changes in your agent.",
+      "select": "There is no handler, and nothing changes in your agent.",
+      "caption": "Not true for Agent Spec: the tool has to be in the agent config"
      }
     ],
     "note": [
@@ -568,7 +586,13 @@
     "evidence": [
      {
       "text": "description: \"Get the current weather for a city\",",
-      "caption": "The Agent Spec agent never gets this tool"
+      "select": "description: \"Get the current weather for a city\",",
+      "caption": "Registered in the browser only"
+     },
+     {
+      "text": "The weather card shows \"Loading weather for Paris\", then the city and the tool result.",
+      "select": "The weather card shows \"Loading weather for Paris\", then the city and the tool result.",
+      "caption": "The promise; no card shows on Agent Spec"
      }
     ],
     "note": [
@@ -775,7 +799,13 @@
     "evidence": [
      {
       "text": "agent.setState({ ...current, priority });",
-      "caption": "The Agent Spec agent never gets this state"
+      "select": "agent.setState({ ...current, priority });",
+      "caption": "The state is set in the browser"
+     },
+     {
+      "text": "It answers \"high\".",
+      "select": "It answers \"high\".",
+      "caption": "The promise; the Agent Spec agent never gets the state"
      }
     ],
     "note": [
@@ -822,8 +852,14 @@
     "level": 1,
     "evidence": [
      {
+      "text": "Use connectAgentContext for values such as the signed-in user's name, selected record, timezone, or current screen.",
+      "select": "Use connectAgentContext for values such as the signed-in user's name, selected record, timezone, or current screen.",
+      "caption": "The promise"
+     },
+     {
       "text": "connectAgentContext(() => ({",
-      "caption": "The Agent Spec agent never gets this context"
+      "select": "connectAgentContext(() => ({",
+      "caption": "Browser side only; the Agent Spec agent never gets this context"
      }
     ],
     "note": [
@@ -871,7 +907,13 @@
     "evidence": [
      {
       "text": "name: \"requestApproval\",",
-      "caption": "The Agent Spec agent never gets this tool"
+      "select": "name: \"requestApproval\",",
+      "caption": "Registered in the browser only"
+     },
+     {
+      "text": "The approval card appears in the chat.",
+      "select": "The approval card appears in the chat.",
+      "caption": "The promise; Agent Spec needs a client tool in its config, never shown"
      }
     ],
     "note": [
@@ -1027,8 +1069,14 @@
     "level": 1,
     "evidence": [
      {
+      "text": "Your agent calls the tool as before.",
+      "select": "Your agent calls the tool as before.",
+      "caption": "The promise"
+     },
+     {
       "text": "webmcp: true,",
-      "caption": "The Agent Spec agent never gets this tool"
+      "select": "webmcp: true,",
+      "caption": "The tool is registered in the browser; the Agent Spec agent never gets it"
      }
     ],
     "note": [

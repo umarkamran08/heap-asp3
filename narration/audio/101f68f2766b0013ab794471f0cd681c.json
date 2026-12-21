@@ -1,0 +1,11 @@
+{
+ "text": "But, uh, it says it doesn't know my name or my timezone, so the context didn't get there.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 7.026,
+ "file": "101f68f2766b0013ab794471f0cd681c.mp3",
+ "clip": "AGENTSPEC-angular-18-AgentReadonly",
+ "at": "result",
+ "speed": 0.9,
+ "speedVia": "fish"
+}

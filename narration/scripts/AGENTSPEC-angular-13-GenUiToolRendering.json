@@ -10,11 +10,15 @@
   },
   {
    "at": "evidence",
-   "text": "So this snippet is the weather tool, and it has a card to show the result."
+   "text": "So this is the weather tool, and the page sets it up in the browser."
+  },
+  {
+   "at": "evidence#2",
+   "text": "Then I ask about Paris, and this weather card should come up. But, uh, the agent never gets the tool, Agent Spec only hands it the chat messages, and there's nothing on this page about that."
   },
   {
    "at": "ide",
-   "text": "This is my project, so this file has the code from the page,"
+   "text": "So here's my project, and this is the weather tool from the page,"
   },
   {
    "at": "versions",
@@ -30,11 +34,11 @@
   },
   {
    "at": "result",
-   "text": "Uh, it answers, but as you can see there's no weather card."
+   "text": "Uh, it answers, but only in text. It never had the weather tool, so there's no card."
   },
   {
    "at": "+",
-   "text": "The tool never reaches the Agent Spec agent. So please take a look at this. Thank you."
+   "text": "Please add how to give this tool to an Agent Spec agent. Thank you."
   }
  ]
 }

@@ -10,11 +10,15 @@
   },
   {
    "at": "evidence",
-   "text": "So this snippet lets you attach images and files to the chat."
+   "text": "So it says here that the image I attach gets sent to the agent with my message."
+  },
+  {
+   "at": "evidence#2",
+   "text": "And then it only says the backend has to support it. But, uh, the Agent Spec one doesn't, it takes text and skips the image, and this is where the page should tell you that."
   },
   {
    "at": "ide",
-   "text": "This is my project, so this file has the code from the page,"
+   "text": "This is my project, with the attachments turned on, same as the page,"
   },
   {
    "at": "versions",
@@ -34,11 +38,11 @@
   },
   {
    "at": "result",
-   "text": "Uh, it replies, but the image never reaches it, so it either makes something up or says it can't see it."
+   "text": "Uh, it replies, but the image got skipped, so it either makes something up or says it can't see it."
   },
   {
    "at": "+",
-   "text": "Agent Spec only takes text, and the page doesn't say that. So please look into this one. Thank you."
+   "text": "So please say on this page that Agent Spec only takes text. Thank you."
   }
  ]
 }

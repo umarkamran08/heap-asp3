@@ -22,7 +22,7 @@ import { registerDocEvidence } from '../core/doc-evidence';
 import { loadFindings } from '../core/findings';
 import { closeNotepad, openNotepad, typeInNotepad } from '../core/overlays/notepad';
 import { humanizeNote } from '../core/overlays/note-style';
-import { attachImage } from './attach-image';
+import { attachImage } from '../core/attach-file';
 import { glideClick, glideTo } from '../core/glide-click';
 import { waitStep } from '../core/ui-log';
 import { waitForUiOrRunEnd } from '../core/run-watch';

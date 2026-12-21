@@ -1,0 +1,11 @@
+{
+ "text": "But here it says nothing changes in your agent, and, uh, for Agent Spec that's not right. The agent never gets this tool from the browser, it needs it in its own config, and the page doesn't show that.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 15.695,
+ "file": "7fe958de8b6a210cdcb44146d255bc73.mp3",
+ "clip": "AGENTSPEC-angular-12-GenUiToolBased",
+ "at": "evidence#2",
+ "speed": 0.9,
+ "speedVia": "fish"
+}

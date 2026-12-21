@@ -1,0 +1,11 @@
+{
+ "text": "Uh, it answers, but only in text. It never had the weather tool, so there's no card.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 8.316,
+ "file": "fa2ad51cab2c0efd885bbc29c49eaf03.mp3",
+ "clip": "AGENTSPEC-angular-13-GenUiToolRendering",
+ "at": "result",
+ "speed": 0.9,
+ "speedVia": "fish"
+}

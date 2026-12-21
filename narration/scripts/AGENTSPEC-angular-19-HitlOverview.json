@@ -10,11 +10,15 @@
   },
   {
    "at": "evidence",
-   "text": "So this snippet is a tool that asks the user before the agent does something."
+   "text": "So this is a tool that asks me first, before the agent does something risky."
+  },
+  {
+   "at": "evidence#2",
+   "text": "And then this card should show up in the chat. But, uh, that tool is only in the browser. An Agent Spec agent needs it in its own config, as a client tool, and the page never shows that."
   },
   {
    "at": "ide",
-   "text": "This is my project, so this file has the code from the page,"
+   "text": "This is my project, so this is the approval tool from the page,"
   },
   {
    "at": "versions",
@@ -30,11 +34,11 @@
   },
   {
    "at": "result",
-   "text": "But, uh, as you can see there's no card, it just replies in text."
+   "text": "But, uh, there's no card. The agent doesn't have that tool, so it just replies in text."
   },
   {
    "at": "+",
-   "text": "The page never shows the client tool that Agent Spec needs for this. So please add it. Thank you."
+   "text": "So please add the client tool for Agent Spec. Thank you."
   }
  ]
 }

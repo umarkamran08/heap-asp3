@@ -10,11 +10,15 @@
   },
   {
    "at": "evidence",
-   "text": "This snippet shares the user's name and timezone with the agent."
+   "text": "So this is how the agent should find out things like the user's name and timezone."
+  },
+  {
+   "at": "evidence#2",
+   "text": "And this is the code for it, but it's only the browser side. With Agent Spec this gets, uh, dropped on the way, the agent just gets the chat messages, and the page doesn't mention it."
   },
   {
    "at": "ide",
-   "text": "So this is my project, and I have the page's code in here,"
+   "text": "So this is my project, and I have that same code in here,"
   },
   {
    "at": "versions",
@@ -30,11 +34,11 @@
   },
   {
    "at": "result",
-   "text": "But, uh, it says it doesn't know my name or my timezone."
+   "text": "But, uh, it says it doesn't know my name or my timezone, so the context didn't get there."
   },
   {
    "at": "+",
-   "text": "The context never gets to the Agent Spec agent. So please check this. Thank you."
+   "text": "So please add what an Agent Spec agent needs for this. Thank you."
   }
  ]
 }

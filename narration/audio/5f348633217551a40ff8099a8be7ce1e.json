@@ -1,0 +1,11 @@
+{
+ "text": "And then the agent should read it and answer high. But, uh, the state never gets to an Agent Spec agent, only the chat messages do, and the page has no step for the agent at all.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 14.921,
+ "file": "5f348633217551a40ff8099a8be7ce1e.mp3",
+ "clip": "AGENTSPEC-angular-17-SharedState",
+ "at": "evidence#2",
+ "speed": 0.9,
+ "speedVia": "fish"
+}

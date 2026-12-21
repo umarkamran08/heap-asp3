@@ -1,0 +1,11 @@
+{
+ "text": "And this line only opens it up to browser agents. But, uh, the Agent Spec agent never had the tool to begin with, it just gets the chat messages, and that's not mentioned here.",
+ "model": "s2.1-pro-free",
+ "refSha256": "2c9d0ecf4608feacc07c88e869cd4dec601481306a939b7be92fc1bff521a727",
+ "duration": 14.198,
+ "file": "7b6c93daac9d27286281a2662f86e6d3.mp3",
+ "clip": "AGENTSPEC-angular-22-WebMcp",
+ "at": "evidence#2",
+ "speed": 0.9,
+ "speedVia": "fish"
+}
