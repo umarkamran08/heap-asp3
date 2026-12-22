@@ -198,7 +198,9 @@
    },
    "added": "2026-12-02",
    "probed": false,
-   "notes": [],
+   "notes": [
+    "Note: the user bubble stays grey with dark text; the page's blue background only shows behind it."
+   ],
    "links": [
     {
      "text": null,

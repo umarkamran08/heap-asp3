@@ -102,6 +102,7 @@ Stack: @copilotkit/angular 0.7.0, @copilotkit/runtime 1.93.1, @copilotkit/voice 
 - Frontend Tools: no imports; `BackgroundToolArgs` and `resolveGradient` are never defined. Components as Tools: no imports and no host component.
 - Tool Call Rendering: the handler fetches `/api/weather`, a placeholder the page doesn't provide.
 - MCP Apps, Open Generative UI: `runtimeUrl: "/api/copilotkit"` assumes a same-origin runtime the Angular setup doesn't have.
+- [CSS Customization](https://docs.copilotkit.ai/angular/agent-spec/custom-look-and-feel/css): `.support-chat .copilotKitUserMessage` colours the row behind the user message; the bubble itself stays grey with dark text.
 - "Next steps" links drop `/agent-spec` (e.g. `/angular/prebuilt-components`).
 - Sub-Agents: the "State streaming" link goes to `/angular/agent-spec/shared-state/streaming`, which redirects to the Shared State page (308, 2026-12-22; it was a 404 on 2026-12-07).
 
