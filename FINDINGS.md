@@ -94,6 +94,7 @@ Stack: @copilotkit/angular 0.7.0, @copilotkit/runtime 1.93.1, @copilotkit/voice 
 
 ## Minor notes
 
+- [LangGraph](https://docs.copilotkit.ai/angular/agent-spec/langgraph) / [WayFlow](https://docs.copilotkit.ai/angular/agent-spec/wayflow): "Create the UI with `npx copilotkit@latest create`", but the command's framework list has no Agent Spec (CLI 5.1.0, 2026-12-21). The same step also offers the Agent Spec starter, so nobody is stuck.
 - #1 Quickstart: the "Connect the selected agent backend" step is a callout only; the linked Copilot Runtime guide shows a Next.js route and sends Express / Node users back to the quickstart. No Node runtime server and no Agent Spec agent on the page (harness: `frontend/server.ts`, `ADDED:`, with an `HttpAgent` to the LangGraph page's `backend/app.py`). `HttpAgent` comes from `@ag-ui/client`, which the install step never adds.
 - #13 Agent Spec LangGraph / WayFlow: `backend/app.py` reads `agent.json`, which neither page gives (harness: `backend/make_agent_json.py`, `ADDED:`); the UI step is the Next.js starter (`pnpm dev`, `http://localhost:3000`) on an Angular page.
 - #14 Voice: the backend setup link leads to the React voice page; `transcriptionService` moves to the Angular runtime as is.
