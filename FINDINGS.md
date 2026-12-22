@@ -82,10 +82,6 @@ Stack: @copilotkit/angular 0.7.0, @copilotkit/runtime 1.93.1, @copilotkit/voice 
 - **Doc:** "That line is the full integration. Your agent calls the tool as before. Any browser agent that supports WebMCP can now call it too, with the same handler." (page rewritten 2026-12-09, same claim; the Angular snippet now sets `webmcp: true`)
 - **Result:** asked the CopilotKit agent for shipped orders, `searchOrders` is never called; the agent says it can't access the order history. The adapter drops the run's `tools`. The browser-agent path (`document.modelContext`) is not available in the CI browser and is not judged here. Team had ✅; confirmed by CI 2026-12-02.
 
-**#22 "Expose every tool": `defaultWebMCPTools` is not an option of the Angular `provideCopilotKit` (added to the page 2026-12-04).**
-- **Doc:** `provideCopilotKit({ runtimeUrl: "/api/copilotkit", defaultWebMCPTools: true })` in `src/app/app.config.ts`.
-- **Result:** with `@copilotkit/angular` 0.6.0 (npm latest) the snippet fails to compile: TS2353 "'defaultWebMCPTools' does not exist in type 'CopilotKitConfig'" (`frontend/doc-verbatim/webmcp/app.config.ts`); the provider also never passes it to `CopilotKitCore`, so the setting has no effect on Angular. Not in the clip (the clip shows #21).
-
 ### [A2UI](https://docs.copilotkit.ai/angular/agent-spec/generative-ui/a2ui)
 
 **#9 No backend configuration for Agent Spec (already reported by the team).**
@@ -107,7 +103,7 @@ Stack: @copilotkit/angular 0.7.0, @copilotkit/runtime 1.93.1, @copilotkit/voice 
 - Tool Call Rendering: the handler fetches `/api/weather`, a placeholder the page doesn't provide.
 - MCP Apps, Open Generative UI: `runtimeUrl: "/api/copilotkit"` assumes a same-origin runtime the Angular setup doesn't have.
 - "Next steps" links drop `/agent-spec` (e.g. `/angular/prebuilt-components`).
-- Sub-Agents: links to `/angular/agent-spec/shared-state/streaming`, which 404s (dead link, drift check 2026-12-07).
+- Sub-Agents: the "State streaming" link goes to `/angular/agent-spec/shared-state/streaming`, which redirects to the Shared State page (308, 2026-12-22; it was a 404 on 2026-12-07).
 
 ## Build-only
 
