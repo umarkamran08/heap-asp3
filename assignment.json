@@ -409,7 +409,8 @@
    "added": "2026-12-02",
    "probed": false,
    "notes": [
-    "Note: `selectedThreadId` is never defined (add a signal); the list needs CopilotKit Intelligence."
+    "Note: `selectedThreadId` is never defined (add a signal); the list needs CopilotKit Intelligence.",
+    "Note: Clicking a saved chat only logs its id; you have to store the id and pass it to the chat's `threadId` yourself."
    ],
    "links": [
     {
