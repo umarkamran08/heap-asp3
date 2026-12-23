@@ -23,7 +23,7 @@ import { loadFindings } from '../core/findings';
 import { closeNotepad, openNotepad, typeInNotepad } from '../core/overlays/notepad';
 import { humanizeNote } from '../core/overlays/note-style';
 import { attachImage } from '../core/attach-file';
-import { glideClick, glideTo } from '../core/glide-click';
+import { glideClick, glideTo, visibleWithin } from '../core/glide-click';
 import { waitStep } from '../core/ui-log';
 import { waitForUiOrRunEnd } from '../core/run-watch';
 
@@ -309,10 +309,9 @@ const popupLastReply = async (page: Page) =>
 
 export const runPrebuiltAction: PageActionHandler = async (page, config, _root, ctx) => {
   const inline = 'app-support-chat';
-  const msgCount = await sendPrompt(page, config.prompt, { timeoutMs: 15000, inputSelector: `${inline} textarea` });
-  await settle(page, msgCount, ctx);
-  if (!(await lastReply(page, inline)).trim()) ctx.fail('The inline chat (agentId="support") never replied.');
-  await sleep(1000);
+  // Shown only: the take's one message goes to the popup (owner, 2026-12-23: no extra model calls).
+  if (!(await visibleWithin(page.locator(`${inline} textarea`).first(), 15000))) ctx.fail('The inline chat (agentId="support") did not render.');
+  await glideTo(page, page.locator(inline).first(), 2500);
   mark('click', 'popup launcher');
   const launcher = page.locator('copilot-popup button[aria-label="Open Copilot chat"]').first();
   if ((await launcher.count()) === 0) {
@@ -350,7 +349,7 @@ export const runPrebuiltAction: PageActionHandler = async (page, config, _root, 
   }
   // The send button must be the popup's own: the default selector finds the inline chat's first, and
   // a click there lands on the popup's backdrop and closes it.
-  await sendPrompt(page, 'Say hi from the popup in one short sentence.', {
+  await sendPrompt(page, config.prompt, {
     timeoutMs: 15000,
     inputSelector: 'copilot-popup textarea',
     submitSelector: 'copilot-popup button[aria-label="Send message"]',
@@ -531,15 +530,43 @@ export const runThreadsDrawerAction: PageActionHandler = async (page, config, _r
 export const runHeadlessThreadsAction: PageActionHandler = async (page, config, _root, ctx) => {
   const msgCount = await sendPrompt(page, config.prompt, { timeoutMs: 15000 });
   await settle(page, msgCount, ctx);
-  await sleep(3000);
+  if (!(await lastReply(page))) ctx.fail('No assistant reply in the chat (the run did not complete).');
   const list = page.locator('app-thread-list').first();
-  const text = (await list.innerText().catch(() => '')).trim();
+  // This take's chat is about otters; every earlier take asked for a tip, so the switch is visible.
+  const mine = /otter/i;
+  const listed = await visibleWithin(list.locator('button').filter({ hasText: mine }).first(), 20000);
+  if (!listed) ctx.warn('The conversation just held is not in the thread list by its name.');
   await glideTo(page, list, 2500);
-  ctx.warn(`Thread list text: ${text.slice(0, 300).replace(/\s+/g, ' ')}`);
-  const hasThread = (await list.locator('button').count()) > 1;
-  if (!hasThread) mark('error', 'thread list stays empty after a conversation');
+  let problem: string | undefined;
+  if ((await list.locator('button').count()) <= 1) {
+    problem = `injectThreads lists no conversation after a chat on agent "support": only the New conversation button. ${await runtimeInfo(page)}`;
+  } else {
+    // Reopen an older saved chat: UI click only, no chat message.
+    const others = list.locator('button').filter({ hasNotText: /otter|new conversation|untitled|^\s*retry\s*$/i });
+    const earlier = others.filter({ hasText: /learning/i }); // this page's own earlier takes
+    const older = (await earlier.count()) > 0 ? earlier.first() : others.first();
+    if ((await older.count()) === 0) {
+      problem = 'No older saved chat in the thread list to open.';
+    } else {
+      const user = page.locator('copilot-chat-user-message');
+      mark('click', 'older saved chat');
+      await glideClick(page, older);
+      const left = await user.filter({ hasText: mine }).first().waitFor({ state: 'hidden', timeout: 20000 }).then(() => true).catch(() => false);
+      const loaded =
+        left &&
+        (await visibleWithin(user.filter({ hasText: /\S/ }).first(), 20000)) &&
+        (await visibleWithin(page.locator('copilot-chat-assistant-message').filter({ hasText: /\S/ }).first(), 20000));
+      if (!left) problem = 'Clicking an older saved chat did not switch the chat: the current messages stayed.';
+      else if (!loaded) problem = 'Clicking an older saved chat did not load its messages.';
+      else await glideTo(page, page.locator('copilot-chat-assistant-message').last(), 3500);
+    }
+  }
+  if (problem) {
+    mark('error', problem);
+    await sleep(2000);
+  }
   await writeFinding(page, config.id, config);
-  if (!hasThread) ctx.fail(`injectThreads lists no conversation after a chat on agent "support": only the New conversation button. ${await runtimeInfo(page)}`);
+  if (problem) ctx.fail(problem);
 };
 
 /** Ends a take: finding tail for ❌/⚠️ pages (FINDING_NOTES set), then fail if the check failed. */

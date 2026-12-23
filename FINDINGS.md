@@ -96,7 +96,7 @@ Stack: @copilotkit/angular 0.7.0, @copilotkit/runtime 1.93.1, @copilotkit/voice 
 - #14 Voice: the backend setup link leads to the React voice page; `transcriptionService` moves to the Angular runtime as is.
 - #15 Headless Threads: `selectedThreadId` is never defined (add a signal); the list needs CopilotKit Intelligence.
 - #16 Threads Drawer: needs CopilotKit Intelligence (threads license).
-- #17 Prebuilt Components: the page's `AppComponent` mounts `copilot-popup` and `copilot-sidebar` together; `agentId="support"` is used without saying it must be registered in the runtime.
+- #17 Prebuilt Components: the page's `AppComponent` mounts `copilot-popup` and `copilot-sidebar` together; the two launchers overlap, so clicking the popup launcher opens the sidebar (mount one at a time); `agentId="support"` is used without saying it must be registered in the runtime.
 - #18 WebMCP: `searchOrders` is never defined (TS2304).
 - #23 WebMCP "Expose every tool" (`webmcp: false`): the snippet is a bare React `useFrontendTool({...})` call on the Angular page (since 2026-12-09 with no file name, no imports); `deleteOrder` is never defined. Kept verbatim in `frontend/doc-verbatim/webmcp/DeleteOrder.tsx`.
 - Frontend Tools: no imports; `BackgroundToolArgs` and `resolveGradient` are never defined. Components as Tools: no imports and no host component.

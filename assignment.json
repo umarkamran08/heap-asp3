@@ -169,7 +169,7 @@
    "added": "2026-12-02",
    "probed": false,
    "notes": [
-    "Note: popup and sidebar are mounted together; mount one at a time. `agentId=\"support\"` must be registered in the runtime."
+    "Note: the popup and sidebar launchers overlap, so clicking the popup launcher opens the sidebar; mount one at a time. `agentId=\"support\"` must be registered in the runtime."
    ],
    "links": [
     {
