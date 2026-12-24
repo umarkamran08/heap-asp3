@@ -14,11 +14,15 @@
   },
   {
    "at": "evidence#2",
-   "text": "This passes in a product catalog. But, uh, the page never defines it, and there's nothing for the Agent Spec agent."
+   "text": "And this is where you pass them in, as product catalog. The page has fixed definitions and another catalog, but, uh, it never defines this one."
+  },
+  {
+   "at": "evidence#3",
+   "text": "And right here it says that without a catalog, A2UI stays off."
   },
   {
    "at": "+",
-   "text": "So please add both of those. Thank you."
+   "text": "So please add the code that creates product catalog, just before this snippet. Thank you."
   }
  ]
 }

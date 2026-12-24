@@ -14,11 +14,15 @@
   },
   {
    "at": "evidence#2",
-   "text": "This sets it up on the frontend. But, uh, there's nothing here for the runtime or the Agent Spec agent."
+   "text": "This turns it on in the frontend. But, uh, that's all you get. There's nothing for the runtime, and nothing for the Agent Spec agent."
   },
   {
    "at": "+",
-   "text": "So please add that part. Thank you."
+   "text": "I asked for three filter buttons, and I only got a text answer."
+  },
+  {
+   "at": "+",
+   "text": "So please add the runtime and agent setup under this code, or say Agent Spec can't do it yet. Thank you."
   }
  ]
 }

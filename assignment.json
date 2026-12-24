@@ -649,7 +649,16 @@
       "text": "catalog: productCatalog,",
       "select": "catalog: productCatalog,",
       "quickScroll": true,
-      "caption": "productCatalog never defined, no Agent Spec backend for A2UI (FINDINGS.md #9)"
+      "caption": "productCatalog is defined nowhere on the page (FINDINGS.md #9)"
+     },
+     {
+      "text": "without one, A2UI stays off",
+      "select": "without one, A2UI stays off",
+      "caption": "What the page says happens without a catalog",
+      "endAt": {
+       "text": "Give each catalog a stable catalogId",
+       "pointBelow": true
+      }
      }
     ],
     "note": [
@@ -754,7 +763,12 @@
      {
       "text": "openGenerativeUI: {",
       "select": "openGenerativeUI: {",
-      "caption": "Only the frontend half is on the page"
+      "quickScroll": true,
+      "caption": "Only the frontend half is on the page",
+      "endAt": {
+       "text": "only the host functions you list in sandboxFunctions",
+       "pointBelow": true
+      }
      }
     ],
     "note": [
