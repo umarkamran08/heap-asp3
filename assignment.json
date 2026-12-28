@@ -143,8 +143,8 @@
     {
      "text": null,
      "clip": "AGENTSPEC-angular-01-Quickstart",
-     "loom": "https://www.loom.com/share/77a3d7cfd8964d66a7a6ff32decb7f2d",
-     "filmed": "2026-12-21"
+     "loom": "https://www.loom.com/share/20e395a4ce114fe0a8a1edafe5f5f294",
+     "filmed": "2026-12-28"
     }
    ]
   },
@@ -175,8 +175,8 @@
     {
      "text": null,
      "clip": "AGENTSPEC-angular-02-PrebuiltComponents",
-     "loom": "https://www.loom.com/share/9d0f0db91cbe46829bf663bb3fe9b4b9",
-     "filmed": "2026-12-23"
+     "loom": "https://www.loom.com/share/bbea892a74f34b3191aa618a189a6cb3",
+     "filmed": "2026-12-28"
     }
    ]
   },
@@ -205,8 +205,8 @@
     {
      "text": null,
      "clip": "AGENTSPEC-angular-03-ClfCss",
-     "loom": "https://www.loom.com/share/c3cfceef7f174e6a8ca6f2a22fafb002",
-     "filmed": "2026-12-21"
+     "loom": "https://www.loom.com/share/9f0153bc2d754623b2e6364172729911",
+     "filmed": "2026-12-28"
     }
    ]
   },
@@ -233,8 +233,8 @@
     {
      "text": null,
      "clip": "AGENTSPEC-angular-04-ClfSlots",
-     "loom": "https://www.loom.com/share/6e35dacd21c84efc86e7a88d8ffb41d3",
-     "filmed": "2026-12-21"
+     "loom": "https://www.loom.com/share/4bcf260230544d589df0a64494867cca",
+     "filmed": "2026-12-28"
     }
    ]
   },
@@ -263,9 +263,9 @@
     {
      "text": null,
      "clip": "AGENTSPEC-angular-05-ClfHeadlessUi",
-     "loom": "https://www.loom.com/share/c75c938b963f475985035673a0ca5534",
+     "loom": "https://www.loom.com/share/2baa7405795d49a682c64637d88b8427",
      "narration": "narration/scripts/AGENTSPEC-angular-05-ClfHeadlessUi.json",
-     "filmed": "2026-12-21"
+     "filmed": "2026-12-28"
     }
    ]
   },
@@ -296,8 +296,8 @@
     {
      "text": null,
      "clip": "AGENTSPEC-angular-06-MultimodalAttachments",
-     "loom": "https://www.loom.com/share/9351a972499e4d73bfe8acb3c6920158",
-     "filmed": "2026-12-24",
+     "loom": "https://www.loom.com/share/d5da1d2b3bb94f91ba81f93d1a8cbaf8",
+     "filmed": "2026-12-28",
      "narration": "narration/scripts/AGENTSPEC-angular-06-MultimodalAttachments.json"
     }
    ],
@@ -351,8 +351,8 @@
     {
      "text": null,
      "clip": "AGENTSPEC-angular-07-Voice",
-     "loom": "https://www.loom.com/share/cb5a59928dbf4946a02ee24895c0c32e",
-     "filmed": "2026-12-21"
+     "loom": "https://www.loom.com/share/5fa7c2503e0349ccaa59cbb3a7faff12",
+     "filmed": "2026-12-28"
     }
    ]
   },
@@ -381,8 +381,8 @@
     {
      "text": null,
      "clip": "AGENTSPEC-angular-08-ThreadsDrawer",
-     "loom": "https://www.loom.com/share/2719391e0b374a0e82fd41f9bea596be",
-     "filmed": "2026-12-23"
+     "loom": "https://www.loom.com/share/0fa9e8f8ee4345d2ac162969d8b3c27a",
+     "filmed": "2026-12-28"
     }
    ]
   },
@@ -414,8 +414,8 @@
     {
      "text": null,
      "clip": "AGENTSPEC-angular-09-HeadlessThreads",
-     "loom": "https://www.loom.com/share/4000932969984498b79756d4d3d37a82",
-     "filmed": "2026-12-23"
+     "loom": "https://www.loom.com/share/643f81d6a0c74f879a5f3ad9b62e0949",
+     "filmed": "2026-12-28"
     }
    ]
   },
@@ -446,8 +446,8 @@
     {
      "text": null,
      "clip": "AGENTSPEC-angular-10-FrontendTools",
-     "loom": "https://www.loom.com/share/f2f03f313b3d4266a5968c67e5b15219",
-     "filmed": "2026-12-24",
+     "loom": "https://www.loom.com/share/b58a2aa61ef94e04a94011681af34c62",
+     "filmed": "2026-12-28",
      "narration": "narration/scripts/AGENTSPEC-angular-10-FrontendTools.json"
     }
    ],
@@ -523,8 +523,8 @@
     {
      "text": null,
      "clip": "AGENTSPEC-angular-12-GenUiToolBased",
-     "loom": "https://www.loom.com/share/fb6bd255972d4e49ac231fc5bd0b444e",
-     "filmed": "2026-12-24",
+     "loom": "https://www.loom.com/share/f43d4600aa7f4887bc56b43af0221b72",
+     "filmed": "2026-12-28",
      "narration": "narration/scripts/AGENTSPEC-angular-12-GenUiToolBased.json"
     }
    ],
@@ -577,8 +577,8 @@
     {
      "text": null,
      "clip": "AGENTSPEC-angular-13-GenUiToolRendering",
-     "loom": "https://www.loom.com/share/fd4b5eeda37143ff910e9bbcc64dcecf",
-     "filmed": "2026-12-24",
+     "loom": "https://www.loom.com/share/1777a96875c447bfb12a0e3cf767f0b8",
+     "filmed": "2026-12-28",
      "narration": "narration/scripts/AGENTSPEC-angular-13-GenUiToolRendering.json"
     }
    ],
@@ -631,9 +631,9 @@
     {
      "text": null,
      "clip": "AGENTSPEC-angular-14-A2ui",
-     "loom": "https://www.loom.com/share/7ad09df452cf46398e85a86dd711c768",
+     "loom": "https://www.loom.com/share/165bf890a86a4949a60e6537322bc881",
      "narration": "narration/scripts/AGENTSPEC-angular-14-A2ui.json",
-     "filmed": "2026-12-24"
+     "filmed": "2026-12-28"
     }
    ],
    "finding": {
@@ -693,9 +693,9 @@
     {
      "text": null,
      "clip": "AGENTSPEC-angular-15-McpApps",
-     "loom": "https://www.loom.com/share/83f8e9806c014a6ca9805e04bd437c0d",
+     "loom": "https://www.loom.com/share/99630564fe274c6287d6f9d260811cff",
      "narration": "narration/scripts/AGENTSPEC-angular-15-McpApps.json",
-     "filmed": "2026-12-24"
+     "filmed": "2026-12-28"
     }
    ],
    "finding": {
@@ -746,9 +746,9 @@
     {
      "text": null,
      "clip": "AGENTSPEC-angular-16-OpenGenerativeUi",
-     "loom": "https://www.loom.com/share/f874220ea8a24d8183b21860255f2dd7",
+     "loom": "https://www.loom.com/share/66bcaa2d879847e183e04a45768fa4b5",
      "narration": "narration/scripts/AGENTSPEC-angular-16-OpenGenerativeUi.json",
-     "filmed": "2026-12-24"
+     "filmed": "2026-12-28"
     }
    ],
    "finding": {
@@ -804,9 +804,9 @@
     {
      "text": null,
      "clip": "AGENTSPEC-angular-17-SharedState",
-     "loom": "https://www.loom.com/share/d72edd8a04f642ffbb82540aedaac9e8",
+     "loom": "https://www.loom.com/share/8d4aabf8eed241a8ab9a8fd91fa7ca3b",
      "narration": "narration/scripts/AGENTSPEC-angular-17-SharedState.json",
-     "filmed": "2026-12-24"
+     "filmed": "2026-12-28"
     }
    ],
    "finding": {
@@ -858,9 +858,9 @@
     {
      "text": null,
      "clip": "AGENTSPEC-angular-18-AgentReadonly",
-     "loom": "https://www.loom.com/share/51cbcaaf655d41d5b01642c70ff9f2ba",
+     "loom": "https://www.loom.com/share/a3985dea9ef74a229aad379332b9d09c",
      "narration": "narration/scripts/AGENTSPEC-angular-18-AgentReadonly.json",
-     "filmed": "2026-12-24"
+     "filmed": "2026-12-28"
     }
    ],
    "finding": {
@@ -912,9 +912,9 @@
     {
      "text": null,
      "clip": "AGENTSPEC-angular-19-HitlOverview",
-     "loom": "https://www.loom.com/share/abece585da8f4e558faaae51b1812628",
+     "loom": "https://www.loom.com/share/8ef73f0801c04d0fb3f97d0aede910ac",
      "narration": "narration/scripts/AGENTSPEC-angular-19-HitlOverview.json",
-     "filmed": "2026-12-24"
+     "filmed": "2026-12-28"
     }
    ],
    "finding": {
@@ -966,9 +966,9 @@
     {
      "text": null,
      "clip": "AGENTSPEC-angular-20-UseInterrupt",
-     "loom": "https://www.loom.com/share/13fce0e5107d4c59a6aff4d99558fae0",
+     "loom": "https://www.loom.com/share/9ef4a550de6e4d3b9b910cc11539309b",
      "narration": "narration/scripts/AGENTSPEC-angular-20-UseInterrupt.json",
-     "filmed": "2026-12-24"
+     "filmed": "2026-12-28"
     }
    ],
    "finding": {
@@ -1019,9 +1019,9 @@
     {
      "text": null,
      "clip": "AGENTSPEC-angular-21-HeadlessInterrupts",
-     "loom": "https://www.loom.com/share/ff4c5f91b06146c0bb74f62c376810a3",
+     "loom": "https://www.loom.com/share/ef09562cbd6f48c38130f92a446f8050",
      "narration": "narration/scripts/AGENTSPEC-angular-21-HeadlessInterrupts.json",
-     "filmed": "2026-12-24"
+     "filmed": "2026-12-28"
     }
    ],
    "finding": {
@@ -1074,8 +1074,8 @@
     {
      "text": null,
      "clip": "AGENTSPEC-angular-22-WebMcp",
-     "loom": "https://www.loom.com/share/10232105a85b41a689619ce8401534d4",
-     "filmed": "2026-12-24",
+     "loom": "https://www.loom.com/share/f9a0992e5d504ad5b9abe903e0355718",
+     "filmed": "2026-12-28",
      "narration": "narration/scripts/AGENTSPEC-angular-22-WebMcp.json"
     }
    ],
